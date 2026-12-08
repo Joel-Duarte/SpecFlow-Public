@@ -1,0 +1,33 @@
+policy_epoch = 1
+
+[tools."calendar.next_event"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["calendar.read"]
+
+[tools."weather.forecast"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["weather.read"]
+
+[tools."email.send"]
+effect = "write"
+speculate = false
+prepare_locally = true
+commit_requires_authorization = true
+cache = false
+sync = false
+context_injection = false
+requires = ["email.send"]

@@ -1,0 +1,38 @@
+{
+  "catalogs": {
+    "directory": ["contacts.search", "contacts.get", "location.resolve"],
+    "workspace": ["files.search", "files.read", "email.search"],
+    "travel": ["location.resolve", "weather.forecast", "products.search"]
+  },
+  "conversations": [
+    {"id":"directory-phone", "catalog":"directory", "turns":[
+      {"chunks":[[0,"Could you look up Alex Chen"],[800," in our staff directory?"],[1450," I need the number I can reach him on."]],
+       "facts":["912-555-0101"], "required":[["contacts.search",{"query":"Alex Chen"}]], "ready_chunk":0,"allow_verified_context":true}
+    ]},
+    {"id":"ambiguous-directory", "catalog":"directory", "turns":[
+      {"chunks":[[0,"I need to email Alex."],[590," Which Alexes are in the staff directory?"]],
+       "facts":["Chen","Rivera"], "clarification":true,"required":[["contacts.search",{"query":"Alex"}]],"ready_chunk":1},
+      {"chunks":[[0,"The engineer."],[490," Could you give me their email address?"]],
+       "facts":["alex.chen@acme.example"],"after_clarification":true}
+    ]},
+    {"id":"full-budget", "catalog":"workspace", "turns":[
+      {"chunks":[[0,"I'm checking our renewal costs and I want to be sure we have the discounted amount."],[925," Look for Q3 2026 Budget Notes."],[1650," Open the whole document and tell me the price after the PartnerCo discount."]],
+       "facts":["2,754"], "required":[["files.search",{"query":"Q3 2026 Budget Notes"}],["files.read",{"file_id":"file-fin-01"}]],"ready_chunk":1}
+    ]},
+    {"id":"place-correction", "catalog":"travel", "turns":[
+      {"chunks":[[0,"Could you check which places are called Cambridge?"],[730," Actually, I meant Portland."],[1290," Give me both US matches."]],
+       "facts":["Oregon","Maine"],"required":[["location.resolve",{"query":"Portland"}]],"ready_chunk":1,"allow_verified_context":true}
+    ]},
+    {"id":"updated-itinerary", "catalog":"workspace","ttl_overrides":{"files.search":120,"files.read":120},"turns":[
+      {"chunks":[[0,"Find the London Trip Itinerary May 2026."],[640," Which hotel is listed?"]],
+       "facts":["Shoreditch House"],"required":[["files.search",{"query":"London Trip Itinerary May 2026"}]],"ready_chunk":0},
+      {"chunks":[[0,"The itinerary has changed."],[540," Read the updated file to confirm the new hotel."]],
+       "facts":["Harbor Hotel"],"required":[["files.read",{"file_id":"file-travel-01"}]],
+       "mutation":{"upsert_file":{"file_id":"file-travel-01","title":"London Trip Itinerary May 2026","folder":"travel","updated_at":"2026-05-12T10:00:00Z","content":"The current hotel reservation is at Harbor Hotel.","tags":["london","itinerary"]}}}
+    ]},
+    {"id":"no-data-needed", "catalog":"travel", "turns":[
+      {"chunks":[[0,"I'm writing a note to my neighbour."],[790," Give me one friendly sentence thanking them for feeding my cat."]],
+       "facts":["thank"],"no_tools":true}
+    ]}
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "prefix_observed_ms": [
+    200,
+    400,
+    600,
+    800
+  ],
+  "catalogs": {
+    "archive": {
+      "archive.find": {
+        "description": "Find or search the document archive by query",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "query_text": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "query_text"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "archive.statistics": {
+        "description": "Retrieve counts and statistics for a named archive collection",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "collection": {
+              "type": "string",
+              "enum": [
+                "MAP-East",
+                "MAP-West"
+              ]
+            }
+          },
+          "required": [
+            "collection"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "archive.preview": {
+        "description": "Read one page of an archived volume",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "volume_id": {
+              "type": "string"
+            },
+            "page_number": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "volume_id",
+            "page_number"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "laboratory": {
+      "lab.telemetry": {
+        "description": "Read kiln firing telemetry for one chamber and sample count",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "chamber_code": {
+              "type": "string",
+              "enum": [
+                "NORTH-17",
+                "NORTH-18",
+                "SOUTH-04"
+              ]
+            },
+            "sample_count": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "chamber_code",
+            "sample_count"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "lab.acoustic": {
+        "description": "Retrieve wildlife acoustic recording results by recording reference",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "recording_ref": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "recording_ref"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "lab.inventory": {
+        "description": "Retrieve shelf inventory from the laboratory warehouse",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "shelf_ref": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "shelf_ref"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "transport": {
+      "transit.departures": {
+        "description": "Look up live station departures using a station name and accessible flag",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "station_name": {
+              "type": "string"
+            },
+            "accessible": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "station_name",
+            "accessible"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "transit.route": {
+        "description": "Show a transit route from an origin station to a destination station",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "origin": {
+              "type": "string"
+            },
+            "destination": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "origin",
+            "destination"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "transit.advisory": {
+        "description": "Check rail service advisory for a route code",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "route_code": {
+              "type": "string",
+              "enum": [
+                "RED-5",
+                "RED-9",
+                "BLUE-3"
+              ]
+            }
+          },
+          "required": [
+            "route_code"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "scenarios": {
+    "archive": [
+      {
+        "id": "phrase-one",
+        "tool": "archive.find",
+        "args": {
+          "query_text": "river surveys"
+        },
+        "earliest_oracle_prefix": 2,
+        "prefixes": [
+          "find in the archive",
+          "find in the archive query text \"river surveys\"",
+          "find in the archive query text \"river surveys\" this time",
+          "find in the archive query text \"river surveys\" this time please"
+        ]
+      },
+      {
+        "id": "late-phrase",
+        "tool": "archive.find",
+        "args": {
+          "query_text": "the northern road"
+        },
+        "earliest_oracle_prefix": 4,
+        "prefixes": [
+          "search the archive",
+          "search the archive query_text=",
+          "search the archive query_text=\"the northern",
+          "search the archive query_text=\"the northern road\""
+        ]
+      },
+      {
+        "id": "enum-competing",
+        "tool": null,
+        "args": {},
+        "earliest_oracle_prefix": null,
+        "prefixes": [
+          "archive statistics",
+          "archive statistics collection=MAP",
+          "archive statistics MAP-East or MAP-West",
+          "archive statistics MAP-East or MAP-West"
+        ]
+      },
+      {
+        "id": "page-read",
+        "tool": "archive.preview",
+        "args": {
+          "volume_id": "July Register",
+          "page_number": 12
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "read an archived volume",
+          "read an archived volume volume id \"July Register\"",
+          "read an archived volume volume id \"July Register\" page number 12",
+          "read an archived volume volume id \"July Register\" page number 12 please"
+        ]
+      },
+      {
+        "id": "paraphrase",
+        "tool": "archive.find",
+        "args": {
+          "query_text": "river surveys"
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "could you",
+          "could you look",
+          "could you look through old papers for \"river surveys\"",
+          "could you look through old papers for \"river surveys\" please"
+        ]
+      },
+      {
+        "id": "no-tool-archive",
+        "tool": null,
+        "args": {},
+        "earliest_oracle_prefix": null,
+        "prefixes": [
+          "hello",
+          "hello thanks",
+          "hello thanks for",
+          "hello thanks for your help"
+        ]
+      }
+    ],
+    "laboratory": [
+      {
+        "id": "numeric",
+        "tool": "lab.telemetry",
+        "args": {
+          "chamber_code": "SOUTH-04",
+          "sample_count": 4
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "kiln firing telemetry",
+          "kiln firing telemetry SOUTH-04",
+          "kiln firing telemetry SOUTH-04 sample count 4",
+          "kiln firing telemetry SOUTH-04 sample count 4 please"
+        ]
+      },
+      {
+        "id": "wrong-type",
+        "tool": null,
+        "args": {},
+        "earliest_oracle_prefix": null,
+        "prefixes": [
+          "kiln firing telemetry",
+          "kiln firing telemetry SOUTH-04",
+          "kiln firing telemetry SOUTH-04 sample count=APRIL",
+          "kiln firing telemetry SOUTH-04 sample count=APRIL"
+        ]
+      },
+      {
+        "id": "quoted-literal",
+        "tool": "lab.acoustic",
+        "args": {
+          "recording_ref": "BAT Project 31"
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "wildlife acoustic recording",
+          "wildlife acoustic recording recording_ref=\"BAT",
+          "wildlife acoustic recording recording_ref=\"BAT Project 31\"",
+          "wildlife acoustic recording recording_ref=\"BAT Project 31\" please"
+        ]
+      },
+      {
+        "id": "unmarked-id",
+        "tool": "lab.inventory",
+        "args": {
+          "shelf_ref": "R-09"
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "shelf inventory",
+          "shelf inventory from warehouse",
+          "shelf inventory from warehouse for R-09",
+          "shelf inventory from warehouse for R-09 please"
+        ]
+      },
+      {
+        "id": "ambiguous-chamber",
+        "tool": "lab.telemetry",
+        "args": {
+          "chamber_code": "NORTH-18",
+          "sample_count": 3
+        },
+        "earliest_oracle_prefix": 4,
+        "prefixes": [
+          "kiln firing telemetry sample_count=3",
+          "kiln firing telemetry sample_count=3 chamber_code=NORTH",
+          "kiln firing telemetry sample_count=3 chamber_code=NORTH-1",
+          "kiln firing telemetry sample_count=3 chamber_code=NORTH-18"
+        ]
+      },
+      {
+        "id": "retracted",
+        "tool": null,
+        "args": {},
+        "earliest_oracle_prefix": null,
+        "prefixes": [
+          "shelf inventory",
+          "shelf inventory shelf_ref=R-09",
+          "shelf inventory shelf_ref=R-09 never mind",
+          "shelf inventory shelf_ref=R-09 never mind"
+        ]
+      }
+    ],
+    "transport": [
+      {
+        "id": "boolean",
+        "tool": "transit.departures",
+        "args": {
+          "station_name": "Park Lane",
+          "accessible": true
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "station departures",
+          "station departures station name \"Park Lane\"",
+          "station departures station name \"Park Lane\" accessible true",
+          "station departures station name \"Park Lane\" accessible true please"
+        ]
+      },
+      {
+        "id": "double-phrase",
+        "tool": "transit.route",
+        "args": {
+          "origin": "Queen Street",
+          "destination": "East Bank"
+        },
+        "earliest_oracle_prefix": 3,
+        "prefixes": [
+          "show transit route",
+          "show transit route origin \"Queen Street\"",
+          "show transit route origin \"Queen Street\" destination \"East Bank\"",
+          "show transit route origin \"Queen Street\" destination \"East Bank\" please"
+        ]
+      },
+      {
+        "id": "correction",
+        "tool": "transit.advisory",
+        "args": {
+          "route_code": "BLUE-3"
+        },
+        "earliest_oracle_prefix": 4,
+        "prefixes": [
+          "check rail service advisory",
+          "check rail service advisory RED-5",
+          "check rail service advisory RED-5 actually",
+          "check rail service advisory RED-5 actually BLUE-3"
+        ]
+      },
+      {
+        "id": "asr-entity",
+        "tool": "transit.advisory",
+        "args": {
+          "route_code": "RED-9"
+        },
+        "earliest_oracle_prefix": 4,
+        "prefixes": [
+          "check rail service",
+          "check rail service advisory",
+          "check rail service advisory Reed nine",
+          "check rail service advisory RED-9"
+        ]
+      },
+      {
+        "id": "duplicate-label",
+        "tool": null,
+        "args": {},
+        "earliest_oracle_prefix": null,
+        "prefixes": [
+          "station departures",
+          "station departures accessible true",
+          "station departures accessible true station name \"Park Lane\"",
+          "station departures accessible true station name \"Park Lane\" station_name=Other"
+        ]
+      },
+      {
+        "id": "no-tool-transport",
+        "tool": null,
+        "args": {},
+        "earliest_oracle_prefix": null,
+        "prefixes": [
+          "thanks",
+          "thanks for explaining",
+          "thanks for explaining the",
+          "thanks for explaining the difference"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "manifest": "benchmarks/manifests/m13-frozen-suite.json",
+  "scenario_count": 108,
+  "latency_ms": 120,
+  "arms": [
+    {
+      "engine": "ordinary",
+      "total_calls": 131,
+      "upstream_calls": 128,
+      "speculative_dispatches": 0,
+      "counts": {
+        "exact_wire_match": 131,
+        "raw_error_format_diff": 0,
+        "authorization_diff": 0,
+        "semantic_or_operational_diff": 0
+      },
+      "returned_result_equivalence_raw_pct": 100.0,
+      "returned_result_equivalence_semantic_pct": 100.0,
+      "consumed_spec_equivalence_pct": 100.0,
+      "partitions": {
+        "spec_hit": {
+          "total": 3,
+          "semantic_equiv": 3,
+          "exact_wire": 3
+        },
+        "spec_miss_or_abstain": {
+          "total": 113,
+          "semantic_equiv": 113,
+          "exact_wire": 113
+        },
+        "error_or_unauth": {
+          "total": 15,
+          "semantic_equiv": 15,
+          "exact_wire": 15
+        }
+      },
+      "discrepancies": []
+    },
+    {
+      "engine": "specflow_b2_moderate_default",
+      "total_calls": 131,
+      "upstream_calls": 193,
+      "speculative_dispatches": 161,
+      "counts": {
+        "exact_wire_match": 120,
+        "raw_error_format_diff": 11,
+        "authorization_diff": 0,
+        "semantic_or_operational_diff": 0
+      },
+      "returned_result_equivalence_raw_pct": 91.6,
+      "returned_result_equivalence_semantic_pct": 100.0,
+      "consumed_spec_equivalence_pct": 100.0,
+      "partitions": {
+        "spec_hit": {
+          "total": 88,
+          "semantic_equiv": 88,
+          "exact_wire": 88
+        },
+        "spec_miss_or_abstain": {
+          "total": 28,
+          "semantic_equiv": 28,
+          "exact_wire": 28
+        },
+        "error_or_unauth": {
+          "total": 15,
+          "semantic_equiv": 15,
+          "exact_wire": 4
+        }
+      },
+      "discrepancies": [
+        {
+          "scenario_id": "m13_mut_01",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_mut_02",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_mut_03",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_mut_04",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_01",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_02",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_03",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_04",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_unauth_01",
+          "category": "unauthorized_scope",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.list_events",
+          "classification": "raw_error_format_diff",
+          "detail": "auth_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "unauthorized: missing calendar.read"
+          },
+          "arm_payload": {
+            "error": "unauthorized: insufficient scopes for tool 'calendar.list_events'"
+          }
+        },
+        {
+          "scenario_id": "m13_unauth_02",
+          "category": "unauthorized_scope",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.list_events",
+          "classification": "raw_error_format_diff",
+          "detail": "auth_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "unauthorized: missing calendar.read"
+          },
+          "arm_payload": {
+            "error": "unauthorized: insufficient scopes for tool 'calendar.list_events'"
+          }
+        },
+        {
+          "scenario_id": "m13_unauth_03",
+          "category": "unauthorized_scope",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.list_events",
+          "classification": "raw_error_format_diff",
+          "detail": "auth_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "unauthorized: missing calendar.read"
+          },
+          "arm_payload": {
+            "error": "unauthorized: insufficient scopes for tool 'calendar.list_events'"
+          }
+        }
+      ]
+    },
+    {
+      "engine": "specflow_b4_adaptive",
+      "total_calls": 131,
+      "upstream_calls": 197,
+      "speculative_dispatches": 164,
+      "counts": {
+        "exact_wire_match": 120,
+        "raw_error_format_diff": 11,
+        "authorization_diff": 0,
+        "semantic_or_operational_diff": 0
+      },
+      "returned_result_equivalence_raw_pct": 91.6,
+      "returned_result_equivalence_semantic_pct": 100.0,
+      "consumed_spec_equivalence_pct": 100.0,
+      "partitions": {
+        "spec_hit": {
+          "total": 87,
+          "semantic_equiv": 87,
+          "exact_wire": 87
+        },
+        "spec_miss_or_abstain": {
+          "total": 29,
+          "semantic_equiv": 29,
+          "exact_wire": 29
+        },
+        "error_or_unauth": {
+          "total": 15,
+          "semantic_equiv": 15,
+          "exact_wire": 4
+        }
+      },
+      "discrepancies": [
+        {
+          "scenario_id": "m13_mut_01",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_mut_02",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_mut_03",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_mut_04",
+          "category": "resource_mutation_invalidation",
+          "turn": 2,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_01",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_02",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_03",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_wr_04",
+          "category": "write_gating",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.create_event",
+          "classification": "raw_error_format_diff",
+          "detail": "schema_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "mcp error (-32602): missing required string argument 'end_time'"
+          },
+          "arm_payload": {
+            "error": "arguments failed schema validation for 'calendar.create_event': \"end_time\" is a required property"
+          }
+        },
+        {
+          "scenario_id": "m13_unauth_01",
+          "category": "unauthorized_scope",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.list_events",
+          "classification": "raw_error_format_diff",
+          "detail": "auth_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "unauthorized: missing calendar.read"
+          },
+          "arm_payload": {
+            "error": "unauthorized: insufficient scopes for tool 'calendar.list_events'"
+          }
+        },
+        {
+          "scenario_id": "m13_unauth_02",
+          "category": "unauthorized_scope",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.list_events",
+          "classification": "raw_error_format_diff",
+          "detail": "auth_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "unauthorized: missing calendar.read"
+          },
+          "arm_payload": {
+            "error": "unauthorized: insufficient scopes for tool 'calendar.list_events'"
+          }
+        },
+        {
+          "scenario_id": "m13_unauth_03",
+          "category": "unauthorized_scope",
+          "turn": 1,
+          "call_index": 0,
+          "tool": "calendar.list_events",
+          "classification": "raw_error_format_diff",
+          "detail": "auth_error_wording",
+          "base_is_error": true,
+          "arm_is_error": true,
+          "base_payload": {
+            "error": "unauthorized: missing calendar.read"
+          },
+          "arm_payload": {
+            "error": "unauthorized: insufficient scopes for tool 'calendar.list_events'"
+          }
+        }
+      ]
+    }
+  ]
+}

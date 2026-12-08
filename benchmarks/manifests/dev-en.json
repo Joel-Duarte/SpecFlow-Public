@@ -1,0 +1,46 @@
+{
+  "count": 16,
+  "dev_final_leakage_check": {
+    "passed": true,
+    "synthetic_eval_count": 96,
+    "train_count": 82,
+    "val_count": 38,
+    "violations": 0
+  },
+  "scenario_ids": [
+    "val_007_cal",
+    "train_047_contacts",
+    "train_027_cal_list",
+    "val_010_cal_next",
+    "train_037_contacts",
+    "train_076_write_cal",
+    "val_027_flights",
+    "train_014_wx2",
+    "val_032_calc",
+    "train_073_write_mail",
+    "train_048_email_q",
+    "train_072_write_mail",
+    "train_043_contacts",
+    "train_012_wx2",
+    "train_063_products",
+    "train_016_wx2"
+  ],
+  "scenario_ids_sha256": "81a3fdcf042b1b9ac9c00171c83c1edc55127073c933065afe3e54250941aa5a",
+  "schema_version": 1,
+  "seed": 42,
+  "source_split": "dev",
+  "template_families": [
+    "train_cal_day_roster",
+    "train_contacts_directory",
+    "train_email_correspondence",
+    "train_products_catalog",
+    "train_write_dispatch_email",
+    "train_write_insert_event",
+    "train_wx_outlook_metric",
+    "val_cal_day_summary",
+    "val_cal_next_commit",
+    "val_calc_formula",
+    "val_flights_itinerary"
+  ],
+  "tier": "dev"
+}

@@ -1,0 +1,234 @@
+policy_epoch = 1
+
+[tools."weather.geocode"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 300000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["weather.read"]
+
+[tools."weather.forecast"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["weather.read"]
+
+[tools."wiki.search"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 120000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["web.read"]
+
+[tools."wiki.search".dependent_read]
+tool = "wiki.summary"
+collection_pointer = "/matches"
+value_pointer = "/title"
+argument = "title"
+max_fanout = 1
+
+[tools."wiki.summary"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 120000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["web.read"]
+
+[tools."github.repo_info"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["github.read"]
+
+[tools."github.list_issues"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["github.read"]
+
+[tools."hn.top_stories"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 16384
+requires = ["web.read"]
+
+[tools."hn.summary"]
+effect = "read"
+speculate = false
+cache = false
+sync = false
+context_injection = false
+requires = ["web.read"]
+
+[tools."hn.item"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 120000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["web.read"]
+
+[tools."fs.list_directory"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["files.read"]
+
+[tools."fs.read_file"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["files.read"]
+
+[tools."git.status"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 15000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["git.read"]
+
+[tools."git.log"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["git.read"]
+
+[tools."db.search_contacts"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["db.read"]
+
+[tools."db.search_contacts".dependent_read]
+tool = "db.get_contact"
+collection_pointer = "/matches"
+value_pointer = "/contact_id"
+argument = "contact_id"
+max_fanout = 2
+
+[tools."db.get_contact"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["db.read"]
+
+[tools."db.query_projects"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["db.read"]
+
+[tools."calendar.list_events"]
+effect = "read"
+speculate = true
+cache = true
+sync = true
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["calendar.read"]
+
+[tools."tasks.list"]
+effect = "read"
+speculate = true
+cache = true
+sync = true
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["tasks.read"]
+
+[tools."tasks.create"]
+effect = "write"
+speculate = false
+prepare_locally = true
+commit_requires_authorization = true
+cache = false
+sync = false
+context_injection = false
+max_parallel = 1
+max_result_bytes = 16384
+requires = ["tasks.write"]
+
+[tools."calendar.create_event"]
+effect = "write"
+speculate = false
+prepare_locally = true
+commit_requires_authorization = true
+cache = false
+sync = false
+context_injection = false
+max_parallel = 1
+max_result_bytes = 16384
+requires = ["calendar.write"]

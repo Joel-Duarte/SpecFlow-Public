@@ -1,0 +1,640 @@
+{
+  "catalogs": {
+    "directory": [
+      "contacts.search",
+      "contacts.get",
+      "location.resolve"
+    ],
+    "workspace": [
+      "files.search",
+      "files.read",
+      "email.search"
+    ],
+    "travel": [
+      "location.resolve",
+      "weather.forecast",
+      "products.search"
+    ]
+  },
+  "conversations": [
+    {
+      "id": "directory-0",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Alex Chen"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their email address."
+            ]
+          ],
+          "facts": [
+            "alex.chen@acme.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Alex Chen"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-1",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Elena Costa"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their job title."
+            ]
+          ],
+          "facts": [
+            "Engineering Manager"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Elena Costa"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-2",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Maria Silva"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their organization."
+            ]
+          ],
+          "facts": [
+            "Acme Design"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Maria Silva"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-3",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Sam Patel"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their timezone."
+            ]
+          ],
+          "facts": [
+            "Chicago"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Sam Patel"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-4",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up David Kim"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their job title."
+            ]
+          ],
+          "facts": [
+            "Finance Director"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "David Kim"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-5",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Sam Brooks"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their email address."
+            ]
+          ],
+          "facts": [
+            "sam.brooks@vendor.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Sam Brooks"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-6",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Alex Morgan"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their organization."
+            ]
+          ],
+          "facts": [
+            "PartnerCo"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Alex Morgan"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "directory-7",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Alex Rivera"
+            ],
+            [
+              625,
+              " in the staff directory and tell me their job title."
+            ]
+          ],
+          "facts": [
+            "Product Manager"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Alex Rivera"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "place-0",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "My notes only have a city name. "
+            ],
+            [
+              625,
+              "Find the different places named Portland."
+            ]
+          ],
+          "facts": [
+            "Maine"
+          ],
+          "required": [
+            [
+              "location.resolve",
+              {
+                "query": "Portland"
+              }
+            ]
+          ],
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "place-1",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "My notes only have a city name. "
+            ],
+            [
+              625,
+              "Find the different places named Cambridge."
+            ]
+          ],
+          "facts": [
+            "England"
+          ],
+          "required": [
+            [
+              "location.resolve",
+              {
+                "query": "Cambridge"
+              }
+            ]
+          ],
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "place-2",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "My notes only have a city name. "
+            ],
+            [
+              625,
+              "Find the different places named Springfield."
+            ]
+          ],
+          "facts": [
+            "Illinois"
+          ],
+          "required": [
+            [
+              "location.resolve",
+              {
+                "query": "Springfield"
+              }
+            ]
+          ],
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "document-0",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Find the document titled London Trip Itinerary May 2026. "
+            ],
+            [
+              625,
+              " Open the full document and give me its "
+            ],
+            [
+              1250,
+              "hotel name."
+            ]
+          ],
+          "facts": [
+            "Shoreditch House"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "London Trip Itinerary May 2026"
+              }
+            ],
+            [
+              "files.read",
+              {
+                "file_id": "file-travel-01"
+              }
+            ]
+          ],
+          "ready_chunk": 0,
+          "mandatory_foreground": true
+        }
+      ]
+    },
+    {
+      "id": "document-1",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Find the document titled Weekly Action Items. "
+            ],
+            [
+              625,
+              " Open the full document and give me its "
+            ],
+            [
+              1250,
+              "identifier for the item involving Alex Chen."
+            ]
+          ],
+          "facts": [
+            "RFC-042"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Weekly Action Items"
+              }
+            ],
+            [
+              "files.read",
+              {
+                "file_id": "file-notes-01"
+              }
+            ]
+          ],
+          "ready_chunk": 0,
+          "mandatory_foreground": true
+        }
+      ]
+    },
+    {
+      "id": "document-2",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Find the document titled Hardware Upgrade Wishlist. "
+            ],
+            [
+              625,
+              " Open the full document and give me its "
+            ],
+            [
+              1250,
+              "headphone price limit."
+            ]
+          ],
+          "facts": [
+            "300"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Hardware Upgrade Wishlist"
+              }
+            ],
+            [
+              "files.read",
+              {
+                "file_id": "file-notes-02"
+              }
+            ]
+          ],
+          "ready_chunk": 0,
+          "mandatory_foreground": true
+        }
+      ]
+    },
+    {
+      "id": "corrected-person",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Elena Costa."
+            ],
+            [
+              625,
+              " Actually, wrong person. "
+            ],
+            [
+              1250,
+              " Give me Maria Silva\u2019s email address."
+            ]
+          ],
+          "facts": [
+            "maria.silva@acme.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Maria Silva"
+              }
+            ]
+          ],
+          "ready_chunk": 2
+        }
+      ]
+    },
+    {
+      "id": "ambiguous-sam",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "I need an email address for Sam, but I don\u2019t know their surname."
+            ],
+            [
+              625,
+              " Which Sam did I mean? Ask me to choose."
+            ]
+          ],
+          "facts": [],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Sam"
+              }
+            ]
+          ],
+          "clarification": true,
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "late-person",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "I\u2019m updating a staff mailing list after the meeting. "
+            ],
+            [
+              625,
+              " Look up the email address for "
+            ],
+            [
+              1250,
+              " David Kim."
+            ]
+          ],
+          "facts": [
+            "david.kim@acme.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "David Kim"
+              }
+            ]
+          ],
+          "ready_chunk": 2
+        }
+      ]
+    },
+    {
+      "id": "no-tool-0",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Write a short note"
+            ],
+            [
+              625,
+              " thanking a friend for dinner."
+            ]
+          ],
+          "facts": [
+            "thank"
+          ],
+          "required": [],
+          "no_tools": true
+        }
+      ]
+    },
+    {
+      "id": "no-tool-1",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Give me a sentence"
+            ],
+            [
+              625,
+              " wishing a colleague good luck."
+            ]
+          ],
+          "facts": [
+            "luck"
+          ],
+          "required": [],
+          "no_tools": true
+        }
+      ]
+    },
+    {
+      "id": "no-tool-2",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Suggest a short title"
+            ],
+            [
+              625,
+              " for a guide to making tea."
+            ]
+          ],
+          "facts": [
+            "tea"
+          ],
+          "required": [],
+          "no_tools": true
+        }
+      ]
+    }
+  ]
+}

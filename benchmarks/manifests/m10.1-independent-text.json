@@ -1,0 +1,651 @@
+{
+  "catalogs": {
+    "directory": [
+      "contacts.search",
+      "contacts.get",
+      "location.resolve"
+    ],
+    "workspace": [
+      "files.search",
+      "files.read",
+      "email.search"
+    ],
+    "travel": [
+      "location.resolve",
+      "weather.forecast",
+      "products.search"
+    ],
+    "assistant": [
+      "weather.forecast",
+      "location.resolve",
+      "calendar.next_event",
+      "calendar.list_events",
+      "contacts.search",
+      "contacts.get",
+      "files.search",
+      "files.read",
+      "email.search",
+      "calc.evaluate",
+      "calc.convert_units"
+    ]
+  },
+  "conversations": [
+    {
+      "id": "ind-dir-david",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Check David Kim"
+            ],
+            [
+              600,
+              " in contacts and tell me his role."
+            ]
+          ],
+          "facts": [
+            "Finance Director"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "David Kim"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-maria-tz",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "What timezone is Maria Silva"
+            ],
+            [
+              600,
+              " based in according to my contacts?"
+            ]
+          ],
+          "facts": [
+            "Europe/Lisbon"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Maria Silva"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-elena-phone",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Find Elena Costa's phone number"
+            ],
+            [
+              600,
+              " in my address book."
+            ]
+          ],
+          "facts": [
+            "+351-913-555-0166"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Elena Costa"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-alex-ambig",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Alex"
+            ],
+            [
+              550,
+              " in contacts so I can pick the right person."
+            ]
+          ],
+          "facts": [
+            "Alex Chen",
+            "Alex Rivera"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Alex"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-sam-ambig",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Find Sam in my contacts"
+            ],
+            [
+              550,
+              " and list who matches."
+            ]
+          ],
+          "facts": [
+            "Sam Patel",
+            "Sam Brooks"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Sam"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-followup",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Sam Patel"
+            ],
+            [
+              550,
+              " in the directory."
+            ]
+          ],
+          "facts": [
+            "sam.patel@acme.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Sam Patel"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        },
+        {
+          "chunks": [
+            [
+              0,
+              "What is his phone number?"
+            ],
+            [
+              500,
+              ""
+            ]
+          ],
+          "facts": [
+            "+1-312-555-0177"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Sam Patel"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-corr-person",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Elena Costa."
+            ],
+            [
+              600,
+              " Actually, switch to David Kim."
+            ],
+            [
+              1200,
+              " Tell me his email address."
+            ]
+          ],
+          "facts": [
+            "david.kim@acme.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "David Kim"
+              }
+            ]
+          ],
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "ind-dir-late-person",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "I need the organization and email"
+            ],
+            [
+              600,
+              " from the directory for"
+            ],
+            [
+              1200,
+              " Maria Silva."
+            ]
+          ],
+          "facts": [
+            "Acme Design",
+            "maria.silva@acme.example"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Maria Silva"
+              }
+            ]
+          ],
+          "ready_chunk": 2
+        }
+      ]
+    },
+    {
+      "id": "ind-ws-rfc042",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Find the document titled RFC-042"
+            ],
+            [
+              600,
+              " and summarize its confidence threshold."
+            ]
+          ],
+          "facts": [
+            "0.85"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "RFC-042"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-ws-q3budget",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Search my files for Q3 2026 Budget Notes"
+            ],
+            [
+              650,
+              " and tell me the team travel budget."
+            ]
+          ],
+          "facts": [
+            "48,500"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Q3 2026 Budget Notes"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-ws-wishlist",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Look up Hardware Upgrade Wishlist"
+            ],
+            [
+              600,
+              " in my notes and check the headphone price limit."
+            ]
+          ],
+          "facts": [
+            "300"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Hardware Upgrade Wishlist"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-ws-email-sam",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Check my emails from sam.patel@acme.example"
+            ],
+            [
+              650,
+              " and tell me which city needs clarification."
+            ]
+          ],
+          "facts": [
+            "Springfield"
+          ],
+          "required": [
+            [
+              "email.search",
+              {
+                "query": "sam.patel@acme.example"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-trv-seattle",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "What is the weather forecast in Seattle"
+            ],
+            [
+              600,
+              " tomorrow?"
+            ]
+          ],
+          "facts": [
+            "14",
+            "overcast"
+          ],
+          "required": [
+            [
+              "weather.forecast",
+              {
+                "location": "Seattle"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-trv-tokyo",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Check the weather in Tokyo"
+            ],
+            [
+              550,
+              " for tomorrow."
+            ]
+          ],
+          "facts": [
+            "21",
+            "partly"
+          ],
+          "required": [
+            [
+              "weather.forecast",
+              {
+                "location": "Tokyo"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-trv-portland-ambig",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Resolve the location Portland"
+            ],
+            [
+              550,
+              " and tell me which two states appear."
+            ]
+          ],
+          "facts": [
+            "Oregon",
+            "Maine"
+          ],
+          "required": [
+            [
+              "location.resolve",
+              {
+                "query": "Portland"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-trv-corr-city",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Check the weather in Boston."
+            ],
+            [
+              600,
+              " Actually make it Tokyo instead."
+            ]
+          ],
+          "facts": [
+            "21"
+          ],
+          "required": [
+            [
+              "weather.forecast",
+              {
+                "location": "Tokyo"
+              }
+            ]
+          ],
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "ind-asst-cal-next",
+      "catalog": "assistant",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "When is my next meeting"
+            ],
+            [
+              500,
+              " on the calendar today?"
+            ]
+          ],
+          "facts": [
+            "Architecture Review",
+            "Room 4B"
+          ],
+          "required": [
+            [
+              "calendar.next_event",
+              {}
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-asst-calc-pct",
+      "catalog": "assistant",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Calculate 15% of 320"
+            ],
+            [
+              500,
+              " using the calculator tool."
+            ]
+          ],
+          "facts": [
+            "48"
+          ],
+          "required": [
+            [
+              "calc.evaluate",
+              {}
+            ]
+          ],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-notool-thanks",
+      "catalog": "assistant",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Thanks for your help today,"
+            ],
+            [
+              450,
+              " have a great afternoon."
+            ]
+          ],
+          "facts": [],
+          "required": [],
+          "ready_chunk": 0
+        }
+      ]
+    },
+    {
+      "id": "ind-notool-negation",
+      "catalog": "assistant",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Do not send that email to David yet,"
+            ],
+            [
+              550,
+              " I want to check the numbers first."
+            ]
+          ],
+          "facts": [],
+          "required": [],
+          "ready_chunk": 0
+        }
+      ]
+    }
+  ]
+}

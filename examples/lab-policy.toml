@@ -1,0 +1,191 @@
+policy_epoch = 1
+
+[tools."weather.forecast"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+allow_zero_llm_fast_path = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["weather.read"]
+
+[tools."weather.forecast".equivalence]
+resolve_relative_dates = ["date"]
+omit_defaults = { units = "metric" }
+
+[tools."location.resolve"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 300000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["weather.read"]
+
+[tools."calendar.list_events"]
+effect = "read"
+speculate = true
+cache = true
+sync = true
+context_injection = true
+allow_zero_llm_fast_path = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["calendar.read"]
+
+[tools."calendar.next_event"]
+effect = "read"
+speculate = true
+cache = true
+sync = true
+context_injection = true
+allow_zero_llm_fast_path = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["calendar.read"]
+
+[tools."calendar.create_event"]
+effect = "write"
+speculate = false
+prepare_locally = true
+commit_requires_authorization = true
+cache = false
+sync = false
+context_injection = false
+max_parallel = 1
+max_result_bytes = 32768
+requires = ["calendar.write"]
+
+[tools."email.search"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 30000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["email.read"]
+
+[tools."email.read"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 131072
+requires = ["email.read"]
+
+[tools."email.send"]
+effect = "write"
+speculate = false
+prepare_locally = true
+commit_requires_authorization = true
+cache = false
+sync = false
+context_injection = false
+max_parallel = 1
+max_result_bytes = 32768
+requires = ["email.send"]
+
+[tools."contacts.search"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 120000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["contacts.read"]
+
+[tools."contacts.get"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 120000
+max_parallel = 2
+max_result_bytes = 32768
+requires = ["contacts.read"]
+
+[tools."files.search"]
+effect = "read"
+speculate = true
+cache = true
+sync = true
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["files.read"]
+
+[tools."files.read"]
+effect = "read"
+speculate = true
+cache = true
+sync = true
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 131072
+requires = ["files.read"]
+
+[tools."travel.search_flights"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 60000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["travel.read"]
+
+[tools."products.search"]
+effect = "read"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+max_ttl_ms = 120000
+max_parallel = 2
+max_result_bytes = 65536
+requires = ["products.read"]
+
+[tools."calc.evaluate"]
+effect = "pure"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+allow_zero_llm_fast_path = true
+max_ttl_ms = 300000
+max_parallel = 4
+max_result_bytes = 16384
+requires = []
+
+[tools."calc.convert_units"]
+effect = "pure"
+speculate = true
+cache = true
+sync = false
+context_injection = true
+allow_zero_llm_fast_path = true
+max_ttl_ms = 300000
+max_parallel = 4
+max_result_bytes = 16384
+requires = []
+
+[tools."calc.convert_units".equivalence]
+normalize_json_numbers = true

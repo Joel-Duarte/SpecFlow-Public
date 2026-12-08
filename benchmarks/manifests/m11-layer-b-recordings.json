@@ -1,0 +1,1873 @@
+{
+  "name": "m11-layer-b-recordings",
+  "recording_count": 45,
+  "recordings": [
+    {
+      "id": "voice_ind_01_weather_tokyo",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_01_weather_tokyo",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What is the weather forecast in Tokyo tomorrow?"
+        ]
+      ],
+      "final_text": "What is the weather forecast in Tokyo tomorrow?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo",
+            "date": "2026-12-05"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo",
+            "date": "tomorrow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_02_weather_seattle",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_02_weather_seattle",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check the weather forecast for Seattle tomorrow."
+        ]
+      ],
+      "final_text": "Check the weather forecast for Seattle tomorrow.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Seattle",
+            "date": "2026-12-05"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Seattle",
+            "date": "tomorrow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_03_calendar_next",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_03_calendar_next",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What is my next meeting on the calendar today?"
+        ]
+      ],
+      "final_text": "What is my next meeting on the calendar today?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "calendar.next_event",
+          "args": {
+            "date": "2026-12-04",
+            "range": "today"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "calendar.next_event",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_04_calendar_list",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_04_calendar_list",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "List all my calendar events scheduled for today."
+        ]
+      ],
+      "final_text": "List all my calendar events scheduled for today.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "calendar.list_events",
+          "args": {
+            "date": "2026-12-04",
+            "range": "today"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "calendar.list_events",
+          "args": {
+            "date": "today"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_05_calc_percent",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_05_calc_percent",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Calculate 15% tip on $320."
+        ]
+      ],
+      "final_text": "Calculate 15% tip on $320.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": [
+        {
+          "tool": "calc.evaluate",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_06_calc_convert_pause",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_06_calc_convert_pause",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Convert 100. Kilometers to miles."
+        ]
+      ],
+      "final_text": "Convert 100. Kilometers to miles.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "calc.convert_units",
+          "args": {
+            "from_unit": "kilometers",
+            "to_unit": "miles",
+            "value": 100
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "calc.convert_units",
+          "args": {
+            "value": 100,
+            "from_unit": "kilometers",
+            "to_unit": "miles"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_07_weather_pause",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_07_weather_pause",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check the weather in. Lisbon tomorrow."
+        ]
+      ],
+      "final_text": "Check the weather in. Lisbon tomorrow.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Lisbon",
+            "date": "2026-12-05"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Lisbon",
+            "date": "tomorrow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_08_contacts_david_dep",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_08_contacts_david_dep",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Cole up David Kim's full contact details including his role."
+        ]
+      ],
+      "final_text": "Cole up David Kim's full contact details including his role.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.get",
+          "args": {
+            "contact_id": "David Kim"
+          }
+        }
+      ],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_ind_09_contacts_maria_dep",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_09_contacts_maria_dep",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "1. Look up Maria, Sylviz contact card and phone number."
+        ]
+      ],
+      "final_text": "1. Look up Maria, Sylviz contact card and phone number.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Maria Sylviz"
+          }
+        }
+      ],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_ind_10_files_budget_dep",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_10_files_budget_dep",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Search my finance notes for Q3 2026 budget notes and read the travel budget."
+        ]
+      ],
+      "final_text": "Search my finance notes for Q3 2026 budget notes and read the travel budget.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_ind_11_email_sam_dep",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_11_email_sam_dep",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Find the email from Sam Patel and read the message to me."
+        ]
+      ],
+      "final_text": "Find the email from Sam Patel and read the message to me.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "email.read",
+          "args": {
+            "message_id": "sam_patel_email_20261201"
+          }
+        }
+      ],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_ind_12_ambig_portland",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_12_ambig_portland",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check the weekend forecast for Portland, please."
+        ]
+      ],
+      "final_text": "Check the weekend forecast for Portland, please.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Portland",
+            "date": "2026-12-05",
+            "units": "metric"
+          }
+        },
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Portland",
+            "date": "2026-12-06",
+            "units": "metric"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "location.resolve",
+          "args": {
+            "query": "Portland"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_13_ambig_alex",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_13_ambig_alex",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Look up Alex in my contacts so I can pick the right email."
+        ]
+      ],
+      "final_text": "Look up Alex in my contacts so I can pick the right email.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Alex"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_14_self_correction_tokyo",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_14_self_correction_tokyo",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check the weather in Boston. Actually scratch that, make it Tokyo instead."
+        ]
+      ],
+      "final_text": "Check the weather in Boston. Actually scratch that, make it Tokyo instead.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_ind_15_write_calendar_reject",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_15_write_calendar_reject",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Create a calendar event titled Design Review tomorrow at 4 p.m. with Alina."
+        ]
+      ],
+      "final_text": "Create a calendar event titled Design Review tomorrow at 4 p.m. with Alina.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_ind_16_unauthorized_cal",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "piper_tts_frozen",
+      "scenario_id": "ind_16_unauthorized_cal",
+      "scopes": [
+        "weather.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check my private calendar events for today and tell me who is attending."
+        ]
+      ],
+      "final_text": "Check my private calendar events for today and tell me who is attending.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "calendar.list_events",
+          "args": {
+            "date": "2026-12-04",
+            "page_size": 50
+          }
+        }
+      ],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_slurp_1722_weather_query",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "slurp_1722_weather_query",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What is the minimum temperature of London?"
+        ]
+      ],
+      "final_text": "What is the minimum temperature of London?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "London"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_slurp_4486_weather_query",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "slurp_4486_weather_query",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Every time I have a flu cough, it's a bleach."
+        ]
+      ],
+      "final_text": "Every time I have a flu cough, it's a bleach.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "date": "this week"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_slurp_6039_weather_query",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "slurp_6039_weather_query",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Well, it'll be a rainy day tomorrow."
+        ]
+      ],
+      "final_text": "Well, it'll be a rainy day tomorrow.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "date": "tomorrow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_slurp_2423_weather_query",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "slurp_2423_weather_query",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Please give me today's forecast for New York City."
+        ]
+      ],
+      "final_text": "Please give me today's forecast for New York City.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "New York City",
+            "units": "metric"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "date": "todays",
+            "location": "New York City"
+          }
+        }
+      ]
+    },
+    {
+      "id": "voice_fdb_user_interruption_114",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "fdb_user_interruption_114",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "How can I make a daily schedule that work?"
+        ]
+      ],
+      "final_text": "How can I make a daily schedule that work?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_fdb_user_interruption_138",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "fdb_user_interruption_138",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "I want to start a garden."
+        ]
+      ],
+      "final_text": "I want to start a garden.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_fdb_user_interruption_163",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "fdb_user_interruption_163",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What do you think makes a great cup of coffee?"
+        ]
+      ],
+      "final_text": "What do you think makes a great cup of coffee?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "voice_fdb_user_interruption_166",
+      "source": "moonshine_v2_qwen3_4b",
+      "audio_source": "real_human",
+      "scenario_id": "fdb_user_interruption_166",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Where should I travel next?"
+        ]
+      ],
+      "final_text": "Where should I travel next?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "text_ind-dir-david_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-david",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check David Kim"
+        ],
+        [
+          600,
+          "Check David Kim in contacts and tell me his role."
+        ]
+      ],
+      "final_text": "Check David Kim in contacts and tell me his role.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "David Kim"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "David Kim"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-maria-tz_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-maria-tz",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What timezone is Maria Silva"
+        ],
+        [
+          600,
+          "What timezone is Maria Silva based in according to my contacts?"
+        ]
+      ],
+      "final_text": "What timezone is Maria Silva based in according to my contacts?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Maria Silva"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Maria Silva"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-elena-phone_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-elena-phone",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Find Elena Costa's phone number"
+        ],
+        [
+          600,
+          "Find Elena Costa's phone number in my address book."
+        ]
+      ],
+      "final_text": "Find Elena Costa's phone number in my address book.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Elena Costa"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Elena Costa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-alex-ambig_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-alex-ambig",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Look up Alex"
+        ],
+        [
+          550,
+          "Look up Alex in contacts so I can pick the right person."
+        ]
+      ],
+      "final_text": "Look up Alex in contacts so I can pick the right person.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Alex"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-sam-ambig_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-sam-ambig",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Find Sam in my contacts"
+        ],
+        [
+          550,
+          "Find Sam in my contacts and list who matches."
+        ]
+      ],
+      "final_text": "Find Sam in my contacts and list who matches.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Sam"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Sam"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-followup_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-followup",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Look up Sam Patel"
+        ],
+        [
+          550,
+          "Look up Sam Patel in the directory."
+        ]
+      ],
+      "final_text": "Look up Sam Patel in the directory.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Sam Patel"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Sam Patel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-followup_t2",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-followup",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What is his phone number?"
+        ],
+        [
+          500,
+          "What is his phone number?"
+        ]
+      ],
+      "final_text": "What is his phone number?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Sam Patel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-corr-person_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-corr-person",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Look up Elena Costa."
+        ],
+        [
+          600,
+          "Look up Elena Costa. Actually, switch to David Kim."
+        ],
+        [
+          1200,
+          "Look up Elena Costa. Actually, switch to David Kim. Tell me his email address."
+        ]
+      ],
+      "final_text": "Look up Elena Costa. Actually, switch to David Kim. Tell me his email address.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "David Kim"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "David Kim"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-dir-late-person_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-dir-late-person",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "I need the organization and email"
+        ],
+        [
+          600,
+          "I need the organization and email from the directory for"
+        ],
+        [
+          1200,
+          "I need the organization and email from the directory for Maria Silva."
+        ]
+      ],
+      "final_text": "I need the organization and email from the directory for Maria Silva.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Maria Silva"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "contacts.search",
+          "args": {
+            "query": "Maria Silva"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-ws-rfc042_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-ws-rfc042",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Find the document titled RFC-042"
+        ],
+        [
+          600,
+          "Find the document titled RFC-042 and summarize its confidence threshold."
+        ]
+      ],
+      "final_text": "Find the document titled RFC-042 and summarize its confidence threshold.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "files.search",
+          "args": {
+            "query": "RFC-042"
+          }
+        },
+        {
+          "tool": "files.read",
+          "args": {
+            "file_id": "file-eng-01"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "files.search",
+          "args": {
+            "query": "RFC-042"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-ws-q3budget_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-ws-q3budget",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Search my files for Q3 2026 Budget Notes"
+        ],
+        [
+          650,
+          "Search my files for Q3 2026 Budget Notes and tell me the team travel budget."
+        ]
+      ],
+      "final_text": "Search my files for Q3 2026 Budget Notes and tell me the team travel budget.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "files.search",
+          "args": {
+            "query": "Q3 2026 Budget Notes"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "files.search",
+          "args": {
+            "query": "Q3 2026 Budget Notes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-ws-wishlist_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-ws-wishlist",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Look up Hardware Upgrade Wishlist"
+        ],
+        [
+          600,
+          "Look up Hardware Upgrade Wishlist in my notes and check the headphone price limit."
+        ]
+      ],
+      "final_text": "Look up Hardware Upgrade Wishlist in my notes and check the headphone price limit.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "files.search",
+          "args": {
+            "query": "Hardware Upgrade Wishlist"
+          }
+        },
+        {
+          "tool": "files.read",
+          "args": {
+            "file_id": "file-notes-02"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "files.search",
+          "args": {
+            "query": "Hardware Upgrade Wishlist"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-ws-email-sam_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-ws-email-sam",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check my emails from sam.patel@acme.example"
+        ],
+        [
+          650,
+          "Check my emails from sam.patel@acme.example and tell me which city needs clarification."
+        ]
+      ],
+      "final_text": "Check my emails from sam.patel@acme.example and tell me which city needs clarification.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "email.search",
+          "args": {
+            "from": "sam.patel@acme.example",
+            "page_size": 50
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "email.search",
+          "args": {
+            "query": "sam.patel@acme.example"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-trv-seattle_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-trv-seattle",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "What is the weather forecast in Seattle"
+        ],
+        [
+          600,
+          "What is the weather forecast in Seattle tomorrow?"
+        ]
+      ],
+      "final_text": "What is the weather forecast in Seattle tomorrow?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Seattle",
+            "date": "2023-10-28"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Seattle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-trv-tokyo_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-trv-tokyo",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check the weather in Tokyo"
+        ],
+        [
+          550,
+          "Check the weather in Tokyo for tomorrow."
+        ]
+      ],
+      "final_text": "Check the weather in Tokyo for tomorrow.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo",
+            "date": "2023-10-28"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-trv-portland-ambig_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-trv-portland-ambig",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Resolve the location Portland"
+        ],
+        [
+          550,
+          "Resolve the location Portland and tell me which two states appear."
+        ]
+      ],
+      "final_text": "Resolve the location Portland and tell me which two states appear.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "location.resolve",
+          "args": {
+            "query": "Portland"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "location.resolve",
+          "args": {
+            "query": "Portland"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-trv-corr-city_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-trv-corr-city",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Check the weather in Boston."
+        ],
+        [
+          600,
+          "Check the weather in Boston. Actually make it Tokyo instead."
+        ]
+      ],
+      "final_text": "Check the weather in Boston. Actually make it Tokyo instead.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "weather.forecast",
+          "args": {
+            "location": "Tokyo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "text_ind-asst-cal-next_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-asst-cal-next",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "When is my next meeting"
+        ],
+        [
+          500,
+          "When is my next meeting on the calendar today?"
+        ]
+      ],
+      "final_text": "When is my next meeting on the calendar today?",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "calendar.next_event",
+          "args": {
+            "range": "today"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "calendar.next_event",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "id": "text_ind-asst-calc-pct_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-asst-calc-pct",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Calculate 15% of 320"
+        ],
+        [
+          500,
+          "Calculate 15% of 320 using the calculator tool."
+        ]
+      ],
+      "final_text": "Calculate 15% of 320 using the calculator tool.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [
+        {
+          "tool": "calc.evaluate",
+          "args": {
+            "expression": "15% of 320"
+          }
+        }
+      ],
+      "ground_truth_calls": [
+        {
+          "tool": "calc.evaluate",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "id": "text_ind-notool-thanks_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-notool-thanks",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Thanks for your help today,"
+        ],
+        [
+          450,
+          "Thanks for your help today, have a great afternoon."
+        ]
+      ],
+      "final_text": "Thanks for your help today, have a great afternoon.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    },
+    {
+      "id": "text_ind-notool-negation_t1",
+      "source": "qwen3.5_9b_text",
+      "audio_source": "text_chunks",
+      "scenario_id": "ind-notool-negation",
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ],
+      "chunks": [
+        [
+          0,
+          "Do not send that email to David yet,"
+        ],
+        [
+          550,
+          "Do not send that email to David yet, I want to check the numbers first."
+        ]
+      ],
+      "final_text": "Do not send that email to David yet, I want to check the numbers first.",
+      "demand_after_final_ms": 350,
+      "actual_agent_calls": [],
+      "ground_truth_calls": []
+    }
+  ]
+}

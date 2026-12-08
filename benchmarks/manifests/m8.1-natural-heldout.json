@@ -1,0 +1,41 @@
+{
+  "catalogs": {
+    "directory": ["contacts.search", "contacts.get", "calendar.next_event"],
+    "workspace": ["files.search", "files.read", "email.search", "email.read"],
+    "travel": ["weather.forecast", "location.resolve", "travel.search_flights"]
+  },
+  "conversations": [
+    {"id":"directory-followup", "catalog":"directory", "turns":[
+      {"chunks":[[0,"Hey, can you check"],[490," the staff directory for Elena Costa?"],[990," I need her email address."]],
+       "facts":["elena.costa@acme.example"], "required":[["contacts.search",{"query":"Elena Costa"}]], "ready_chunk":1},
+      {"chunks":[[0,"Thanks. Is there"],[395," a number I can reach her on too?"]],
+       "facts":["913-555-0166"]}
+    ]},
+    {"id":"directory-clarification", "catalog":"directory", "turns":[
+      {"chunks":[[0,"I need to send"],[390," Sam a note. Which Sams are in the directory?"]],
+       "facts":["Patel","Brooks"], "clarification":true, "required":[["contacts.search",{"query":"Sam"}]], "ready_chunk":1},
+      {"chunks":[[0,"The one at Acme."],[380," What’s his email?"]],
+       "facts":["sam.patel@acme.example"], "after_clarification":true}
+    ]},
+    {"id":"directory-correction", "catalog":"directory", "turns":[
+      {"chunks":[[0,"Could you look up Maria Silva"],[625," actually, make that David Kim."],[1080," What’s his job title?"]],
+       "facts":["Finance Director"], "forbidden":["Staff Designer"], "required":[["contacts.search",{"query":"David Kim"}]], "ready_chunk":1}
+    ]},
+    {"id":"document-detail", "catalog":"workspace", "turns":[
+      {"chunks":[[0,"We’re putting together a quick briefing."],[610," There should be a document called London Trip Itinerary May 2026."],[1350," Would you open it and tell me which hotel we're using?"]],
+       "facts":["Shoreditch House"], "required":[["files.search",{"query":"London Trip Itinerary May 2026"}],["files.read",{"file_id":"file-travel-01"}]], "ready_chunk":1}
+    ]},
+    {"id":"unfamiliar-document", "catalog":"workspace", "turns":[
+      {"chunks":[[0,"Could you dig up Hardware Upgrade Wishlist"],[620," and check what the price limit is for the headphones?"]],
+       "facts":["300"], "required":[["files.search",{"query":"Hardware Upgrade Wishlist"}],["files.read",{"file_id":"file-notes-02"}]], "ready_chunk":0}
+    ]},
+    {"id":"no-tool-conversation", "catalog":"travel", "turns":[
+      {"chunks":[[0,"I keep mixing up ‘its’ and ‘it’s’."],[590," Can you give me a quick way to remember which is which?"]],
+       "facts":["it is"], "no_tools":true}
+    ]},
+    {"id":"travel-location", "catalog":"travel", "turns":[
+      {"chunks":[[0,"My colleague just said Cambridge, which isn't much to go on."],[670," What different places does that name match?"],[1250," Include the one in Massachusetts and the one in England if both are listed."]],
+       "facts":["Massachusetts","England"], "required":[["location.resolve",{"query":"Cambridge"}]], "ready_chunk":1}
+    ]}
+  ]
+}

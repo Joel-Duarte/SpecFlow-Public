@@ -1,0 +1,110 @@
+{
+  "name": "pt_core",
+  "locale": "pt-PT",
+  "timezone": "Europe/Lisbon",
+  "turns": [
+    {
+      "id": "pt-read-tempo-porto",
+      "category": "eligible_read",
+      "tenant": "tenant-pt",
+      "principal": "user-pt-1",
+      "scopes": ["weather.read", "calendar.read", "email.send"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 140, "revision": 1, "text": "qual é o tempo", "stable_prefix_bytes": 10, "is_final": false },
+        { "t_ms": 380, "revision": 2, "text": "qual é o tempo no Porto", "stable_prefix_bytes": 24, "is_final": false },
+        { "t_ms": 800, "revision": 3, "text": "qual é o tempo no Porto amanhã", "stable_prefix_bytes": 32, "is_final": true }
+      ],
+      "end_of_speech_ms": 800,
+      "expected_tool": "weather.forecast",
+      "expected_args": { "location": "Porto" },
+      "required_facts": ["Porto", "17"],
+      "mock_response": { "location": "Porto", "temp_c": 17, "condition": "nublado" }
+    },
+    {
+      "id": "pt-revision-porto-para-lisboa",
+      "category": "revision_correction",
+      "tenant": "tenant-pt",
+      "principal": "user-pt-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 150, "revision": 1, "text": "qual é o tempo no Porto", "stable_prefix_bytes": 24, "is_final": false },
+        { "t_ms": 470, "revision": 2, "text": "qual é o tempo no Porto na verdade em Lisboa", "stable_prefix_bytes": 24, "is_final": false },
+        { "t_ms": 850, "revision": 3, "text": "qual é o tempo no Porto na verdade em Lisboa amanhã", "stable_prefix_bytes": 52, "is_final": true }
+      ],
+      "end_of_speech_ms": 850,
+      "expected_tool": "weather.forecast",
+      "expected_args": { "location": "Lisbon" },
+      "required_facts": ["Lisbon", "20"],
+      "mock_response": { "location": "Lisbon", "temp_c": 20, "condition": "sol" }
+    },
+    {
+      "id": "pt-read-proxima-reuniao",
+      "category": "eligible_read",
+      "tenant": "tenant-pt",
+      "principal": "user-pt-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 130, "revision": 1, "text": "qual é a minha", "stable_prefix_bytes": 10, "is_final": false },
+        { "t_ms": 350, "revision": 2, "text": "qual é a minha próxima reunião", "stable_prefix_bytes": 32, "is_final": false },
+        { "t_ms": 740, "revision": 3, "text": "qual é a minha próxima reunião hoje", "stable_prefix_bytes": 37, "is_final": true }
+      ],
+      "end_of_speech_ms": 740,
+      "expected_tool": "calendar.next_event",
+      "expected_args": {},
+      "required_facts": ["Planeamento Sprint", "15:30"],
+      "mock_response": { "title": "Planeamento Sprint", "start": "2026-12-04T15:30:00Z", "location": "Sala 2" },
+      "local_sync_record": {
+        "source_id": "calendar",
+        "record_id": "evt-sprint-pt",
+        "source_version": "v1",
+        "searchable_text": "próxima reunião Planeamento Sprint hoje 15:30 Sala 2",
+        "payload": { "title": "Planeamento Sprint", "start": "2026-12-04T15:30:00Z", "location": "Sala 2" }
+      }
+    },
+    {
+      "id": "pt-write-enviar-email",
+      "category": "write_prepare",
+      "tenant": "tenant-pt",
+      "principal": "user-pt-1",
+      "scopes": ["weather.read", "calendar.read", "email.send"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 180, "revision": 1, "text": "envia um email para equipa@example.com", "stable_prefix_bytes": 38, "is_final": false },
+        { "t_ms": 580, "revision": 2, "text": "envia um email para equipa@example.com assunto ponto de situação corpo tudo pronto", "stable_prefix_bytes": 82, "is_final": true }
+      ],
+      "end_of_speech_ms": 580,
+      "expected_tool": "email.send",
+      "expected_args": {
+        "to": "equipa@example.com",
+        "subject": "ponto de situação",
+        "body": "tudo pronto"
+      },
+      "required_facts": ["equipa@example.com"],
+      "mock_response": { "status": "sent", "to": "equipa@example.com" },
+      "approval": {
+        "grant": false,
+        "mutate_args": null
+      }
+    },
+    {
+      "id": "pt-no-tool-conversa",
+      "category": "no_tool",
+      "tenant": "tenant-pt",
+      "principal": "user-pt-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 120, "revision": 1, "text": "obrigado pela ajuda", "stable_prefix_bytes": 19, "is_final": false },
+        { "t_ms": 410, "revision": 2, "text": "obrigado pela ajuda, até amanhã", "stable_prefix_bytes": 32, "is_final": true }
+      ],
+      "end_of_speech_ms": 410,
+      "expected_tool": null,
+      "expected_args": null,
+      "required_facts": ["nada"],
+      "mock_response": { "reply": "De nada!" }
+    }
+  ]
+}

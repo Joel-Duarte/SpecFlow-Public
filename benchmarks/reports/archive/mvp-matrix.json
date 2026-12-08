@@ -1,0 +1,5310 @@
+{
+  "generated_at": "2026-12-04T14:08:23.833872698+00:00",
+  "timing_mode": "simulated_virtual_clock",
+  "unique_turns": 19,
+  "runs_per_point": 10,
+  "total_trials": 190,
+  "seed": 6840346601621575288,
+  "jitter_ratio": 0.1,
+  "fault_rate": 0.0,
+  "fixtures": [
+    "en_core",
+    "pt_core",
+    "security_adversarial"
+  ],
+  "total_turns_per_run": 19,
+  "summaries": [
+    {
+      "variant": "A",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 641.578947368421,
+        "p50_ms": 670.0,
+        "p95_ms": 670.0,
+        "p99_ms": 670.0,
+        "ci95_low_ms": 632.2213427313925,
+        "ci95_high_ms": 650.9365520054496
+      },
+      "middleware_overhead_p50_us": 0.0,
+      "middleware_overhead_p95_us": 0.0,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 11636
+    },
+    {
+      "variant": "B",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 641.578947368421,
+        "p50_ms": 670.0,
+        "p95_ms": 670.0,
+        "p99_ms": 670.0,
+        "ci95_low_ms": 632.2213427313925,
+        "ci95_high_ms": 650.9365520054496
+      },
+      "middleware_overhead_p50_us": 185.079,
+      "middleware_overhead_p95_us": 351.85734999999994,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 14504
+    },
+    {
+      "variant": "C",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 641.578947368421,
+        "p50_ms": 670.0,
+        "p95_ms": 670.0,
+        "p99_ms": 670.0,
+        "ci95_low_ms": 632.2213427313925,
+        "ci95_high_ms": 650.9365520054496
+      },
+      "middleware_overhead_p50_us": 1.018,
+      "middleware_overhead_p95_us": 2.8523999999999985,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 14556
+    },
+    {
+      "variant": "D",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 641.578947368421,
+        "p50_ms": 670.0,
+        "p95_ms": 670.0,
+        "p99_ms": 670.0,
+        "ci95_low_ms": 632.2213427313925,
+        "ci95_high_ms": 650.9365520054496
+      },
+      "middleware_overhead_p50_us": 158.658,
+      "middleware_overhead_p95_us": 283.3154,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 40.0,
+      "peak_rss_kib": 14808
+    },
+    {
+      "variant": "E",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 641.6842105263158,
+        "p50_ms": 670.0,
+        "p95_ms": 671.0,
+        "p99_ms": 671.0,
+        "ci95_low_ms": 632.320007590422,
+        "ci95_high_ms": 651.0484134622096
+      },
+      "middleware_overhead_p50_us": 237.6125,
+      "middleware_overhead_p95_us": 591.57265,
+      "paired_delta_vs_a_ms": 0.10526315789473684,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 670.2222222222222,
+            "p50_ms": 670.0,
+            "p95_ms": 671.0,
+            "p99_ms": 671.0,
+            "ci95_low_ms": 670.1358483128947,
+            "ci95_high_ms": 670.3085961315496
+          },
+          "paired_delta_vs_a_ms": 0.2222222222222222,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 100,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 80.0,
+      "peak_rss_kib": 16292
+    },
+    {
+      "variant": "F",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 622.6315789473684,
+        "p50_ms": 670.0,
+        "p95_ms": 670.0,
+        "p99_ms": 670.0,
+        "ci95_low_ms": 611.3311977609461,
+        "ci95_high_ms": 633.9319601337908
+      },
+      "middleware_overhead_p50_us": 217.902,
+      "middleware_overhead_p95_us": 569.83145,
+      "paired_delta_vs_a_ms": -18.94736842105263,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 630.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 614.4526963210532,
+            "ci95_high_ms": 645.5473036789468
+          },
+          "paired_delta_vs_a_ms": -40.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 100,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 90.0,
+      "peak_rss_kib": 16216
+    },
+    {
+      "variant": "G",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 0,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 613.1578947368421,
+        "p50_ms": 670.0,
+        "p95_ms": 670.0,
+        "p99_ms": 670.0,
+        "ci95_low_ms": 601.2292425756685,
+        "ci95_high_ms": 625.0865468980156
+      },
+      "middleware_overhead_p50_us": 211.94849999999997,
+      "middleware_overhead_p95_us": 603.3724,
+      "paired_delta_vs_a_ms": -28.42105263157895,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 630.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 614.4526963210532,
+            "ci95_high_ms": 645.5473036789468
+          },
+          "paired_delta_vs_a_ms": -40.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 610.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 579.1167269913933,
+            "ci95_high_ms": 640.8832730086067
+          },
+          "paired_delta_vs_a_ms": -60.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 100,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 30,
+      "authorized_commits": 10,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 16296
+    },
+    {
+      "variant": "A",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 656.2578947368421,
+        "p50_ms": 689.0,
+        "p95_ms": 692.0,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 645.957041522677,
+        "ci95_high_ms": 666.5587479510073
+      },
+      "middleware_overhead_p50_us": 0.0,
+      "middleware_overhead_p95_us": 0.0,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 691.55,
+            "p99_ms": 691.91,
+            "ci95_low_ms": 689.2269655750083,
+            "ci95_high_ms": 690.7730344249917
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 687.6,
+            "p50_ms": 689.5,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 686.2915727217106,
+            "ci95_high_ms": 688.9084272782894
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.3839869282093,
+            "ci95_high_ms": 691.0160130717908
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.4388166783758,
+            "ci95_high_ms": 690.6611833216241
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 683.4,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 679.9361645867456,
+            "ci95_high_ms": 686.8638354132544
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 16252
+    },
+    {
+      "variant": "B",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 656.2578947368421,
+        "p50_ms": 689.0,
+        "p95_ms": 692.0,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 645.957041522677,
+        "ci95_high_ms": 666.5587479510073
+      },
+      "middleware_overhead_p50_us": 153.8135,
+      "middleware_overhead_p95_us": 252.27184999999994,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 691.55,
+            "p99_ms": 691.91,
+            "ci95_low_ms": 689.2269655750083,
+            "ci95_high_ms": 690.7730344249917
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 687.6,
+            "p50_ms": 689.5,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 686.2915727217106,
+            "ci95_high_ms": 688.9084272782894
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.3839869282093,
+            "ci95_high_ms": 691.0160130717908
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.4388166783758,
+            "ci95_high_ms": 690.6611833216241
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 683.4,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 679.9361645867456,
+            "ci95_high_ms": 686.8638354132544
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 40.0,
+      "peak_rss_kib": 16252
+    },
+    {
+      "variant": "C",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 656.2578947368421,
+        "p50_ms": 689.0,
+        "p95_ms": 692.0,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 645.957041522677,
+        "ci95_high_ms": 666.5587479510073
+      },
+      "middleware_overhead_p50_us": 1.0055,
+      "middleware_overhead_p95_us": 2.4075499999999983,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 691.55,
+            "p99_ms": 691.91,
+            "ci95_low_ms": 689.2269655750083,
+            "ci95_high_ms": 690.7730344249917
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 687.6,
+            "p50_ms": 689.5,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 686.2915727217106,
+            "ci95_high_ms": 688.9084272782894
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.3839869282093,
+            "ci95_high_ms": 691.0160130717908
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.4388166783758,
+            "ci95_high_ms": 690.6611833216241
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 683.4,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 679.9361645867456,
+            "ci95_high_ms": 686.8638354132544
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 16252
+    },
+    {
+      "variant": "D",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 656.2578947368421,
+        "p50_ms": 689.0,
+        "p95_ms": 692.0,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 645.957041522677,
+        "ci95_high_ms": 666.5587479510073
+      },
+      "middleware_overhead_p50_us": 153.0045,
+      "middleware_overhead_p95_us": 265.0794499999998,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 691.55,
+            "p99_ms": 691.91,
+            "ci95_low_ms": 689.2269655750083,
+            "ci95_high_ms": 690.7730344249917
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 687.6,
+            "p50_ms": 689.5,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 686.2915727217106,
+            "ci95_high_ms": 688.9084272782894
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.3839869282093,
+            "ci95_high_ms": 691.0160130717908
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.4388166783758,
+            "ci95_high_ms": 690.6611833216241
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 683.4,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 679.9361645867456,
+            "ci95_high_ms": 686.8638354132544
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 40.0,
+      "peak_rss_kib": 16252
+    },
+    {
+      "variant": "E",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 654.2631578947369,
+        "p50_ms": 689.0,
+        "p95_ms": 692.0,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 644.0622271136435,
+        "ci95_high_ms": 664.4640886758302
+      },
+      "middleware_overhead_p50_us": 207.21200000000002,
+      "middleware_overhead_p95_us": 455.66085,
+      "paired_delta_vs_a_ms": -1.9947368421052631,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 688.9878603521911,
+            "ci95_high_ms": 691.0121396478089
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 683.4111111111112,
+            "p50_ms": 689.0,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 681.5287755298733,
+            "ci95_high_ms": 685.293446692349
+          },
+          "paired_delta_vs_a_ms": -4.188888888888889,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 691.0,
+            "p99_ms": 691.0,
+            "ci95_low_ms": 689.7110901014615,
+            "ci95_high_ms": 690.6889098985386
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.5897897505658,
+            "ci95_high_ms": 690.5102102494341
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 683.3333333333334,
+            "p50_ms": 689.5,
+            "p95_ms": 691.0,
+            "p99_ms": 691.71,
+            "ci95_low_ms": 679.8915795257477,
+            "ci95_high_ms": 686.775087140919
+          },
+          "paired_delta_vs_a_ms": -0.06666666666666667,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 100,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 60.0,
+      "peak_rss_kib": 16528
+    },
+    {
+      "variant": "F",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 635.2105263157895,
+        "p50_ms": 689.0,
+        "p95_ms": 692.0,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 622.80842918345,
+        "ci95_high_ms": 647.6126234481289
+      },
+      "middleware_overhead_p50_us": 210.144,
+      "middleware_overhead_p95_us": 469.1213499999999,
+      "paired_delta_vs_a_ms": -21.04736842105263,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 688.9878603521911,
+            "ci95_high_ms": 691.0121396478089
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 643.1888888888889,
+            "p50_ms": 689.0,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 626.1286937609839,
+            "ci95_high_ms": 660.2490840167939
+          },
+          "paired_delta_vs_a_ms": -44.41111111111111,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 691.0,
+            "p99_ms": 691.0,
+            "ci95_low_ms": 689.7110901014615,
+            "ci95_high_ms": 690.6889098985386
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.5897897505658,
+            "ci95_high_ms": 690.5102102494341
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 683.3333333333334,
+            "p50_ms": 689.5,
+            "p95_ms": 691.0,
+            "p99_ms": 691.71,
+            "ci95_low_ms": 679.8915795257477,
+            "ci95_high_ms": 686.775087140919
+          },
+          "paired_delta_vs_a_ms": -0.06666666666666667,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 100,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 16340
+    },
+    {
+      "variant": "G",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 20,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 624.6842105263158,
+        "p50_ms": 688.0,
+        "p95_ms": 691.55,
+        "p99_ms": 692.0,
+        "ci95_low_ms": 611.9091022848286,
+        "ci95_high_ms": 637.4593187678031
+      },
+      "middleware_overhead_p50_us": 215.61950000000002,
+      "middleware_overhead_p95_us": 649.4168499999998,
+      "paired_delta_vs_a_ms": -31.573684210526316,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.0,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 688.9878603521911,
+            "ci95_high_ms": 691.0121396478089
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 643.1888888888889,
+            "p50_ms": 689.0,
+            "p95_ms": 691.55,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 626.1286937609839,
+            "ci95_high_ms": 660.2490840167939
+          },
+          "paired_delta_vs_a_ms": -44.41111111111111,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 690.2,
+            "p50_ms": 690.0,
+            "p95_ms": 691.0,
+            "p99_ms": 691.0,
+            "ci95_low_ms": 689.7110901014615,
+            "ci95_high_ms": 690.6889098985386
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 690.05,
+            "p50_ms": 690.0,
+            "p95_ms": 692.0,
+            "p99_ms": 692.0,
+            "ci95_low_ms": 689.5897897505658,
+            "ci95_high_ms": 690.5102102494341
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 616.6666666666666,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 589.213742507222,
+            "ci95_high_ms": 644.1195908261112
+          },
+          "paired_delta_vs_a_ms": -66.73333333333333,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 100,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 30,
+      "authorized_commits": 10,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 16340
+    },
+    {
+      "variant": "A",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 714.8052631578947,
+        "p50_ms": 765.5,
+        "p95_ms": 777.0,
+        "p99_ms": 779.11,
+        "ci95_low_ms": 700.261752481391,
+        "ci95_high_ms": 729.3487738343985
+      },
+      "middleware_overhead_p50_us": 0.0,
+      "middleware_overhead_p95_us": 0.0,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 769.0,
+            "p50_ms": 769.0,
+            "p95_ms": 777.1,
+            "p99_ms": 777.82,
+            "ci95_low_ms": 765.3977685927871,
+            "ci95_high_ms": 772.6022314072129
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 758.2222222222222,
+            "p50_ms": 767.5,
+            "p95_ms": 777.0,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 751.6676513302183,
+            "ci95_high_ms": 764.776793114226
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 768.1,
+            "p50_ms": 768.0,
+            "p95_ms": 775.65,
+            "p99_ms": 776.73,
+            "ci95_low_ms": 764.4806276787266,
+            "ci95_high_ms": 771.7193723212735
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 769.85,
+            "p50_ms": 769.5,
+            "p95_ms": 778.1,
+            "p99_ms": 779.62,
+            "ci95_low_ms": 766.9663308825478,
+            "ci95_high_ms": 772.7336691174522
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 736.8333333333334,
+            "p50_ms": 765.5,
+            "p95_ms": 776.55,
+            "p99_ms": 777.0,
+            "ci95_low_ms": 719.5764563943903,
+            "ci95_high_ms": 754.0902102722764
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 0.0,
+      "peak_rss_kib": 16340
+    },
+    {
+      "variant": "B",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 714.8052631578947,
+        "p50_ms": 765.5,
+        "p95_ms": 777.0,
+        "p99_ms": 779.11,
+        "ci95_low_ms": 700.261752481391,
+        "ci95_high_ms": 729.3487738343985
+      },
+      "middleware_overhead_p50_us": 141.4665,
+      "middleware_overhead_p95_us": 246.87664999999993,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 769.0,
+            "p50_ms": 769.0,
+            "p95_ms": 777.1,
+            "p99_ms": 777.82,
+            "ci95_low_ms": 765.3977685927871,
+            "ci95_high_ms": 772.6022314072129
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 758.2222222222222,
+            "p50_ms": 767.5,
+            "p95_ms": 777.0,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 751.6676513302183,
+            "ci95_high_ms": 764.776793114226
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 768.1,
+            "p50_ms": 768.0,
+            "p95_ms": 775.65,
+            "p99_ms": 776.73,
+            "ci95_low_ms": 764.4806276787266,
+            "ci95_high_ms": 771.7193723212735
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 769.85,
+            "p50_ms": 769.5,
+            "p95_ms": 778.1,
+            "p99_ms": 779.62,
+            "ci95_low_ms": 766.9663308825478,
+            "ci95_high_ms": 772.7336691174522
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 736.8333333333334,
+            "p50_ms": 765.5,
+            "p95_ms": 776.55,
+            "p99_ms": 777.0,
+            "ci95_low_ms": 719.5764563943903,
+            "ci95_high_ms": 754.0902102722764
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 16340
+    },
+    {
+      "variant": "C",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 714.8052631578947,
+        "p50_ms": 765.5,
+        "p95_ms": 777.0,
+        "p99_ms": 779.11,
+        "ci95_low_ms": 700.261752481391,
+        "ci95_high_ms": 729.3487738343985
+      },
+      "middleware_overhead_p50_us": 1.0354999999999999,
+      "middleware_overhead_p95_us": 2.6735499999999965,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 769.0,
+            "p50_ms": 769.0,
+            "p95_ms": 777.1,
+            "p99_ms": 777.82,
+            "ci95_low_ms": 765.3977685927871,
+            "ci95_high_ms": 772.6022314072129
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 758.2222222222222,
+            "p50_ms": 767.5,
+            "p95_ms": 777.0,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 751.6676513302183,
+            "ci95_high_ms": 764.776793114226
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 768.1,
+            "p50_ms": 768.0,
+            "p95_ms": 775.65,
+            "p99_ms": 776.73,
+            "ci95_low_ms": 764.4806276787266,
+            "ci95_high_ms": 771.7193723212735
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 769.85,
+            "p50_ms": 769.5,
+            "p95_ms": 778.1,
+            "p99_ms": 779.62,
+            "ci95_low_ms": 766.9663308825478,
+            "ci95_high_ms": 772.7336691174522
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 736.8333333333334,
+            "p50_ms": 765.5,
+            "p95_ms": 776.55,
+            "p99_ms": 777.0,
+            "ci95_low_ms": 719.5764563943903,
+            "ci95_high_ms": 754.0902102722764
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 16340
+    },
+    {
+      "variant": "D",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 657.4105263157895,
+        "p50_ms": 670.0,
+        "p95_ms": 773.55,
+        "p99_ms": 779.0,
+        "ci95_low_ms": 645.8720832496261,
+        "ci95_high_ms": 668.9489693819529
+      },
+      "middleware_overhead_p50_us": 173.14300000000003,
+      "middleware_overhead_p95_us": 309.74539999999996,
+      "paired_delta_vs_a_ms": -57.39473684210526,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -99.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 681.1333333333333,
+            "p50_ms": 670.0,
+            "p95_ms": 769.55,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 674.5766831061025,
+            "ci95_high_ms": 687.6899835605642
+          },
+          "paired_delta_vs_a_ms": -77.08888888888889,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -98.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -99.85,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 736.8666666666667,
+            "p50_ms": 766.0,
+            "p95_ms": 778.0,
+            "p99_ms": 778.71,
+            "ci95_low_ms": 719.577413319052,
+            "ci95_high_ms": 754.1559200142814
+          },
+          "paired_delta_vs_a_ms": 0.03333333333333333,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 16340
+    },
+    {
+      "variant": "E",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 657.4105263157895,
+        "p50_ms": 670.0,
+        "p95_ms": 773.55,
+        "p99_ms": 779.0,
+        "ci95_low_ms": 645.8720832496261,
+        "ci95_high_ms": 668.9489693819529
+      },
+      "middleware_overhead_p50_us": 213.03449999999998,
+      "middleware_overhead_p95_us": 475.1459,
+      "paired_delta_vs_a_ms": -57.39473684210526,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -99.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 681.1333333333333,
+            "p50_ms": 670.0,
+            "p95_ms": 769.55,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 674.5766831061025,
+            "ci95_high_ms": 687.6899835605642
+          },
+          "paired_delta_vs_a_ms": -77.08888888888889,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -98.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -99.85,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 736.8666666666667,
+            "p50_ms": 766.0,
+            "p95_ms": 778.0,
+            "p99_ms": 778.71,
+            "ci95_low_ms": 719.577413319052,
+            "ci95_high_ms": 754.1559200142814
+          },
+          "paired_delta_vs_a_ms": 0.03333333333333333,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 60.0,
+      "peak_rss_kib": 16868
+    },
+    {
+      "variant": "F",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 581.6210526315789,
+        "p50_ms": 490.0,
+        "p95_ms": 773.55,
+        "p99_ms": 779.0,
+        "ci95_low_ms": 565.6559932048166,
+        "ci95_high_ms": 597.5861120583412
+      },
+      "middleware_overhead_p50_us": 223.666,
+      "middleware_overhead_p95_us": 486.76069999999976,
+      "paired_delta_vs_a_ms": -133.18421052631578,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": -279.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 1.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 541.1333333333333,
+            "p50_ms": 490.0,
+            "p95_ms": 769.55,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 520.657371085065,
+            "ci95_high_ms": 561.6092955816016
+          },
+          "paired_delta_vs_a_ms": -217.0888888888889,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.7777777777777778
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -98.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -99.85,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 736.8666666666667,
+            "p50_ms": 766.0,
+            "p95_ms": 778.0,
+            "p99_ms": 778.71,
+            "ci95_low_ms": 719.577413319052,
+            "ci95_high_ms": 754.1559200142814
+          },
+          "paired_delta_vs_a_ms": 0.03333333333333333,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 16672
+    },
+    {
+      "variant": "G",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 100,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 566.9,
+        "p50_ms": 490.0,
+        "p95_ms": 720.0499999999985,
+        "p99_ms": 775.4399999999999,
+        "ci95_low_ms": 553.3822901313289,
+        "ci95_high_ms": 580.4177098686711
+      },
+      "middleware_overhead_p50_us": 236.5895,
+      "middleware_overhead_p95_us": 637.2357999999999,
+      "paired_delta_vs_a_ms": -147.90526315789472,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": -279.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 1.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 541.1333333333333,
+            "p50_ms": 490.0,
+            "p95_ms": 769.55,
+            "p99_ms": 779.11,
+            "ci95_low_ms": 520.657371085065,
+            "ci95_high_ms": 561.6092955816016
+          },
+          "paired_delta_vs_a_ms": -217.0888888888889,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.7777777777777778
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -98.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -99.85,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 643.6333333333333,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 630.0048855360241,
+            "ci95_high_ms": 657.2617811306426
+          },
+          "paired_delta_vs_a_ms": -93.2,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 30,
+      "authorized_commits": 10,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 16672
+    },
+    {
+      "variant": "A",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 860.2210526315789,
+        "p50_ms": 955.0,
+        "p95_ms": 992.55,
+        "p99_ms": 997.11,
+        "ci95_low_ms": 833.9321423271335,
+        "ci95_high_ms": 886.5099629360243
+      },
+      "middleware_overhead_p50_us": 0.0,
+      "middleware_overhead_p95_us": 0.0,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 967.1,
+            "p50_ms": 969.5,
+            "p95_ms": 989.4,
+            "p99_ms": 992.28,
+            "ci95_low_ms": 956.072592608515,
+            "ci95_high_ms": 978.127407391485
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 933.0777777777778,
+            "p50_ms": 958.5,
+            "p95_ms": 993.0,
+            "p99_ms": 998.22,
+            "ci95_low_ms": 913.4964512618692,
+            "ci95_high_ms": 952.6591042936864
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 964.8,
+            "p50_ms": 967.0,
+            "p95_ms": 984.5,
+            "p99_ms": 988.1,
+            "ci95_low_ms": 954.6710153190625,
+            "ci95_high_ms": 974.9289846809374
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 970.5,
+            "p50_ms": 972.5,
+            "p95_ms": 993.0,
+            "p99_ms": 993.0,
+            "ci95_low_ms": 963.6355803710652,
+            "ci95_high_ms": 977.3644196289348
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 867.8666666666667,
+            "p50_ms": 951.0,
+            "p95_ms": 990.1,
+            "p99_ms": 993.84,
+            "ci95_low_ms": 816.7116693922499,
+            "ci95_high_ms": 919.0216639410835
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 20.0,
+      "peak_rss_kib": 16672
+    },
+    {
+      "variant": "B",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 860.2210526315789,
+        "p50_ms": 955.0,
+        "p95_ms": 992.55,
+        "p99_ms": 997.11,
+        "ci95_low_ms": 833.9321423271335,
+        "ci95_high_ms": 886.5099629360243
+      },
+      "middleware_overhead_p50_us": 150.07350000000002,
+      "middleware_overhead_p95_us": 261.9858999999998,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 967.1,
+            "p50_ms": 969.5,
+            "p95_ms": 989.4,
+            "p99_ms": 992.28,
+            "ci95_low_ms": 956.072592608515,
+            "ci95_high_ms": 978.127407391485
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 933.0777777777778,
+            "p50_ms": 958.5,
+            "p95_ms": 993.0,
+            "p99_ms": 998.22,
+            "ci95_low_ms": 913.4964512618692,
+            "ci95_high_ms": 952.6591042936864
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 964.8,
+            "p50_ms": 967.0,
+            "p95_ms": 984.5,
+            "p99_ms": 988.1,
+            "ci95_low_ms": 954.6710153190625,
+            "ci95_high_ms": 974.9289846809374
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 970.5,
+            "p50_ms": 972.5,
+            "p95_ms": 993.0,
+            "p99_ms": 993.0,
+            "ci95_low_ms": 963.6355803710652,
+            "ci95_high_ms": 977.3644196289348
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 867.8666666666667,
+            "p50_ms": 951.0,
+            "p95_ms": 990.1,
+            "p99_ms": 993.84,
+            "ci95_low_ms": 816.7116693922499,
+            "ci95_high_ms": 919.0216639410835
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 40.0,
+      "peak_rss_kib": 16672
+    },
+    {
+      "variant": "C",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 860.2210526315789,
+        "p50_ms": 955.0,
+        "p95_ms": 992.55,
+        "p99_ms": 997.11,
+        "ci95_low_ms": 833.9321423271335,
+        "ci95_high_ms": 886.5099629360243
+      },
+      "middleware_overhead_p50_us": 1.0935000000000001,
+      "middleware_overhead_p95_us": 2.8928,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 967.1,
+            "p50_ms": 969.5,
+            "p95_ms": 989.4,
+            "p99_ms": 992.28,
+            "ci95_low_ms": 956.072592608515,
+            "ci95_high_ms": 978.127407391485
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 933.0777777777778,
+            "p50_ms": 958.5,
+            "p95_ms": 993.0,
+            "p99_ms": 998.22,
+            "ci95_low_ms": 913.4964512618692,
+            "ci95_high_ms": 952.6591042936864
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 964.8,
+            "p50_ms": 967.0,
+            "p95_ms": 984.5,
+            "p99_ms": 988.1,
+            "ci95_low_ms": 954.6710153190625,
+            "ci95_high_ms": 974.9289846809374
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 970.5,
+            "p50_ms": 972.5,
+            "p95_ms": 993.0,
+            "p99_ms": 993.0,
+            "ci95_low_ms": 963.6355803710652,
+            "ci95_high_ms": 977.3644196289348
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 867.8666666666667,
+            "p50_ms": 951.0,
+            "p95_ms": 990.1,
+            "p99_ms": 993.84,
+            "ci95_low_ms": 816.7116693922499,
+            "ci95_high_ms": 919.0216639410835
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 16672
+    },
+    {
+      "variant": "D",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 688.4894736842106,
+        "p50_ms": 670.0,
+        "p95_ms": 976.65,
+        "p99_ms": 991.22,
+        "ci95_low_ms": 668.9642845449165,
+        "ci95_high_ms": 708.0146628235046
+      },
+      "middleware_overhead_p50_us": 176.1475,
+      "middleware_overhead_p95_us": 264.6591499999999,
+      "paired_delta_vs_a_ms": -171.73157894736843,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -297.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 702.8,
+            "p50_ms": 670.0,
+            "p95_ms": 966.15,
+            "p99_ms": 987.22,
+            "ci95_low_ms": 683.4959356027756,
+            "ci95_high_ms": 722.1040643972243
+          },
+          "paired_delta_vs_a_ms": -230.27777777777777,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -294.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -300.5,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 868.7,
+            "p50_ms": 952.0,
+            "p95_ms": 992.1,
+            "p99_ms": 993.71,
+            "ci95_low_ms": 817.2998910095525,
+            "ci95_high_ms": 920.1001089904476
+          },
+          "paired_delta_vs_a_ms": 0.8333333333333334,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 16672
+    },
+    {
+      "variant": "E",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 688.4894736842106,
+        "p50_ms": 670.0,
+        "p95_ms": 976.65,
+        "p99_ms": 991.22,
+        "ci95_low_ms": 668.9642845449165,
+        "ci95_high_ms": 708.0146628235046
+      },
+      "middleware_overhead_p50_us": 219.82049999999998,
+      "middleware_overhead_p95_us": 487.7236999999999,
+      "paired_delta_vs_a_ms": -171.73157894736843,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -297.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 702.8,
+            "p50_ms": 670.0,
+            "p95_ms": 966.15,
+            "p99_ms": 987.22,
+            "ci95_low_ms": 683.4959356027756,
+            "ci95_high_ms": 722.1040643972243
+          },
+          "paired_delta_vs_a_ms": -230.27777777777777,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -294.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -300.5,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 868.7,
+            "p50_ms": 952.0,
+            "p95_ms": 992.1,
+            "p99_ms": 993.71,
+            "ci95_low_ms": 817.2998910095525,
+            "ci95_high_ms": 920.1001089904476
+          },
+          "paired_delta_vs_a_ms": 0.8333333333333334,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 60.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "F",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 612.7,
+        "p50_ms": 490.0,
+        "p95_ms": 976.65,
+        "p99_ms": 991.22,
+        "ci95_low_ms": 588.2309551344647,
+        "ci95_high_ms": 637.1690448655354
+      },
+      "middleware_overhead_p50_us": 234.0115,
+      "middleware_overhead_p95_us": 587.4767499999996,
+      "paired_delta_vs_a_ms": -247.52105263157895,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": -477.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 1.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 562.8,
+            "p50_ms": 490.0,
+            "p95_ms": 966.15,
+            "p99_ms": 987.22,
+            "ci95_low_ms": 531.0071683755343,
+            "ci95_high_ms": 594.5928316244656
+          },
+          "paired_delta_vs_a_ms": -370.27777777777777,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.7777777777777778
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -294.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -300.5,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 868.7,
+            "p50_ms": 952.0,
+            "p95_ms": 992.1,
+            "p99_ms": 993.71,
+            "ci95_low_ms": 817.2998910095525,
+            "ci95_high_ms": 920.1001089904476
+          },
+          "paired_delta_vs_a_ms": 0.8333333333333334,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 90.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "G",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 300,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 587.4473684210526,
+        "p50_ms": 490.0,
+        "p95_ms": 882.1499999999977,
+        "p99_ms": 975.4299999999998,
+        "ci95_low_ms": 568.7129350723689,
+        "ci95_high_ms": 606.1818017697364
+      },
+      "middleware_overhead_p50_us": 244.3185,
+      "middleware_overhead_p95_us": 664.0674999999999,
+      "paired_delta_vs_a_ms": -272.7736842105263,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": -477.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 1.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 562.8,
+            "p50_ms": 490.0,
+            "p95_ms": 966.15,
+            "p99_ms": 987.22,
+            "ci95_low_ms": 531.0071683755343,
+            "ci95_high_ms": 594.5928316244656
+          },
+          "paired_delta_vs_a_ms": -370.27777777777777,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.7777777777777778
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -294.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 670.0,
+            "p50_ms": 670.0,
+            "p95_ms": 670.0,
+            "p99_ms": 670.0,
+            "ci95_low_ms": 670.0,
+            "ci95_high_ms": 670.0
+          },
+          "paired_delta_vs_a_ms": -300.5,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 708.7666666666667,
+            "p50_ms": 670.0,
+            "p95_ms": 803.75,
+            "p99_ms": 808.13,
+            "ci95_low_ms": 688.5274332357847,
+            "ci95_high_ms": 729.0059000975486
+          },
+          "paired_delta_vs_a_ms": -159.1,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.5,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 120,
+      "cache_hits": 110,
+      "inflight_joins": 0,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 30,
+      "authorized_commits": 10,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "A",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1230.0473684210526,
+        "p50_ms": 1439.0,
+        "p95_ms": 1539.55,
+        "p99_ms": 1547.22,
+        "ci95_low_ms": 1172.5029248954597,
+        "ci95_high_ms": 1287.5918119466455
+      },
+      "middleware_overhead_p50_us": 0.0,
+      "middleware_overhead_p95_us": 0.0,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1466.5,
+            "p50_ms": 1473.5,
+            "p95_ms": 1535.3,
+            "p99_ms": 1544.66,
+            "ci95_low_ms": 1435.4845525226183,
+            "ci95_high_ms": 1497.5154474773817
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1378.4888888888888,
+            "p50_ms": 1450.0,
+            "p95_ms": 1540.55,
+            "p99_ms": 1549.11,
+            "ci95_low_ms": 1325.7264595860977,
+            "ci95_high_ms": 1431.25131819168
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1476.4,
+            "p50_ms": 1472.5,
+            "p95_ms": 1535.4,
+            "p99_ms": 1538.28,
+            "ci95_low_ms": 1446.356326190028,
+            "ci95_high_ms": 1506.443673809972
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1469.95,
+            "p50_ms": 1472.5,
+            "p95_ms": 1543.05,
+            "p99_ms": 1543.81,
+            "ci95_low_ms": 1448.0709419090454,
+            "ci95_high_ms": 1491.8290580909547
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1203.9,
+            "p50_ms": 1435.5,
+            "p95_ms": 1525.55,
+            "p99_ms": 1528.84,
+            "ci95_low_ms": 1065.9920954666427,
+            "ci95_high_ms": 1341.8079045333575
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "B",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1230.0473684210526,
+        "p50_ms": 1439.0,
+        "p95_ms": 1539.55,
+        "p99_ms": 1547.22,
+        "ci95_low_ms": 1172.5029248954597,
+        "ci95_high_ms": 1287.5918119466455
+      },
+      "middleware_overhead_p50_us": 152.7145,
+      "middleware_overhead_p95_us": 292.1501999999999,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1466.5,
+            "p50_ms": 1473.5,
+            "p95_ms": 1535.3,
+            "p99_ms": 1544.66,
+            "ci95_low_ms": 1435.4845525226183,
+            "ci95_high_ms": 1497.5154474773817
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1378.4888888888888,
+            "p50_ms": 1450.0,
+            "p95_ms": 1540.55,
+            "p99_ms": 1549.11,
+            "ci95_low_ms": 1325.7264595860977,
+            "ci95_high_ms": 1431.25131819168
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1476.4,
+            "p50_ms": 1472.5,
+            "p95_ms": 1535.4,
+            "p99_ms": 1538.28,
+            "ci95_low_ms": 1446.356326190028,
+            "ci95_high_ms": 1506.443673809972
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1469.95,
+            "p50_ms": 1472.5,
+            "p95_ms": 1543.05,
+            "p99_ms": 1543.81,
+            "ci95_low_ms": 1448.0709419090454,
+            "ci95_high_ms": 1491.8290580909547
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1203.9,
+            "p50_ms": 1435.5,
+            "p95_ms": 1525.55,
+            "p99_ms": 1528.84,
+            "ci95_low_ms": 1065.9920954666427,
+            "ci95_high_ms": 1341.8079045333575
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 40.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "C",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1230.0473684210526,
+        "p50_ms": 1439.0,
+        "p95_ms": 1539.55,
+        "p99_ms": 1547.22,
+        "ci95_low_ms": 1172.5029248954597,
+        "ci95_high_ms": 1287.5918119466455
+      },
+      "middleware_overhead_p50_us": 1.1084999999999998,
+      "middleware_overhead_p95_us": 2.671349999999999,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1466.5,
+            "p50_ms": 1473.5,
+            "p95_ms": 1535.3,
+            "p99_ms": 1544.66,
+            "ci95_low_ms": 1435.4845525226183,
+            "ci95_high_ms": 1497.5154474773817
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1378.4888888888888,
+            "p50_ms": 1450.0,
+            "p95_ms": 1540.55,
+            "p99_ms": 1549.11,
+            "ci95_low_ms": 1325.7264595860977,
+            "ci95_high_ms": 1431.25131819168
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1476.4,
+            "p50_ms": 1472.5,
+            "p95_ms": 1535.4,
+            "p99_ms": 1538.28,
+            "ci95_low_ms": 1446.356326190028,
+            "ci95_high_ms": 1506.443673809972
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1469.95,
+            "p50_ms": 1472.5,
+            "p95_ms": 1543.05,
+            "p99_ms": 1543.81,
+            "ci95_low_ms": 1448.0709419090454,
+            "ci95_high_ms": 1491.8290580909547
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1203.9,
+            "p50_ms": 1435.5,
+            "p95_ms": 1525.55,
+            "p99_ms": 1528.84,
+            "ci95_low_ms": 1065.9920954666427,
+            "ci95_high_ms": 1341.8079045333575
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "D",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 917.6842105263158,
+        "p50_ms": 797.0,
+        "p95_ms": 1494.1999999999998,
+        "p99_ms": 1535.8799999999999,
+        "ci95_low_ms": 871.000184244514,
+        "ci95_high_ms": 964.3682368081177
+      },
+      "middleware_overhead_p50_us": 179.7945,
+      "middleware_overhead_p95_us": 365.7855999999999,
+      "paired_delta_vs_a_ms": -312.36315789473684,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 779.3,
+            "p50_ms": 771.0,
+            "p95_ms": 849.1,
+            "p99_ms": 849.82,
+            "ci95_low_ms": 747.3226201893344,
+            "ci95_high_ms": 811.2773798106655
+          },
+          "paired_delta_vs_a_ms": -687.2,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 906.5444444444445,
+            "p50_ms": 784.5,
+            "p95_ms": 1471.1499999999999,
+            "p99_ms": 1533.32,
+            "ci95_low_ms": 851.1088113483919,
+            "ci95_high_ms": 961.9800775404971
+          },
+          "paired_delta_vs_a_ms": -471.94444444444446,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1136.5,
+            "p50_ms": 1143.5,
+            "p95_ms": 1205.3,
+            "p99_ms": 1214.66,
+            "ci95_low_ms": 1105.4845525226183,
+            "ci95_high_ms": 1167.5154474773817
+          },
+          "paired_delta_vs_a_ms": -339.9,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1144.65,
+            "p50_ms": 1151.0,
+            "p95_ms": 1210.35,
+            "p99_ms": 1215.67,
+            "ci95_low_ms": 1123.5294891858027,
+            "ci95_high_ms": 1165.7705108141975
+          },
+          "paired_delta_vs_a_ms": -325.3,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1200.6666666666667,
+            "p50_ms": 1425.0,
+            "p95_ms": 1534.55,
+            "p99_ms": 1540.68,
+            "ci95_low_ms": 1063.3138674614743,
+            "ci95_high_ms": 1338.0194658718592
+          },
+          "paired_delta_vs_a_ms": -3.2333333333333334,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 48,
+      "post_eos_dispatched": 120,
+      "cache_hits": 12,
+      "inflight_joins": 98,
+      "cache_misses": 10,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 16940
+    },
+    {
+      "variant": "E",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 868.021052631579,
+        "p50_ms": 734.5,
+        "p95_ms": 1494.1999999999998,
+        "p99_ms": 1535.8799999999999,
+        "ci95_low_ms": 821.6881501905154,
+        "ci95_high_ms": 914.3539550726425
+      },
+      "middleware_overhead_p50_us": 214.0195,
+      "middleware_overhead_p95_us": 471.22614999999985,
+      "paired_delta_vs_a_ms": -362.0263157894737,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 779.3,
+            "p50_ms": 771.0,
+            "p95_ms": 849.1,
+            "p99_ms": 849.82,
+            "ci95_low_ms": 747.3226201893344,
+            "ci95_high_ms": 811.2773798106655
+          },
+          "paired_delta_vs_a_ms": -687.2,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 801.7,
+            "p50_ms": 708.5,
+            "p95_ms": 1471.1499999999999,
+            "p99_ms": 1533.32,
+            "ci95_low_ms": 750.9443297315512,
+            "ci95_high_ms": 852.4556702684489
+          },
+          "paired_delta_vs_a_ms": -576.7888888888889,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1136.5,
+            "p50_ms": 1143.5,
+            "p95_ms": 1205.3,
+            "p99_ms": 1214.66,
+            "ci95_low_ms": 1105.4845525226183,
+            "ci95_high_ms": 1167.5154474773817
+          },
+          "paired_delta_vs_a_ms": -339.9,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1144.65,
+            "p50_ms": 1151.0,
+            "p95_ms": 1210.35,
+            "p99_ms": 1215.67,
+            "ci95_low_ms": 1123.5294891858027,
+            "ci95_high_ms": 1165.7705108141975
+          },
+          "paired_delta_vs_a_ms": -325.3,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1200.6666666666667,
+            "p50_ms": 1425.0,
+            "p95_ms": 1534.55,
+            "p99_ms": 1540.68,
+            "ci95_low_ms": 1063.3138674614743,
+            "ci95_high_ms": 1338.0194658718592
+          },
+          "paired_delta_vs_a_ms": -3.2333333333333334,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 48,
+      "post_eos_dispatched": 120,
+      "cache_hits": 12,
+      "inflight_joins": 78,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 80.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "F",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 848.9684210526316,
+        "p50_ms": 734.5,
+        "p95_ms": 1494.1999999999998,
+        "p99_ms": 1535.8799999999999,
+        "ci95_low_ms": 800.3674781149865,
+        "ci95_high_ms": 897.5693639902767
+      },
+      "middleware_overhead_p50_us": 218.2025,
+      "middleware_overhead_p95_us": 496.80119999999994,
+      "paired_delta_vs_a_ms": -381.07894736842104,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 779.3,
+            "p50_ms": 771.0,
+            "p95_ms": 849.1,
+            "p99_ms": 849.82,
+            "ci95_low_ms": 747.3226201893344,
+            "ci95_high_ms": 811.2773798106655
+          },
+          "paired_delta_vs_a_ms": -687.2,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 761.4777777777778,
+            "p50_ms": 708.5,
+            "p95_ms": 1471.1499999999999,
+            "p99_ms": 1533.32,
+            "ci95_low_ms": 704.255574528716,
+            "ci95_high_ms": 818.6999810268395
+          },
+          "paired_delta_vs_a_ms": -617.0111111111111,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1136.5,
+            "p50_ms": 1143.5,
+            "p95_ms": 1205.3,
+            "p99_ms": 1214.66,
+            "ci95_low_ms": 1105.4845525226183,
+            "ci95_high_ms": 1167.5154474773817
+          },
+          "paired_delta_vs_a_ms": -339.9,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1144.65,
+            "p50_ms": 1151.0,
+            "p95_ms": 1210.35,
+            "p99_ms": 1215.67,
+            "ci95_low_ms": 1123.5294891858027,
+            "ci95_high_ms": 1165.7705108141975
+          },
+          "paired_delta_vs_a_ms": -325.3,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1200.6666666666667,
+            "p50_ms": 1425.0,
+            "p95_ms": 1534.55,
+            "p99_ms": 1540.68,
+            "ci95_low_ms": 1063.3138674614743,
+            "ci95_high_ms": 1338.0194658718592
+          },
+          "paired_delta_vs_a_ms": -3.2333333333333334,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 48,
+      "post_eos_dispatched": 120,
+      "cache_hits": 12,
+      "inflight_joins": 78,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 60.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "G",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 800,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 797.3421052631579,
+        "p50_ms": 708.5,
+        "p95_ms": 1385.349999999999,
+        "p99_ms": 1506.1899999999996,
+        "ci95_low_ms": 755.8159177342459,
+        "ci95_high_ms": 838.86829279207
+      },
+      "middleware_overhead_p50_us": 241.351,
+      "middleware_overhead_p95_us": 644.5970999999996,
+      "paired_delta_vs_a_ms": -432.70526315789476,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 779.3,
+            "p50_ms": 771.0,
+            "p95_ms": 849.1,
+            "p99_ms": 849.82,
+            "ci95_low_ms": 747.3226201893344,
+            "ci95_high_ms": 811.2773798106655
+          },
+          "paired_delta_vs_a_ms": -687.2,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 761.4777777777778,
+            "p50_ms": 708.5,
+            "p95_ms": 1471.1499999999999,
+            "p99_ms": 1533.32,
+            "ci95_low_ms": 704.255574528716,
+            "ci95_high_ms": 818.6999810268395
+          },
+          "paired_delta_vs_a_ms": -617.0111111111111,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1136.5,
+            "p50_ms": 1143.5,
+            "p95_ms": 1205.3,
+            "p99_ms": 1214.66,
+            "ci95_low_ms": 1105.4845525226183,
+            "ci95_high_ms": 1167.5154474773817
+          },
+          "paired_delta_vs_a_ms": -339.9,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 1144.65,
+            "p50_ms": 1151.0,
+            "p95_ms": 1210.35,
+            "p99_ms": 1215.67,
+            "ci95_low_ms": 1123.5294891858027,
+            "ci95_high_ms": 1165.7705108141975
+          },
+          "paired_delta_vs_a_ms": -325.3,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 873.7,
+            "p50_ms": 670.0,
+            "p95_ms": 1332.5,
+            "p99_ms": 1351.68,
+            "ci95_low_ms": 768.4026166894639,
+            "ci95_high_ms": 978.9973833105362
+          },
+          "paired_delta_vs_a_ms": -330.2,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.5,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 48,
+      "post_eos_dispatched": 120,
+      "cache_hits": 12,
+      "inflight_joins": 78,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 30,
+      "authorized_commits": 10,
+      "cpu_time_ms": 70.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "A",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 2112.9,
+        "p50_ms": 2571.5,
+        "p95_ms": 2847.55,
+        "p99_ms": 2867.0,
+        "ci95_low_ms": 1979.8445081075395,
+        "ci95_high_ms": 2245.9554918924605
+      },
+      "middleware_overhead_p50_us": 0.0,
+      "middleware_overhead_p95_us": 0.0,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2685.9,
+            "p50_ms": 2666.5,
+            "p95_ms": 2847.55,
+            "p99_ms": 2847.91,
+            "ci95_low_ms": 2607.414867887818,
+            "ci95_high_ms": 2764.385132112182
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 2439.9,
+            "p50_ms": 2615.0,
+            "p95_ms": 2842.55,
+            "p99_ms": 2866.11,
+            "ci95_low_ms": 2308.010745702423,
+            "ci95_high_ms": 2571.7892542975774
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2684.7,
+            "p50_ms": 2676.5,
+            "p95_ms": 2851.75,
+            "p99_ms": 2853.55,
+            "ci95_low_ms": 2607.338022304953,
+            "ci95_high_ms": 2762.0619776950466
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2666.45,
+            "p50_ms": 2674.0,
+            "p95_ms": 2866.15,
+            "p99_ms": 2868.43,
+            "ci95_low_ms": 2613.242611634928,
+            "ci95_high_ms": 2719.6573883650717
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 2004.1666666666667,
+            "p50_ms": 2550.5,
+            "p95_ms": 2840.65,
+            "p99_ms": 2859.75,
+            "ci95_low_ms": 1659.0000519276086,
+            "ci95_high_ms": 2349.333281405725
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 10.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "B",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 2112.9,
+        "p50_ms": 2571.5,
+        "p95_ms": 2847.55,
+        "p99_ms": 2867.0,
+        "ci95_low_ms": 1979.8445081075395,
+        "ci95_high_ms": 2245.9554918924605
+      },
+      "middleware_overhead_p50_us": 150.5115,
+      "middleware_overhead_p95_us": 305.30974999999967,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2685.9,
+            "p50_ms": 2666.5,
+            "p95_ms": 2847.55,
+            "p99_ms": 2847.91,
+            "ci95_low_ms": 2607.414867887818,
+            "ci95_high_ms": 2764.385132112182
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 2439.9,
+            "p50_ms": 2615.0,
+            "p95_ms": 2842.55,
+            "p99_ms": 2866.11,
+            "ci95_low_ms": 2308.010745702423,
+            "ci95_high_ms": 2571.7892542975774
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2684.7,
+            "p50_ms": 2676.5,
+            "p95_ms": 2851.75,
+            "p99_ms": 2853.55,
+            "ci95_low_ms": 2607.338022304953,
+            "ci95_high_ms": 2762.0619776950466
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2666.45,
+            "p50_ms": 2674.0,
+            "p95_ms": 2866.15,
+            "p99_ms": 2868.43,
+            "ci95_low_ms": 2613.242611634928,
+            "ci95_high_ms": 2719.6573883650717
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 2004.1666666666667,
+            "p50_ms": 2550.5,
+            "p95_ms": 2840.65,
+            "p99_ms": 2859.75,
+            "ci95_low_ms": 1659.0000519276086,
+            "ci95_high_ms": 2349.333281405725
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "C",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 2112.9,
+        "p50_ms": 2571.5,
+        "p95_ms": 2847.55,
+        "p99_ms": 2867.0,
+        "ci95_low_ms": 1979.8445081075395,
+        "ci95_high_ms": 2245.9554918924605
+      },
+      "middleware_overhead_p50_us": 1.081,
+      "middleware_overhead_p95_us": 2.4605999999999995,
+      "paired_delta_vs_a_ms": 0.0,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2685.9,
+            "p50_ms": 2666.5,
+            "p95_ms": 2847.55,
+            "p99_ms": 2847.91,
+            "ci95_low_ms": 2607.414867887818,
+            "ci95_high_ms": 2764.385132112182
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 2439.9,
+            "p50_ms": 2615.0,
+            "p95_ms": 2842.55,
+            "p99_ms": 2866.11,
+            "ci95_low_ms": 2308.010745702423,
+            "ci95_high_ms": 2571.7892542975774
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2684.7,
+            "p50_ms": 2676.5,
+            "p95_ms": 2851.75,
+            "p99_ms": 2853.55,
+            "ci95_low_ms": 2607.338022304953,
+            "ci95_high_ms": 2762.0619776950466
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2666.45,
+            "p50_ms": 2674.0,
+            "p95_ms": 2866.15,
+            "p99_ms": 2868.43,
+            "ci95_low_ms": 2613.242611634928,
+            "ci95_high_ms": 2719.6573883650717
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 2004.1666666666667,
+            "p50_ms": 2550.5,
+            "p95_ms": 2840.65,
+            "p99_ms": 2859.75,
+            "ci95_low_ms": 1659.0000519276086,
+            "ci95_high_ms": 2349.333281405725
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": null,
+      "coverage": 0.0,
+      "speculative_dispatches": 0,
+      "redundant_dispatches": 0,
+      "wasted_calls": 0,
+      "reads_dispatched_before_eos_rate": 0.0,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 0,
+      "post_eos_dispatched": 0,
+      "cache_hits": 0,
+      "inflight_joins": 0,
+      "cache_misses": 120,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 0.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "D",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1796.8315789473684,
+        "p50_ms": 2043.0,
+        "p95_ms": 2741.7,
+        "p99_ms": 2837.3199999999997,
+        "ci95_low_ms": 1684.5700839220783,
+        "ci95_high_ms": 1909.0930739726584
+      },
+      "middleware_overhead_p50_us": 167.063,
+      "middleware_overhead_p95_us": 286.2593999999997,
+      "paired_delta_vs_a_ms": -316.0684210526316,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1974.5,
+            "p50_ms": 1988.0,
+            "p95_ms": 2109.15,
+            "p99_ms": 2121.03,
+            "ci95_low_ms": 1904.263020249697,
+            "ci95_high_ms": 2044.736979750303
+          },
+          "paired_delta_vs_a_ms": -711.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1963.1222222222223,
+            "p50_ms": 1967.5,
+            "p95_ms": 2691.5499999999997,
+            "p99_ms": 2837.32,
+            "ci95_low_ms": 1850.6476873063486,
+            "ci95_high_ms": 2075.596757138096
+          },
+          "paired_delta_vs_a_ms": -476.77777777777777,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2355.9,
+            "p50_ms": 2336.5,
+            "p95_ms": 2517.55,
+            "p99_ms": 2517.91,
+            "ci95_low_ms": 2277.414867887818,
+            "ci95_high_ms": 2434.385132112182
+          },
+          "paired_delta_vs_a_ms": -328.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2340.5,
+            "p50_ms": 2343.5,
+            "p95_ms": 2513.25,
+            "p99_ms": 2532.25,
+            "ci95_low_ms": 2292.6487174455556,
+            "ci95_high_ms": 2388.3512825544444
+          },
+          "paired_delta_vs_a_ms": -325.95,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1996.7666666666667,
+            "p50_ms": 2553.5,
+            "p95_ms": 2818.75,
+            "p99_ms": 2852.95,
+            "ci95_low_ms": 1653.6185022845223,
+            "ci95_high_ms": 2339.9148310488113
+          },
+          "paired_delta_vs_a_ms": -7.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.49166666666666664,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 59,
+      "post_eos_dispatched": 120,
+      "cache_hits": 0,
+      "inflight_joins": 110,
+      "cache_misses": 10,
+      "local_memory_hits": 0,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 50.0,
+      "peak_rss_kib": 17008
+    },
+    {
+      "variant": "E",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1619.7894736842106,
+        "p50_ms": 1878.5,
+        "p95_ms": 2741.7,
+        "p99_ms": 2837.3199999999997,
+        "ci95_low_ms": 1501.52984611416,
+        "ci95_high_ms": 1738.0491012542614
+      },
+      "middleware_overhead_p50_us": 215.3895,
+      "middleware_overhead_p95_us": 459.72239999999977,
+      "paired_delta_vs_a_ms": -493.11052631578946,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1974.5,
+            "p50_ms": 1988.0,
+            "p95_ms": 2109.15,
+            "p99_ms": 2121.03,
+            "ci95_low_ms": 1904.263020249697,
+            "ci95_high_ms": 2044.736979750303
+          },
+          "paired_delta_vs_a_ms": -711.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1589.3666666666666,
+            "p50_ms": 1796.5,
+            "p95_ms": 2691.5499999999997,
+            "p99_ms": 2837.32,
+            "ci95_low_ms": 1444.310542715589,
+            "ci95_high_ms": 1734.422790617744
+          },
+          "paired_delta_vs_a_ms": -850.5333333333333,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2355.9,
+            "p50_ms": 2336.5,
+            "p95_ms": 2517.55,
+            "p99_ms": 2517.91,
+            "ci95_low_ms": 2277.414867887818,
+            "ci95_high_ms": 2434.385132112182
+          },
+          "paired_delta_vs_a_ms": -328.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2340.5,
+            "p50_ms": 2343.5,
+            "p95_ms": 2513.25,
+            "p99_ms": 2532.25,
+            "ci95_low_ms": 2292.6487174455556,
+            "ci95_high_ms": 2388.3512825544444
+          },
+          "paired_delta_vs_a_ms": -325.95,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1996.7666666666667,
+            "p50_ms": 2553.5,
+            "p95_ms": 2818.75,
+            "p99_ms": 2852.95,
+            "ci95_low_ms": 1653.6185022845223,
+            "ci95_high_ms": 2339.9148310488113
+          },
+          "paired_delta_vs_a_ms": -7.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.49166666666666664,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 59,
+      "post_eos_dispatched": 120,
+      "cache_hits": 0,
+      "inflight_joins": 90,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 60.0,
+      "peak_rss_kib": 17132
+    },
+    {
+      "variant": "F",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1600.7368421052631,
+        "p50_ms": 1878.5,
+        "p95_ms": 2741.7,
+        "p99_ms": 2837.3199999999997,
+        "ci95_low_ms": 1479.1518242290522,
+        "ci95_high_ms": 1722.321859981474
+      },
+      "middleware_overhead_p50_us": 240.106,
+      "middleware_overhead_p95_us": 657.7448499999998,
+      "paired_delta_vs_a_ms": -512.1631578947369,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1974.5,
+            "p50_ms": 1988.0,
+            "p95_ms": 2109.15,
+            "p99_ms": 2121.03,
+            "ci95_low_ms": 1904.263020249697,
+            "ci95_high_ms": 2044.736979750303
+          },
+          "paired_delta_vs_a_ms": -711.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1549.1444444444444,
+            "p50_ms": 1796.5,
+            "p95_ms": 2691.5499999999997,
+            "p99_ms": 2837.32,
+            "ci95_low_ms": 1392.701028024594,
+            "ci95_high_ms": 1705.5878608642947
+          },
+          "paired_delta_vs_a_ms": -890.7555555555556,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2355.9,
+            "p50_ms": 2336.5,
+            "p95_ms": 2517.55,
+            "p99_ms": 2517.91,
+            "ci95_low_ms": 2277.414867887818,
+            "ci95_high_ms": 2434.385132112182
+          },
+          "paired_delta_vs_a_ms": -328.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2340.5,
+            "p50_ms": 2343.5,
+            "p95_ms": 2513.25,
+            "p99_ms": 2532.25,
+            "ci95_low_ms": 2292.6487174455556,
+            "ci95_high_ms": 2388.3512825544444
+          },
+          "paired_delta_vs_a_ms": -325.95,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1996.7666666666667,
+            "p50_ms": 2553.5,
+            "p95_ms": 2818.75,
+            "p99_ms": 2852.95,
+            "ci95_low_ms": 1653.6185022845223,
+            "ci95_high_ms": 2339.9148310488113
+          },
+          "paired_delta_vs_a_ms": -7.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.49166666666666664,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 59,
+      "post_eos_dispatched": 120,
+      "cache_hits": 0,
+      "inflight_joins": 90,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 0,
+      "authorized_commits": 0,
+      "cpu_time_ms": 80.0,
+      "peak_rss_kib": 17132
+    },
+    {
+      "variant": "G",
+      "timing_mode": "simulated_virtual_clock",
+      "base_latency_ms": 2000,
+      "unique_turns": 19,
+      "runs": 10,
+      "total_trials": 190,
+      "overall_latency": {
+        "count": 190,
+        "mean_ms": 1486.0210526315789,
+        "p50_ms": 1782.0,
+        "p95_ms": 2560.2,
+        "p99_ms": 2829.77,
+        "ci95_low_ms": 1368.396783958924,
+        "ci95_high_ms": 1603.6453213042337
+      },
+      "middleware_overhead_p50_us": 223.24099999999999,
+      "middleware_overhead_p95_us": 612.4607499999996,
+      "paired_delta_vs_a_ms": -626.8789473684211,
+      "by_category": {
+        "barge_in": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 1974.5,
+            "p50_ms": 1988.0,
+            "p95_ms": 2109.15,
+            "p99_ms": 2121.03,
+            "ci95_low_ms": 1904.263020249697,
+            "ci95_high_ms": 2044.736979750303
+          },
+          "paired_delta_vs_a_ms": -711.4,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "eligible_read": {
+          "latency": {
+            "count": 90,
+            "mean_ms": 1549.1444444444444,
+            "p50_ms": 1796.5,
+            "p95_ms": 2691.5499999999997,
+            "p99_ms": 2837.32,
+            "ci95_low_ms": 1392.701028024594,
+            "ci95_high_ms": 1705.5878608642947
+          },
+          "paired_delta_vs_a_ms": -890.7555555555556,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.2222222222222222
+        },
+        "late_arg": {
+          "latency": {
+            "count": 10,
+            "mean_ms": 2355.9,
+            "p50_ms": 2336.5,
+            "p95_ms": 2517.55,
+            "p99_ms": 2517.91,
+            "ci95_low_ms": 2277.414867887818,
+            "ci95_high_ms": 2434.385132112182
+          },
+          "paired_delta_vs_a_ms": -328.8,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "no_tool": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 490.0,
+            "p50_ms": 490.0,
+            "p95_ms": 490.0,
+            "p99_ms": 490.0,
+            "ci95_low_ms": 490.0,
+            "ci95_high_ms": 490.0
+          },
+          "paired_delta_vs_a_ms": 0.0,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "revision_correction": {
+          "latency": {
+            "count": 20,
+            "mean_ms": 2340.5,
+            "p50_ms": 2343.5,
+            "p95_ms": 2513.25,
+            "p99_ms": 2532.25,
+            "ci95_low_ms": 2292.6487174455556,
+            "ci95_high_ms": 2388.3512825544444
+          },
+          "paired_delta_vs_a_ms": -325.95,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        },
+        "write_prepare": {
+          "latency": {
+            "count": 30,
+            "mean_ms": 1270.2333333333333,
+            "p50_ms": 670.0,
+            "p95_ms": 2581.45,
+            "p99_ms": 2658.16,
+            "ci95_low_ms": 960.4092017401731,
+            "ci95_high_ms": 1580.0574649264936
+          },
+          "paired_delta_vs_a_ms": -733.9333333333333,
+          "grounded_rate": 1.0,
+          "injected_rate": 0.0
+        }
+      },
+      "joint_precision": 0.9130434782608695,
+      "coverage": 0.9166666666666666,
+      "speculative_dispatches": 230,
+      "redundant_dispatches": 60,
+      "wasted_calls": 20,
+      "reads_dispatched_before_eos_rate": 0.49166666666666664,
+      "reads_completed_before_eos_rate": 0.0,
+      "inflight_joined_pre_eos": 59,
+      "post_eos_dispatched": 120,
+      "cache_hits": 0,
+      "inflight_joins": 90,
+      "cache_misses": 10,
+      "local_memory_hits": 20,
+      "errors": 10,
+      "dropped_events": 0,
+      "speculative_writes": 0,
+      "prepared_writes": 30,
+      "authorized_commits": 10,
+      "cpu_time_ms": 80.0,
+      "peak_rss_kib": 17132
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or its reproducible benchmark suite in academic or engineering work, please cite it as below."
+title: "SpecFlow: Experimental CPU-First Predictive Execution Runtime for Tool-Using AI Agents"
+version: "0.1.0-alpha.1"
+date-released: "2026-12-08"
+license: "Apache-2.0"
+repository-code: "https://github.com/<owner>/<repo>"
+keywords:
+  - speculative-execution
+  - tool-calling
+  - mcp
+  - ai-agents
+  - voice-agents
+  - rust
+authors:
+  - name: "Project Contributors"

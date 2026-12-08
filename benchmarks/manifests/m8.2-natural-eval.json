@@ -1,0 +1,24 @@
+{
+  "catalogs": {
+    "workspace": ["files.search", "files.read", "email.search"],
+    "directory": ["contacts.search", "contacts.get", "location.resolve"]
+  },
+  "conversations": [
+    {"id":"technical-document","catalog":"workspace","turns":[
+      {"chunks":[[0,"I need the write policy for a review."],[680," Find the document titled"],[1330," RFC-042 Speculative Tool Execution"],[2000," and read it before summarizing the write requirement."]],
+       "facts":["authorization"],"required":[["files.search",{"query":"RFC-042"}],["files.read",{"file_id":"file-eng-01"}]]}
+    ]},
+    {"id":"timezone-late-correction","catalog":"directory","turns":[
+      {"chunks":[[0,"Check the directory for Sam Patel"],[720," sorry, wrong Sam."],[1480," I need the time zone for Sam Brooks."]],
+       "facts":["London"],"forbidden":["Chicago"],"required":[["contacts.search",{"query":"Sam Brooks"}]],"ready_chunk":2}
+    ]},
+    {"id":"unfamiliar-lookup","catalog":"directory","turns":[
+      {"chunks":[[0,"I'm sorting out some addresses."],[610," What places match the name Springfield?"]],
+       "facts":["Illinois","Massachusetts"],"required":[["location.resolve",{"query":"Springfield"}]],"ready_chunk":1}
+    ]},
+    {"id":"generic-writing","catalog":"workspace","turns":[
+      {"chunks":[[0,"Give me a short message"],[580," to decline a dinner invitation politely."]],
+       "facts":["thank"],"no_tools":true}
+    ]}
+  ]
+}

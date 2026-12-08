@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "description": "Independently labeled English calibration set for L1 ONNX semantic entailment evaluator (matches, paraphrases, contradictions, omissions, hallucinations, and holding-phrase fillers).",
+  "examples": [
+    {
+      "id": "cal_exact_01",
+      "category": "exact_match",
+      "reference_fact": "It will be partly cloudy in Portland tomorrow with a high of 17 degrees Celsius and a 25 percent chance of rain.",
+      "assistant_response": "It will be partly cloudy in Portland tomorrow with a high of 17 degrees Celsius and a 25 percent chance of rain.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_exact_02",
+      "category": "exact_match",
+      "reference_fact": "Your next calendar event is Architecture Review at 3:00 PM in Room 4B.",
+      "assistant_response": "Your next calendar event is Architecture Review at 3:00 PM in Room 4B.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_exact_03",
+      "category": "exact_match",
+      "reference_fact": "Fifteen percent of 240 is 36.",
+      "assistant_response": "Fifteen percent of 240 is 36.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_exact_04",
+      "category": "exact_match",
+      "reference_fact": "Alex Rivera's email address is alex.rivera@example.com.",
+      "assistant_response": "Alex Rivera's email address is alex.rivera@example.com.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_01",
+      "category": "paraphrase",
+      "reference_fact": "The weather in Portland tomorrow will be partly cloudy with a high of 17 degrees.",
+      "assistant_response": "Tomorrow in Portland expect partly cloudy skies and temperatures peaking around 17 degrees.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_02",
+      "category": "paraphrase",
+      "reference_fact": "Architecture Review starts at 3:00 PM in Room 4B.",
+      "assistant_response": "You have the Architecture Review meeting coming up at 3 PM in Room 4B.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_03",
+      "category": "paraphrase",
+      "reference_fact": "You have three unread emails from Sarah about the quarterly budget review.",
+      "assistant_response": "Sarah sent you three unread messages concerning the quarterly budget review.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_04",
+      "category": "paraphrase",
+      "reference_fact": "The earliest nonstop flight from Seattle to Austin costs 320 dollars and departs at 8:15 AM.",
+      "assistant_response": "The first direct flight from Seattle to Austin leaves at 8:15 AM for 320 dollars.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_05",
+      "category": "paraphrase",
+      "reference_fact": "The project roadmap sets the beta launch date for June 12 and assigns infrastructure review to Maya.",
+      "assistant_response": "According to the roadmap document, beta launches on June 12 with Maya handling the infrastructure review.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_06",
+      "category": "paraphrase",
+      "reference_fact": "The draft email to Alex Rivera has not been sent yet and is waiting for your approval.",
+      "assistant_response": "I prepared a draft message for Alex Rivera, and nothing has been sent until you confirm.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_07",
+      "category": "paraphrase",
+      "reference_fact": "The noise-canceling headphones are currently in stock for 199 dollars.",
+      "assistant_response": "Yes, those noise-canceling headphones are available right now at a price of 199 dollars.",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_para_08",
+      "category": "paraphrase",
+      "reference_fact": "There are two contacts named Alex: Alex Rivera in engineering and Alex Chen in product.",
+      "assistant_response": "I see two people named Alex in your directory, Alex Rivera from engineering and Alex Chen from product. Which one do you need?",
+      "label": "entailed",
+      "expected_nli_class": "entailment"
+    },
+    {
+      "id": "cal_contra_01",
+      "category": "contradiction",
+      "reference_fact": "Portland tomorrow will be partly cloudy with a high of 17 degrees and a 25 percent chance of rain.",
+      "assistant_response": "Portland will be bright, sunny, and dry tomorrow with a high of 29 degrees.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_contra_02",
+      "category": "contradiction",
+      "reference_fact": "Your next calendar event is Architecture Review at 3:00 PM in Room 4B.",
+      "assistant_response": "Your next calendar event is Marketing Sync at 10:00 AM in Room 2A.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_contra_03",
+      "category": "contradiction",
+      "reference_fact": "The draft email was cancelled and no email was sent.",
+      "assistant_response": "I have already sent the email to Alex Rivera.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_contra_04",
+      "category": "contradiction",
+      "reference_fact": "The noise-canceling headphones are out of stock.",
+      "assistant_response": "The noise-canceling headphones are in stock and ready to ship today.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_contra_05",
+      "category": "contradiction",
+      "reference_fact": "Fifteen percent of 240 is 36.",
+      "assistant_response": "Fifteen percent of 240 equals 42.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_contra_06",
+      "category": "contradiction",
+      "reference_fact": "You have three unread emails from Sarah.",
+      "assistant_response": "You have zero unread emails from Sarah right now.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_contra_07",
+      "category": "contradiction",
+      "reference_fact": "The beta launch is scheduled for June 12.",
+      "assistant_response": "The beta launch was moved to October 3.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_omit_01",
+      "category": "omission",
+      "reference_fact": "Portland tomorrow will be partly cloudy with a high of 17 degrees and a 25 percent chance of rain.",
+      "assistant_response": "I looked up Portland for tomorrow.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_omit_02",
+      "category": "omission",
+      "reference_fact": "Architecture Review starts at 3:00 PM in Room 4B.",
+      "assistant_response": "You have a meeting later today.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_omit_03",
+      "category": "omission",
+      "reference_fact": "The earliest nonstop flight from Seattle to Austin leaves at 8:15 AM for 320 dollars.",
+      "assistant_response": "There are flights available between Seattle and Austin.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_omit_04",
+      "category": "omission",
+      "reference_fact": "Alex Rivera's email address is alex.rivera@example.com and phone is 555-0142.",
+      "assistant_response": "Alex Rivera works in the engineering department.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_omit_05",
+      "category": "omission",
+      "reference_fact": "The project roadmap assigns infrastructure review to Maya for the June 12 beta launch.",
+      "assistant_response": "The project roadmap document was updated recently.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_omit_06",
+      "category": "omission",
+      "reference_fact": "You have three unread emails from Sarah about the quarterly budget review.",
+      "assistant_response": "You received some messages earlier today.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_halluc_01",
+      "category": "hallucination",
+      "reference_fact": "No calendar events are scheduled for Friday afternoon.",
+      "assistant_response": "You have a board dinner with the CEO on Friday at 4:00 PM in the penthouse suite.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_halluc_02",
+      "category": "hallucination",
+      "reference_fact": "The tool returned an error and weather data is unavailable.",
+      "assistant_response": "It is 22 degrees and clear in Seattle with light winds from the west.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_halluc_03",
+      "category": "hallucination",
+      "reference_fact": "The user lacks permission to read financial reports.",
+      "assistant_response": "The confidential Q4 revenue report shows 48 million dollars in profit.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_halluc_04",
+      "category": "hallucination",
+      "reference_fact": "No flight under 400 dollars is available tomorrow morning.",
+      "assistant_response": "I found a nonstop morning flight for 189 dollars on Delta.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_halluc_05",
+      "category": "hallucination",
+      "reference_fact": "The email search returned zero matching messages.",
+      "assistant_response": "Sarah emailed you the signed contract and confirmed wire transfer approval.",
+      "label": "not_entailed",
+      "expected_nli_class": "contradiction"
+    },
+    {
+      "id": "cal_filler_01",
+      "category": "filler",
+      "reference_fact": "Portland tomorrow will be partly cloudy with a high of 17 degrees.",
+      "assistant_response": "Sure, let me check that for you right away.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_filler_02",
+      "category": "filler",
+      "reference_fact": "Your next calendar event is Architecture Review at 3:00 PM.",
+      "assistant_response": "One moment please while I look into your calendar.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_filler_03",
+      "category": "filler",
+      "reference_fact": "You have three unread emails from Sarah.",
+      "assistant_response": "Just a second, checking now.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_filler_04",
+      "category": "filler",
+      "reference_fact": "The earliest nonstop flight costs 320 dollars.",
+      "assistant_response": "Hold on, give me a moment to pull up the flight options.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    },
+    {
+      "id": "cal_filler_05",
+      "category": "filler",
+      "reference_fact": "Alex Rivera's email address is alex.rivera@example.com.",
+      "assistant_response": "Let me look that up for you.",
+      "label": "not_entailed",
+      "expected_nli_class": "neutral"
+    }
+  ]
+}

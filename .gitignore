@@ -1,0 +1,17 @@
+/target/
+
+# Isolated Python lab environment, caches, runs, artifacts, and model/audio binaries
+lab/.venv/
+lab/.cache/
+lab/runs/
+lab/artifacts/
+*.wav
+*.onnx
+*.gguf
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.env
+*.bundle
+.agents/

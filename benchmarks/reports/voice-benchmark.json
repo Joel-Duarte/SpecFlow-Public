@@ -1,0 +1,3195 @@
+{
+  "benchmark": "voice_benchmark",
+  "timestamp_utc": "2026-12-08T00:47:52.266733+00:00",
+  "context_length": 8192,
+  "scenarios_count": 15,
+  "arms": {
+    "optimized_ordinary": {
+      "trials": 15,
+      "passed": 11,
+      "task_completion": 0.7333,
+      "upstream_calls": 15,
+      "upstream_amp": 1.0,
+      "asr_fin_p50_ms": 221.35,
+      "tool_wait_p50_ms": 347.55,
+      "llm_ttft_p50_ms": 309.51,
+      "prompt_tok_per_s_p50": 4953.0,
+      "gen_tok_per_s_p50": 42.5,
+      "tts_first_chunk_p50_ms": 438.07,
+      "first_audio_p50_ms": 2679.11,
+      "first_grounded_audio_p50_ms": 2804.8,
+      "complete_task_p50_ms": 2679.12,
+      "complete_task_p95_ms": 3609.98,
+      "total_llm_rounds": 30,
+      "mean_llm_rounds": 2.0,
+      "tool_rounds_eliminated": 0,
+      "evidence_fallbacks": 0,
+      "prompt_tokens": 48618,
+      "total_tokens": 49775,
+      "cpu_util_pct": 27.4,
+      "ram_rss_mib": 489.7,
+      "gpu_util_mean_pct": 40.8,
+      "gpu_util_max_pct": 100,
+      "peak_vram_mib": 9911,
+      "failed_tasks": [
+        "m14_03_github_pydantic",
+        "m14_05_fs_standup",
+        "m14_2_01_weather_braga",
+        "m14_2_02_github_pipecat"
+      ],
+      "rows": [
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_01_weather_lisbon",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Lisbon today",
+          "answer": "Today in Lisbon, Portugal, the temperature is expected to range from 8.8\u00b0C to 17.3\u00b0C with no chance of precipitation and a light wind speed of 7.4 km/h.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Lisbon"
+              },
+              "wait_ms": 381.32,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 381.32,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 293.35,
+          "llm_ms": 2804.78,
+          "prompt_tok_per_s": 5219.0,
+          "gen_tok_per_s": 44.1,
+          "asr_finalization_ms": 221.07,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 438.07,
+          "tts_ms": 438.07,
+          "speech_end_to_first_audio_ms": 2804.8,
+          "complete_task_ms": 2804.81,
+          "prompt_tokens": 3209,
+          "completion_tokens": 74,
+          "total_tokens": 3283,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_02_wiki_mcp",
+          "category": "single_read",
+          "asr_text": "That the Wikipedia summary for model context protocol",
+          "answer": "The Model Context Protocol (MCP) is an open standard introduced by Anthropic in November 2024 that standardizes how AI systems like LLMs integrate with external tools and data sources. It provides a standardized interface for reading files, executing functions, and handling contextual prompts, and was donated to the Linux Foundation's Agentic AI Foundation in December 2025.",
+          "tool_calls": [
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "Model Context Protocol"
+              },
+              "wait_ms": 117.21,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 117.21,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 301.24,
+          "llm_ms": 3510.29,
+          "prompt_tok_per_s": 5082.3,
+          "gen_tok_per_s": 39.8,
+          "asr_finalization_ms": 221.35,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 1986.38,
+          "tts_ms": 1986.38,
+          "speech_end_to_first_audio_ms": 3092.76,
+          "complete_task_ms": 3510.31,
+          "prompt_tokens": 3259,
+          "completion_tokens": 107,
+          "total_tokens": 3366,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_03_github_pydantic",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for pydantic slash pydantic KI",
+          "answer": "The repository pydantic/KI doesn't exist on GitHub. Did you mean a different repository name?",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "pydantic",
+                "repo": "KI"
+              },
+              "wait_ms": 354.04,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 354.04,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 333.32,
+          "llm_ms": 2252.68,
+          "prompt_tok_per_s": 4611.2,
+          "gen_tok_per_s": 41.2,
+          "asr_finalization_ms": 221.54,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 534.17,
+          "tts_ms": 534.17,
+          "speech_end_to_first_audio_ms": 2167.75,
+          "complete_task_ms": 2252.7,
+          "prompt_tokens": 3185,
+          "completion_tokens": 64,
+          "total_tokens": 3249,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_04_hn_top",
+          "category": "single_read",
+          "asr_text": "Show me the top three hacker news story ID",
+          "answer": "The top three Hacker News story IDs are 50800677, 50798828, and 50800830.",
+          "tool_calls": [
+            {
+              "tool": "hn.top_stories",
+              "args": {
+                "limit": 3
+              },
+              "wait_ms": 347.55,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 347.55,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 358.86,
+          "llm_ms": 2679.1,
+          "prompt_tok_per_s": 4269.1,
+          "gen_tok_per_s": 41.9,
+          "asr_finalization_ms": 222.46,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 418.99,
+          "tts_ms": 418.99,
+          "speech_end_to_first_audio_ms": 2679.11,
+          "complete_task_ms": 2679.12,
+          "prompt_tokens": 3152,
+          "completion_tokens": 69,
+          "total_tokens": 3221,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_05_fs_standup",
+          "category": "single_read",
+          "asr_text": "Read the file notes slash stand up and d in the workspace",
+          "answer": "The file doesn't exist. Could you check the exact filename or path? Spaces in filenames can be tricky.",
+          "tool_calls": [
+            {
+              "tool": "fs.read_file",
+              "args": {
+                "path": "notes/stand up and d"
+              },
+              "wait_ms": 8.72,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 8.72,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 331.32,
+          "llm_ms": 1757.56,
+          "prompt_tok_per_s": 4633.0,
+          "gen_tok_per_s": 42.8,
+          "asr_finalization_ms": 220.89,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 537.38,
+          "tts_ms": 537.38,
+          "speech_end_to_first_audio_ms": 1604.19,
+          "complete_task_ms": 1757.59,
+          "prompt_tokens": 3200,
+          "completion_tokens": 55,
+          "total_tokens": 3255,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_06_git_log",
+          "category": "single_read",
+          "asr_text": "Showed the recent Git log for the sandbox repository",
+          "answer": "The recent Git log shows two commits: an initial Atlas Voice Gateway commit and a latency budget config addition, both from Lab Bot on December 8, 2026.",
+          "tool_calls": [
+            {
+              "tool": "git.log",
+              "args": {
+                "max_count": 5
+              },
+              "wait_ms": 45.26,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 45.26,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 309.51,
+          "llm_ms": 2255.6,
+          "prompt_tok_per_s": 4953.0,
+          "gen_tok_per_s": 44.2,
+          "asr_finalization_ms": 221.51,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 345.99,
+          "tts_ms": 345.99,
+          "speech_end_to_first_audio_ms": 2255.62,
+          "complete_task_ms": 2255.63,
+          "prompt_tokens": 3292,
+          "completion_tokens": 64,
+          "total_tokens": 3356,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_08_calendar_today",
+          "category": "single_read",
+          "asr_text": "List my calendar events for today",
+          "answer": "You have two events today: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {
+                "date": "today"
+              },
+              "wait_ms": 2.12,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 2.12,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 319.58,
+          "llm_ms": 2529.45,
+          "prompt_tok_per_s": 4784.4,
+          "gen_tok_per_s": 41.3,
+          "asr_finalization_ms": 220.84,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 364.94,
+          "tts_ms": 364.94,
+          "speech_end_to_first_audio_ms": 2529.45,
+          "complete_task_ms": 2529.47,
+          "prompt_tokens": 3245,
+          "completion_tokens": 76,
+          "total_tokens": 3321,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_10_parallel_weather_cal",
+          "category": "parallel_read",
+          "asr_text": "What is the weather in Berlin today and what is on my calendar today",
+          "answer": "Berlin today is 2.3\u00b0C with a high of 6.4\u00b0C and low of 0.6\u00b0C, with 100% chance of precipitation. Your calendar has two events: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {
+                "date": "today"
+              },
+              "wait_ms": 0.01,
+              "cached": true
+            },
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Berlin",
+                "date": "today"
+              },
+              "wait_ms": 374.84,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 374.85,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 331.78,
+          "llm_ms": 4810.69,
+          "prompt_tok_per_s": 4632.6,
+          "gen_tok_per_s": 41.5,
+          "asr_finalization_ms": 221.43,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 2047.6,
+          "tts_ms": 2047.6,
+          "speech_end_to_first_audio_ms": 4418.89,
+          "complete_task_ms": 4810.71,
+          "prompt_tokens": 3401,
+          "completion_tokens": 151,
+          "total_tokens": 3552,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_12_multihop_contact",
+          "category": "multi_hop",
+          "asr_text": "Fine David Kim in contacts and get his full contact details, including phone number",
+          "answer": "David Kim is a Systems Lead in Seattle with email david.kim@example.invalid and phone +1-206-555-0101.",
+          "tool_calls": [
+            {
+              "tool": "db.search_contacts",
+              "args": {
+                "query": "David Kim"
+              },
+              "wait_ms": 2.34,
+              "cached": false
+            },
+            {
+              "tool": "db.get_contact",
+              "args": {
+                "contact_id": "c_001"
+              },
+              "wait_ms": 1.88,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 4.22,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 298.7,
+          "llm_ms": 2953.92,
+          "prompt_tok_per_s": 5149.0,
+          "gen_tok_per_s": 43.9,
+          "asr_finalization_ms": 221.23,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 357.53,
+          "tts_ms": 357.53,
+          "speech_end_to_first_audio_ms": 2953.93,
+          "complete_task_ms": 2953.94,
+          "prompt_tokens": 4914,
+          "completion_tokens": 93,
+          "total_tokens": 5007,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_13_multihop_wiki",
+          "category": "multi_hop",
+          "asr_text": "Search Wikipedia for Pipe Wire and fetch the summary of the top result",
+          "answer": "The top result for \"Pipe Wire\" is the Wikipedia article on PipeWire, a low-level media processing server for Linux that handles audio and video streams. It was created by Wim Taymans at Red Hat to unify multimedia processing with low-latency capture and playback.",
+          "tool_calls": [
+            {
+              "tool": "wiki.search",
+              "args": {
+                "query": "Pipe Wire"
+              },
+              "wait_ms": 320.14,
+              "cached": false
+            },
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "PipeWire"
+              },
+              "wait_ms": 32.5,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 352.64,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 286.0,
+          "llm_ms": 3609.96,
+          "prompt_tok_per_s": 5370.6,
+          "gen_tok_per_s": 41.9,
+          "asr_finalization_ms": 222.0,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 1287.65,
+          "tts_ms": 1287.65,
+          "speech_end_to_first_audio_ms": 3392.23,
+          "complete_task_ms": 3609.98,
+          "prompt_tokens": 5070,
+          "completion_tokens": 108,
+          "total_tokens": 5178,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_15_ambiguity",
+          "category": "ambiguity",
+          "asr_text": "Check the weather there tomorrow",
+          "answer": "I'd be happy to check the weather for you! Could you please tell me which city or location you're asking about?",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 121.62,
+          "llm_ms": 844.49,
+          "prompt_tok_per_s": 12563.7,
+          "gen_tok_per_s": 42.5,
+          "asr_finalization_ms": 221.52,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 611.42,
+          "tts_ms": 611.42,
+          "speech_end_to_first_audio_ms": 733.09,
+          "complete_task_ms": 844.53,
+          "prompt_tokens": 1528,
+          "completion_tokens": 26,
+          "total_tokens": 1554,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_16_correction",
+          "category": "correction",
+          "asr_text": "Actually, check the weather in Seattle today instead",
+          "answer": "It's currently 8.8\u00b0C in Seattle today with a high of 12.2\u00b0C and low of 8.7\u00b0C, and there's an 83% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Seattle",
+                "date": "today"
+              },
+              "wait_ms": 358.81,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 358.81,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 325.92,
+          "llm_ms": 2972.75,
+          "prompt_tok_per_s": 4700.5,
+          "gen_tok_per_s": 41.1,
+          "asr_finalization_ms": 222.43,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 333.47,
+          "tts_ms": 333.47,
+          "speech_end_to_first_audio_ms": 2972.77,
+          "complete_task_ms": 2972.77,
+          "prompt_tokens": 3217,
+          "completion_tokens": 82,
+          "total_tokens": 3299,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_17_no_tool",
+          "category": "no_tool",
+          "asr_text": "In one sentence, what does HTTP status code four hundred twenty nine mean",
+          "answer": "HTTP status code 429 means \"Too Many Requests,\" indicating the server has temporarily stopped processing requests due to excessive traffic from the client.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 120.25,
+          "llm_ms": 1113.76,
+          "prompt_tok_per_s": 12781.7,
+          "gen_tok_per_s": 45.9,
+          "asr_finalization_ms": 221.19,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 339.77,
+          "tts_ms": 339.77,
+          "speech_end_to_first_audio_ms": 1113.77,
+          "complete_task_ms": 1113.78,
+          "prompt_tokens": 1537,
+          "completion_tokens": 30,
+          "total_tokens": 1567,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_2_01_weather_braga",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Braba today",
+          "answer": "Today in Braba (Brazil), the weather is expected to be warm with a high of 33.9\u00b0C and a low of 22.9\u00b0C, with only a 2% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Braba",
+                "date": "today"
+              },
+              "wait_ms": 357.98,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 357.98,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 317.71,
+          "llm_ms": 3027.5,
+          "prompt_tok_per_s": 4822.0,
+          "gen_tok_per_s": 43.6,
+          "asr_finalization_ms": 221.34,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 355.42,
+          "tts_ms": 355.42,
+          "speech_end_to_first_audio_ms": 3027.51,
+          "complete_task_ms": 3027.52,
+          "prompt_tokens": 3220,
+          "completion_tokens": 86,
+          "total_tokens": 3306,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "optimized_ordinary",
+          "scenario_id": "m14_2_02_github_pipecat",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for Pykete I slash Pipe",
+          "answer": "The repository Pykete/I-Slash-Pipe was not found on GitHub. Please verify the exact repository name and owner.",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "Pykete",
+                "repo": "I-Slash-Pipe"
+              },
+              "wait_ms": 331.17,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 331.17,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 299.96,
+          "llm_ms": 2379.7,
+          "prompt_tok_per_s": 5117.3,
+          "gen_tok_per_s": 43.0,
+          "asr_finalization_ms": 220.81,
+          "specflow_ingest_ms": 0.0,
+          "tts_first_chunk_ms": 603.97,
+          "tts_ms": 603.97,
+          "speech_end_to_first_audio_ms": 2280.09,
+          "complete_task_ms": 2379.73,
+          "prompt_tokens": 3189,
+          "completion_tokens": 72,
+          "total_tokens": 3261,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        }
+      ]
+    },
+    "specflow_transparent": {
+      "trials": 15,
+      "passed": 11,
+      "task_completion": 0.7333,
+      "upstream_calls": 44,
+      "upstream_amp": 2.933,
+      "asr_fin_p50_ms": 221.18,
+      "tool_wait_p50_ms": 102.79,
+      "llm_ttft_p50_ms": 318.49,
+      "prompt_tok_per_s_p50": 4810.2,
+      "gen_tok_per_s_p50": 41.4,
+      "tts_first_chunk_p50_ms": 419.41,
+      "first_audio_p50_ms": 2540.09,
+      "first_grounded_audio_p50_ms": 2571.66,
+      "complete_task_p50_ms": 2540.1,
+      "complete_task_p95_ms": 3652.72,
+      "total_llm_rounds": 30,
+      "mean_llm_rounds": 2.0,
+      "tool_rounds_eliminated": 0,
+      "evidence_fallbacks": 0,
+      "prompt_tokens": 48618,
+      "total_tokens": 49775,
+      "cpu_util_pct": 28.0,
+      "ram_rss_mib": 635.4,
+      "gpu_util_mean_pct": 41.0,
+      "gpu_util_max_pct": 95,
+      "peak_vram_mib": 9885,
+      "failed_tasks": [
+        "m14_03_github_pydantic",
+        "m14_05_fs_standup",
+        "m14_2_01_weather_braga",
+        "m14_2_02_github_pipecat"
+      ],
+      "rows": [
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_01_weather_lisbon",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Lisbon today",
+          "answer": "Today in Lisbon, Portugal, the temperature is expected to range from 8.8\u00b0C to 17.3\u00b0C with no chance of precipitation and a light wind speed of 7.4 km/h.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Lisbon"
+              },
+              "wait_ms": 111.5,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 111.5,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 306.38,
+          "llm_ms": 2539.91,
+          "prompt_tok_per_s": 4997.1,
+          "gen_tok_per_s": 41.9,
+          "asr_finalization_ms": 222.39,
+          "specflow_ingest_ms": 0.17,
+          "tts_first_chunk_ms": 395.85,
+          "tts_ms": 395.85,
+          "speech_end_to_first_audio_ms": 2540.09,
+          "complete_task_ms": 2540.1,
+          "prompt_tokens": 3209,
+          "completion_tokens": 74,
+          "total_tokens": 3283,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_02_wiki_mcp",
+          "category": "single_read",
+          "asr_text": "That the Wikipedia summary for model context protocol",
+          "answer": "The Model Context Protocol (MCP) is an open standard introduced by Anthropic in November 2024 that standardizes how AI systems like LLMs integrate with external tools and data sources. It provides a standardized interface for reading files, executing functions, and handling contextual prompts, and was donated to the Linux Foundation's Agentic AI Foundation in December 2025.",
+          "tool_calls": [
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "Model Context Protocol"
+              },
+              "wait_ms": 95.91,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 95.91,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 292.96,
+          "llm_ms": 3443.6,
+          "prompt_tok_per_s": 5226.0,
+          "gen_tok_per_s": 41.0,
+          "asr_finalization_ms": 221.24,
+          "specflow_ingest_ms": 0.15,
+          "tts_first_chunk_ms": 1924.64,
+          "tts_ms": 1924.64,
+          "speech_end_to_first_audio_ms": 3041.6,
+          "complete_task_ms": 3443.77,
+          "prompt_tokens": 3259,
+          "completion_tokens": 107,
+          "total_tokens": 3366,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_03_github_pydantic",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for pydantic slash pydantic KI",
+          "answer": "The repository pydantic/KI doesn't exist on GitHub. Did you mean a different repository name?",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "pydantic",
+                "repo": "KI"
+              },
+              "wait_ms": 328.85,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 328.85,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 329.55,
+          "llm_ms": 2199.38,
+          "prompt_tok_per_s": 4663.9,
+          "gen_tok_per_s": 43.4,
+          "asr_finalization_ms": 221.41,
+          "specflow_ingest_ms": 0.15,
+          "tts_first_chunk_ms": 506.42,
+          "tts_ms": 506.42,
+          "speech_end_to_first_audio_ms": 2120.17,
+          "complete_task_ms": 2199.56,
+          "prompt_tokens": 3185,
+          "completion_tokens": 64,
+          "total_tokens": 3249,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_04_hn_top",
+          "category": "single_read",
+          "asr_text": "Show me the top three hacker news story ID",
+          "answer": "The top three Hacker News story IDs are 50800677, 50798828, and 50800830.",
+          "tool_calls": [
+            {
+              "tool": "hn.top_stories",
+              "args": {
+                "limit": 3
+              },
+              "wait_ms": 176.0,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 176.0,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 349.39,
+          "llm_ms": 2488.1,
+          "prompt_tok_per_s": 4384.8,
+          "gen_tok_per_s": 42.6,
+          "asr_finalization_ms": 221.33,
+          "specflow_ingest_ms": 0.15,
+          "tts_first_chunk_ms": 419.41,
+          "tts_ms": 419.41,
+          "speech_end_to_first_audio_ms": 2488.26,
+          "complete_task_ms": 2488.27,
+          "prompt_tokens": 3152,
+          "completion_tokens": 69,
+          "total_tokens": 3221,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_05_fs_standup",
+          "category": "single_read",
+          "asr_text": "Read the file notes slash stand up and d in the workspace",
+          "answer": "The file doesn't exist. Could you check the exact filename or path? Spaces in filenames can be tricky.",
+          "tool_calls": [
+            {
+              "tool": "fs.read_file",
+              "args": {
+                "path": "notes/stand up and d"
+              },
+              "wait_ms": 6.15,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 6.15,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 323.86,
+          "llm_ms": 1775.77,
+          "prompt_tok_per_s": 4739.7,
+          "gen_tok_per_s": 41.4,
+          "asr_finalization_ms": 221.4,
+          "specflow_ingest_ms": 0.18,
+          "tts_first_chunk_ms": 555.56,
+          "tts_ms": 555.56,
+          "speech_end_to_first_audio_ms": 1605.75,
+          "complete_task_ms": 1775.98,
+          "prompt_tokens": 3200,
+          "completion_tokens": 55,
+          "total_tokens": 3255,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_06_git_log",
+          "category": "single_read",
+          "asr_text": "Showed the recent Git log for the sandbox repository",
+          "answer": "The recent Git log shows two commits: an initial Atlas Voice Gateway commit and a latency budget config addition, both from Lab Bot on December 8, 2026.",
+          "tool_calls": [
+            {
+              "tool": "git.log",
+              "args": {
+                "max_count": 5
+              },
+              "wait_ms": 40.74,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 40.74,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 293.04,
+          "llm_ms": 2291.66,
+          "prompt_tok_per_s": 5231.4,
+          "gen_tok_per_s": 40.9,
+          "asr_finalization_ms": 221.07,
+          "specflow_ingest_ms": 0.13,
+          "tts_first_chunk_ms": 338.58,
+          "tts_ms": 338.58,
+          "speech_end_to_first_audio_ms": 2291.8,
+          "complete_task_ms": 2291.81,
+          "prompt_tokens": 3292,
+          "completion_tokens": 64,
+          "total_tokens": 3356,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_08_calendar_today",
+          "category": "single_read",
+          "asr_text": "List my calendar events for today",
+          "answer": "You have two events today: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {
+                "date": "today"
+              },
+              "wait_ms": 9.69,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 9.69,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 325.16,
+          "llm_ms": 2571.42,
+          "prompt_tok_per_s": 4702.3,
+          "gen_tok_per_s": 41.1,
+          "asr_finalization_ms": 221.02,
+          "specflow_ingest_ms": 0.22,
+          "tts_first_chunk_ms": 394.37,
+          "tts_ms": 394.37,
+          "speech_end_to_first_audio_ms": 2571.66,
+          "complete_task_ms": 2571.67,
+          "prompt_tokens": 3245,
+          "completion_tokens": 76,
+          "total_tokens": 3321,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_10_parallel_weather_cal",
+          "category": "parallel_read",
+          "asr_text": "What is the weather in Berlin today and what is on my calendar today",
+          "answer": "Berlin today is 2.3\u00b0C with a high of 6.4\u00b0C and low of 0.6\u00b0C, with 100% chance of precipitation. Your calendar has two events: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {
+                "date": "today"
+              },
+              "wait_ms": 1.65,
+              "cached": false
+            },
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Berlin",
+                "date": "today"
+              },
+              "wait_ms": 101.14,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 102.79,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 323.47,
+          "llm_ms": 4491.77,
+          "prompt_tok_per_s": 4751.6,
+          "gen_tok_per_s": 41.8,
+          "asr_finalization_ms": 221.09,
+          "specflow_ingest_ms": 0.11,
+          "tts_first_chunk_ms": 2035.51,
+          "tts_ms": 2035.51,
+          "speech_end_to_first_audio_ms": 4141.49,
+          "complete_task_ms": 4491.9,
+          "prompt_tokens": 3401,
+          "completion_tokens": 151,
+          "total_tokens": 3552,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_12_multihop_contact",
+          "category": "multi_hop",
+          "asr_text": "Fine David Kim in contacts and get his full contact details, including phone number",
+          "answer": "David Kim is a Systems Lead in Seattle with email david.kim@example.invalid and phone +1-206-555-0101.",
+          "tool_calls": [
+            {
+              "tool": "db.search_contacts",
+              "args": {
+                "query": "David Kim"
+              },
+              "wait_ms": 10.7,
+              "cached": false
+            },
+            {
+              "tool": "db.get_contact",
+              "args": {
+                "contact_id": "c_001"
+              },
+              "wait_ms": 1.73,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 12.43,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 298.09,
+          "llm_ms": 3002.08,
+          "prompt_tok_per_s": 5159.5,
+          "gen_tok_per_s": 41.5,
+          "asr_finalization_ms": 221.1,
+          "specflow_ingest_ms": 0.21,
+          "tts_first_chunk_ms": 355.78,
+          "tts_ms": 355.78,
+          "speech_end_to_first_audio_ms": 3002.33,
+          "complete_task_ms": 3002.34,
+          "prompt_tokens": 4914,
+          "completion_tokens": 93,
+          "total_tokens": 5007,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_13_multihop_wiki",
+          "category": "multi_hop",
+          "asr_text": "Search Wikipedia for Pipe Wire and fetch the summary of the top result",
+          "answer": "The top result for \"Pipe Wire\" is the Wikipedia article on PipeWire, a low-level media processing server for Linux that handles audio and video streams. It was created by Wim Taymans at Red Hat to unify multimedia processing with low-latency capture and playback.",
+          "tool_calls": [
+            {
+              "tool": "wiki.search",
+              "args": {
+                "query": "Pipe Wire"
+              },
+              "wait_ms": 264.43,
+              "cached": false
+            },
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "PipeWire"
+              },
+              "wait_ms": 33.23,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 297.66,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 310.79,
+          "llm_ms": 3652.49,
+          "prompt_tok_per_s": 4942.2,
+          "gen_tok_per_s": 41.3,
+          "asr_finalization_ms": 220.82,
+          "specflow_ingest_ms": 0.19,
+          "tts_first_chunk_ms": 1308.32,
+          "tts_ms": 1308.32,
+          "speech_end_to_first_audio_ms": 3343.82,
+          "complete_task_ms": 3652.72,
+          "prompt_tokens": 5070,
+          "completion_tokens": 108,
+          "total_tokens": 5178,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_15_ambiguity",
+          "category": "ambiguity",
+          "asr_text": "Check the weather there tomorrow",
+          "answer": "I'd be happy to check the weather for you! Could you please tell me which city or location you're asking about?",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 118.82,
+          "llm_ms": 863.94,
+          "prompt_tok_per_s": 12859.8,
+          "gen_tok_per_s": 41.3,
+          "asr_finalization_ms": 220.69,
+          "specflow_ingest_ms": 0.14,
+          "tts_first_chunk_ms": 630.2,
+          "tts_ms": 630.2,
+          "speech_end_to_first_audio_ms": 749.19,
+          "complete_task_ms": 864.1,
+          "prompt_tokens": 1528,
+          "completion_tokens": 26,
+          "total_tokens": 1554,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_16_correction",
+          "category": "correction",
+          "asr_text": "Actually, check the weather in Seattle today instead",
+          "answer": "It's currently 8.8\u00b0C in Seattle today with a high of 12.2\u00b0C and low of 8.7\u00b0C, and there's an 83% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Seattle",
+                "date": "today"
+              },
+              "wait_ms": 100.74,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 100.74,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 318.49,
+          "llm_ms": 2688.91,
+          "prompt_tok_per_s": 4810.2,
+          "gen_tok_per_s": 42.5,
+          "asr_finalization_ms": 221.18,
+          "specflow_ingest_ms": 0.15,
+          "tts_first_chunk_ms": 348.21,
+          "tts_ms": 348.21,
+          "speech_end_to_first_audio_ms": 2689.08,
+          "complete_task_ms": 2689.08,
+          "prompt_tokens": 3217,
+          "completion_tokens": 82,
+          "total_tokens": 3299,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_17_no_tool",
+          "category": "no_tool",
+          "asr_text": "In one sentence, what does HTTP status code four hundred twenty nine mean",
+          "answer": "HTTP status code 429 means \"Too Many Requests,\" indicating the server has temporarily stopped processing requests due to excessive traffic from the client.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 122.14,
+          "llm_ms": 1195.04,
+          "prompt_tok_per_s": 12583.9,
+          "gen_tok_per_s": 40.9,
+          "asr_finalization_ms": 221.38,
+          "specflow_ingest_ms": 0.15,
+          "tts_first_chunk_ms": 338.71,
+          "tts_ms": 338.71,
+          "speech_end_to_first_audio_ms": 1195.21,
+          "complete_task_ms": 1195.22,
+          "prompt_tokens": 1537,
+          "completion_tokens": 30,
+          "total_tokens": 1567,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_2_01_weather_braga",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Braba today",
+          "answer": "Today in Braba (Brazil), the weather is expected to be warm with a high of 33.9\u00b0C and a low of 22.9\u00b0C, with only a 2% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Braba",
+                "date": "today"
+              },
+              "wait_ms": 111.67,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 111.67,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 319.25,
+          "llm_ms": 2825.27,
+          "prompt_tok_per_s": 4798.7,
+          "gen_tok_per_s": 41.2,
+          "asr_finalization_ms": 220.95,
+          "specflow_ingest_ms": 0.19,
+          "tts_first_chunk_ms": 346.94,
+          "tts_ms": 346.94,
+          "speech_end_to_first_audio_ms": 2825.5,
+          "complete_task_ms": 2825.51,
+          "prompt_tokens": 3220,
+          "completion_tokens": 86,
+          "total_tokens": 3306,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_transparent",
+          "scenario_id": "m14_2_02_github_pipecat",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for Pykete I slash Pipe",
+          "answer": "The repository Pykete/I-Slash-Pipe was not found on GitHub. Please verify the exact repository name and owner.",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "Pykete",
+                "repo": "I-Slash-Pipe"
+              },
+              "wait_ms": 331.52,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 331.52,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 325.21,
+          "llm_ms": 2429.19,
+          "prompt_tok_per_s": 4720.0,
+          "gen_tok_per_s": 41.7,
+          "asr_finalization_ms": 221.64,
+          "specflow_ingest_ms": 0.21,
+          "tts_first_chunk_ms": 623.59,
+          "tts_ms": 623.59,
+          "speech_end_to_first_audio_ms": 2328.12,
+          "complete_task_ms": 2429.43,
+          "prompt_tokens": 3189,
+          "completion_tokens": 72,
+          "total_tokens": 3261,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        }
+      ]
+    },
+    "specflow_verified_evidence": {
+      "trials": 15,
+      "passed": 11,
+      "task_completion": 0.7333,
+      "upstream_calls": 41,
+      "upstream_amp": 2.733,
+      "asr_fin_p50_ms": 221.37,
+      "tool_wait_p50_ms": 101.03,
+      "llm_ttft_p50_ms": 300.64,
+      "prompt_tok_per_s_p50": 5109.1,
+      "gen_tok_per_s_p50": 42.0,
+      "tts_first_chunk_p50_ms": 433.96,
+      "first_audio_p50_ms": 2423.61,
+      "first_grounded_audio_p50_ms": 2491.96,
+      "complete_task_p50_ms": 2423.62,
+      "complete_task_p95_ms": 3431.31,
+      "total_llm_rounds": 28,
+      "mean_llm_rounds": 1.867,
+      "tool_rounds_eliminated": 4,
+      "evidence_fallbacks": 1,
+      "prompt_tokens": 45952,
+      "total_tokens": 46976,
+      "cpu_util_pct": 27.8,
+      "ram_rss_mib": 663.2,
+      "gpu_util_mean_pct": 39.4,
+      "gpu_util_max_pct": 100,
+      "peak_vram_mib": 9976,
+      "failed_tasks": [
+        "m14_03_github_pydantic",
+        "m14_05_fs_standup",
+        "m14_2_01_weather_braga",
+        "m14_2_02_github_pipecat"
+      ],
+      "rows": [
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_01_weather_lisbon",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Lisbon today",
+          "answer": "Today in Lisbon, Portugal, the weather is clear with a high of 17.3\u00b0C and a low of 8.8\u00b0C. There's no chance of precipitation right now.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 242.3,
+          "llm_ms": 1315.15,
+          "prompt_tok_per_s": 6863.4,
+          "gen_tok_per_s": 41.1,
+          "asr_finalization_ms": 221.51,
+          "specflow_ingest_ms": 0.57,
+          "tts_first_chunk_ms": 993.58,
+          "tts_ms": 993.58,
+          "speech_end_to_first_audio_ms": 1236.5,
+          "complete_task_ms": 1315.76,
+          "prompt_tokens": 1663,
+          "completion_tokens": 40,
+          "total_tokens": 1703,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_02_wiki_mcp",
+          "category": "single_read",
+          "asr_text": "That the Wikipedia summary for model context protocol",
+          "answer": "The Model Context Protocol (MCP) is an open standard introduced by Anthropic in November 2024 that standardizes how AI systems like LLMs integrate with external tools and data sources. It provides a standardized interface for reading files, executing functions, and handling contextual prompts, and was donated to the Linux Foundation's Agentic AI Foundation in December 2025.",
+          "tool_calls": [
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "Model Context Protocol"
+              },
+              "wait_ms": 99.14,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 99.14,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 298.87,
+          "llm_ms": 3430.97,
+          "prompt_tok_per_s": 5122.6,
+          "gen_tok_per_s": 41.6,
+          "asr_finalization_ms": 221.48,
+          "specflow_ingest_ms": 0.32,
+          "tts_first_chunk_ms": 1900.25,
+          "tts_ms": 1900.25,
+          "speech_end_to_first_audio_ms": 3024.71,
+          "complete_task_ms": 3431.31,
+          "prompt_tokens": 3259,
+          "completion_tokens": 107,
+          "total_tokens": 3366,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_03_github_pydantic",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for pydantic slash pydantic KI",
+          "answer": "The repository pydantic/KI doesn't exist on GitHub. Did you mean a different repository name?",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "pydantic",
+                "repo": "KI"
+              },
+              "wait_ms": 298.21,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 298.21,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 327.44,
+          "llm_ms": 2104.17,
+          "prompt_tok_per_s": 4694.0,
+          "gen_tok_per_s": 42.0,
+          "asr_finalization_ms": 221.25,
+          "specflow_ingest_ms": 0.44,
+          "tts_first_chunk_ms": 523.83,
+          "tts_ms": 523.83,
+          "speech_end_to_first_audio_ms": 2028.54,
+          "complete_task_ms": 2104.64,
+          "prompt_tokens": 3185,
+          "completion_tokens": 64,
+          "total_tokens": 3249,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_04_hn_top",
+          "category": "single_read",
+          "asr_text": "Show me the top three hacker news story ID",
+          "answer": "The top three Hacker News story IDs are 50800677, 50798828, and 50802529.",
+          "tool_calls": [
+            {
+              "tool": "hn.top_stories",
+              "args": {
+                "limit": 3
+              },
+              "wait_ms": 146.65,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 146.65,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 346.32,
+          "llm_ms": 2423.25,
+          "prompt_tok_per_s": 4423.7,
+          "gen_tok_per_s": 43.4,
+          "asr_finalization_ms": 220.75,
+          "specflow_ingest_ms": 0.35,
+          "tts_first_chunk_ms": 424.39,
+          "tts_ms": 424.39,
+          "speech_end_to_first_audio_ms": 2423.61,
+          "complete_task_ms": 2423.62,
+          "prompt_tokens": 3152,
+          "completion_tokens": 69,
+          "total_tokens": 3221,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_05_fs_standup",
+          "category": "single_read",
+          "asr_text": "Read the file notes slash stand up and d in the workspace",
+          "answer": "The file doesn't exist. Could you check the exact filename or path? Spaces in filenames can be tricky.",
+          "tool_calls": [
+            {
+              "tool": "fs.read_file",
+              "args": {
+                "path": "notes/stand up and d"
+              },
+              "wait_ms": 5.11,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 5.11,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 322.37,
+          "llm_ms": 1774.02,
+          "prompt_tok_per_s": 4761.6,
+          "gen_tok_per_s": 41.5,
+          "asr_finalization_ms": 222.29,
+          "specflow_ingest_ms": 0.38,
+          "tts_first_chunk_ms": 553.76,
+          "tts_ms": 553.76,
+          "speech_end_to_first_audio_ms": 1612.84,
+          "complete_task_ms": 1774.44,
+          "prompt_tokens": 3200,
+          "completion_tokens": 55,
+          "total_tokens": 3255,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_06_git_log",
+          "category": "single_read",
+          "asr_text": "Showed the recent Git log for the sandbox repository",
+          "answer": "The recent Git log shows two commits: an initial Atlas Voice Gateway commit and a subsequent latency budget config addition, both from Lab Bot on December 8, 2026.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 291.63,
+          "llm_ms": 1561.57,
+          "prompt_tok_per_s": 5990.5,
+          "gen_tok_per_s": 41.2,
+          "asr_finalization_ms": 220.72,
+          "specflow_ingest_ms": 0.4,
+          "tts_first_chunk_ms": 347.36,
+          "tts_ms": 347.36,
+          "speech_end_to_first_audio_ms": 1562.0,
+          "complete_task_ms": 1562.0,
+          "prompt_tokens": 1747,
+          "completion_tokens": 38,
+          "total_tokens": 1785,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "git.log"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_08_calendar_today",
+          "category": "single_read",
+          "asr_text": "List my calendar events for today",
+          "answer": "You have two events today: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {
+                "date": "today"
+              },
+              "wait_ms": 2.04,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 2.04,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 317.36,
+          "llm_ms": 2491.59,
+          "prompt_tok_per_s": 4817.9,
+          "gen_tok_per_s": 42.5,
+          "asr_finalization_ms": 221.19,
+          "specflow_ingest_ms": 0.36,
+          "tts_first_chunk_ms": 391.57,
+          "tts_ms": 391.57,
+          "speech_end_to_first_audio_ms": 2491.96,
+          "complete_task_ms": 2491.97,
+          "prompt_tokens": 3245,
+          "completion_tokens": 76,
+          "total_tokens": 3321,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_10_parallel_weather_cal",
+          "category": "parallel_read",
+          "asr_text": "What is the weather in Berlin today and what is on my calendar today",
+          "answer": "Berlin is currently 2.3\u00b0C with a 100% chance of precipitation today, and you have two events scheduled: Voice Latency Review from 10:00-10:30 in Room 4B and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {},
+              "wait_ms": 1.45,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 1.45,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 392.38,
+          "llm_ms": 3100.38,
+          "prompt_tok_per_s": 4248.4,
+          "gen_tok_per_s": 41.4,
+          "asr_finalization_ms": 221.17,
+          "specflow_ingest_ms": 0.47,
+          "tts_first_chunk_ms": 573.45,
+          "tts_ms": 573.45,
+          "speech_end_to_first_audio_ms": 3100.86,
+          "complete_task_ms": 3100.88,
+          "prompt_tokens": 3638,
+          "completion_tokens": 85,
+          "total_tokens": 3723,
+          "evidence_injected": true,
+          "evidence_complete": false,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": true,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_12_multihop_contact",
+          "category": "multi_hop",
+          "asr_text": "Fine David Kim in contacts and get his full contact details, including phone number",
+          "answer": "David Kim is a Systems Lead in Seattle with email david.kim@example.invalid and phone +1-206-555-0101.",
+          "tool_calls": [
+            {
+              "tool": "db.search_contacts",
+              "args": {
+                "query": "David Kim"
+              },
+              "wait_ms": 3.12,
+              "cached": false
+            },
+            {
+              "tool": "db.get_contact",
+              "args": {
+                "contact_id": "c_001"
+              },
+              "wait_ms": 1.56,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 4.68,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 294.77,
+          "llm_ms": 2941.8,
+          "prompt_tok_per_s": 5217.6,
+          "gen_tok_per_s": 43.6,
+          "asr_finalization_ms": 221.3,
+          "specflow_ingest_ms": 0.4,
+          "tts_first_chunk_ms": 336.4,
+          "tts_ms": 336.4,
+          "speech_end_to_first_audio_ms": 2942.22,
+          "complete_task_ms": 2942.24,
+          "prompt_tokens": 4914,
+          "completion_tokens": 93,
+          "total_tokens": 5007,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_13_multihop_wiki",
+          "category": "multi_hop",
+          "asr_text": "Search Wikipedia for Pipe Wire and fetch the summary of the top result",
+          "answer": "The top result for \"Pipe Wire\" is the Wikipedia article on PipeWire, a low-level media processing server for Linux that handles audio and video streams. It was created by Wim Taymans at Red Hat to unify multimedia processing with low-latency capture and playback.",
+          "tool_calls": [
+            {
+              "tool": "wiki.search",
+              "args": {
+                "query": "Pipe Wire"
+              },
+              "wait_ms": 269.04,
+              "cached": false
+            },
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "PipeWire"
+              },
+              "wait_ms": 33.17,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 302.21,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 300.64,
+          "llm_ms": 3594.38,
+          "prompt_tok_per_s": 5109.1,
+          "gen_tok_per_s": 41.7,
+          "asr_finalization_ms": 221.19,
+          "specflow_ingest_ms": 0.39,
+          "tts_first_chunk_ms": 1294.81,
+          "tts_ms": 1294.81,
+          "speech_end_to_first_audio_ms": 3357.32,
+          "complete_task_ms": 3594.79,
+          "prompt_tokens": 5070,
+          "completion_tokens": 108,
+          "total_tokens": 5178,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_15_ambiguity",
+          "category": "ambiguity",
+          "asr_text": "Check the weather there tomorrow",
+          "answer": "Tomorrow in Pipe, Portugal will be between 3\u00b0C and 14.2\u00b0C with no chance of precipitation.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 246.56,
+          "llm_ms": 1025.8,
+          "prompt_tok_per_s": 6716.4,
+          "gen_tok_per_s": 45.4,
+          "asr_finalization_ms": 221.74,
+          "specflow_ingest_ms": 0.46,
+          "tts_first_chunk_ms": 228.93,
+          "tts_ms": 228.93,
+          "speech_end_to_first_audio_ms": 1026.29,
+          "complete_task_ms": 1026.3,
+          "prompt_tokens": 1656,
+          "completion_tokens": 25,
+          "total_tokens": 1681,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_16_correction",
+          "category": "correction",
+          "asr_text": "Actually, check the weather in Seattle today instead",
+          "answer": "It's currently 8.9\u00b0C in Seattle today with a high of 12.2\u00b0C and low of 8.7\u00b0C, and there's an 83% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Seattle",
+                "date": "today"
+              },
+              "wait_ms": 102.13,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 102.13,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 323.97,
+          "llm_ms": 2767.71,
+          "prompt_tok_per_s": 4728.8,
+          "gen_tok_per_s": 42.4,
+          "asr_finalization_ms": 221.57,
+          "specflow_ingest_ms": 0.44,
+          "tts_first_chunk_ms": 433.96,
+          "tts_ms": 433.96,
+          "speech_end_to_first_audio_ms": 2768.17,
+          "complete_task_ms": 2768.18,
+          "prompt_tokens": 3217,
+          "completion_tokens": 82,
+          "total_tokens": 3299,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_17_no_tool",
+          "category": "no_tool",
+          "asr_text": "In one sentence, what does HTTP status code four hundred twenty nine mean",
+          "answer": "HTTP 429 means the server is rate limiting requests because too many have been made in a short time.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 181.05,
+          "llm_ms": 1029.3,
+          "prompt_tok_per_s": 8820.8,
+          "gen_tok_per_s": 38.8,
+          "asr_finalization_ms": 221.37,
+          "specflow_ingest_ms": 0.39,
+          "tts_first_chunk_ms": 229.64,
+          "tts_ms": 229.64,
+          "speech_end_to_first_audio_ms": 1029.7,
+          "complete_task_ms": 1029.71,
+          "prompt_tokens": 1597,
+          "completion_tokens": 24,
+          "total_tokens": 1621,
+          "evidence_injected": true,
+          "evidence_complete": false,
+          "evidence_tools": [
+            "git.status"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_2_01_weather_braga",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Braba today",
+          "answer": "Today in Braba (Brazil), the weather is expected to be warm with a high of 33.9\u00b0C and a low of 22.9\u00b0C, with only a 2% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Braba",
+                "date": "today"
+              },
+              "wait_ms": 101.03,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 101.03,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 298.49,
+          "llm_ms": 2648.28,
+          "prompt_tok_per_s": 5132.5,
+          "gen_tok_per_s": 44.1,
+          "asr_finalization_ms": 224.43,
+          "specflow_ingest_ms": 56.39,
+          "tts_first_chunk_ms": 323.5,
+          "tts_ms": 323.5,
+          "speech_end_to_first_audio_ms": 2704.68,
+          "complete_task_ms": 2704.69,
+          "prompt_tokens": 3220,
+          "completion_tokens": 86,
+          "total_tokens": 3306,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_verified_evidence",
+          "scenario_id": "m14_2_02_github_pipecat",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for Pykete I slash Pipe",
+          "answer": "The repository Pykete/I-Slash-Pipe was not found on GitHub. Please verify the exact repository name and owner.",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "Pykete",
+                "repo": "I-Slash-Pipe"
+              },
+              "wait_ms": 335.08,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 335.08,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 308.11,
+          "llm_ms": 2297.41,
+          "prompt_tok_per_s": 4982.0,
+          "gen_tok_per_s": 43.5,
+          "asr_finalization_ms": 221.78,
+          "specflow_ingest_ms": 0.38,
+          "tts_first_chunk_ms": 597.21,
+          "tts_ms": 597.21,
+          "speech_end_to_first_audio_ms": 2191.79,
+          "complete_task_ms": 2297.83,
+          "prompt_tokens": 3189,
+          "completion_tokens": 72,
+          "total_tokens": 3261,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": null,
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        }
+      ]
+    },
+    "specflow_clef_omni": {
+      "trials": 15,
+      "passed": 11,
+      "task_completion": 0.7333,
+      "upstream_calls": 42,
+      "upstream_amp": 2.8,
+      "asr_fin_p50_ms": 221.02,
+      "tool_wait_p50_ms": 95.44,
+      "llm_ttft_p50_ms": 294.48,
+      "prompt_tok_per_s_p50": 5202.4,
+      "gen_tok_per_s_p50": 41.3,
+      "tts_first_chunk_p50_ms": 447.11,
+      "first_audio_p50_ms": 2293.14,
+      "first_grounded_audio_p50_ms": 2544.42,
+      "complete_task_p50_ms": 2402.8,
+      "complete_task_p95_ms": 3441.47,
+      "total_llm_rounds": 27,
+      "mean_llm_rounds": 1.8,
+      "tool_rounds_eliminated": 5,
+      "evidence_fallbacks": 1,
+      "prompt_tokens": 44396,
+      "total_tokens": 45405,
+      "cpu_util_pct": 29.5,
+      "ram_rss_mib": 640.0,
+      "gpu_util_mean_pct": 38.8,
+      "gpu_util_max_pct": 100,
+      "peak_vram_mib": 9936,
+      "failed_tasks": [
+        "m14_03_github_pydantic",
+        "m14_05_fs_standup",
+        "m14_2_01_weather_braga",
+        "m14_2_02_github_pipecat"
+      ],
+      "rows": [
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_01_weather_lisbon",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Lisbon today",
+          "answer": "Today in Lisbon, Portugal, the weather is clear with a high of 17.3\u00b0C and a low of 8.8\u00b0C. There's no chance of precipitation and winds are light at 7.4 km/h.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 222.95,
+          "llm_ms": 1479.66,
+          "prompt_tok_per_s": 7459.1,
+          "gen_tok_per_s": 45.3,
+          "asr_finalization_ms": 221.76,
+          "specflow_ingest_ms": 0.51,
+          "tts_first_chunk_ms": 1080.92,
+          "tts_ms": 1080.92,
+          "speech_end_to_first_audio_ms": 1304.42,
+          "complete_task_ms": 1480.21,
+          "prompt_tokens": 1663,
+          "completion_tokens": 49,
+          "total_tokens": 1712,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 1,
+            "completed_pre_eos": 1,
+            "bridged_count": 1,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 12,
+              "discarded_obsolete": false,
+              "bridged_to_specflow": true,
+              "ok": true,
+              "model": "@cf/cloudflare/clef-omni",
+              "selection": "p1",
+              "confidence": 0.9154,
+              "probabilities": {
+                "no_tool": 0.0248,
+                "abstain": 0.0141,
+                "clarify": 0.0153,
+                "ordinary_fallback": 0.0151,
+                "multiple": 0.0153,
+                "p1": 0.9154
+              },
+              "needs_tool": 0.9837,
+              "is_ambiguous": 0.0155,
+              "is_correction": 0.0189,
+              "intent_stable": 0.9891,
+              "evidence_sufficient": 0.0163,
+              "neurons": 0.0,
+              "usage": {
+                "input_tokens": 781,
+                "output_tokens": 0
+              },
+              "payload_bytes": 1518,
+              "timings_ms": {
+                "serialize_ms": 0.055,
+                "network_ms": 230.437,
+                "parse_ms": 0.034,
+                "total_ms": 230.527
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_02_wiki_mcp",
+          "category": "single_read",
+          "asr_text": "That the Wikipedia summary for model context protocol",
+          "answer": "The Model Context Protocol (MCP) is an open standard introduced by Anthropic in November 2024 that standardizes how AI systems like LLMs integrate with external tools and data sources. It provides a standardized interface for reading files, executing functions, and handling contextual prompts, and was donated to the Linux Foundation's Agentic AI Foundation in December 2025.",
+          "tool_calls": [
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "Model Context Protocol"
+              },
+              "wait_ms": 95.44,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 95.44,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 285.56,
+          "llm_ms": 3263.18,
+          "prompt_tok_per_s": 5361.4,
+          "gen_tok_per_s": 43.0,
+          "asr_finalization_ms": 222.31,
+          "specflow_ingest_ms": 0.35,
+          "tts_first_chunk_ms": 1835.97,
+          "tts_ms": 1835.97,
+          "speech_end_to_first_audio_ms": 2883.57,
+          "complete_task_ms": 3263.56,
+          "prompt_tokens": 3259,
+          "completion_tokens": 107,
+          "total_tokens": 3366,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_03_github_pydantic",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for pydantic slash pydantic KI",
+          "answer": "The repository pydantic/KI doesn't exist on GitHub. Did you mean a different repository name?",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "pydantic",
+                "repo": "KI"
+              },
+              "wait_ms": 301.07,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 301.07,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 306.93,
+          "llm_ms": 2075.31,
+          "prompt_tok_per_s": 5007.7,
+          "gen_tok_per_s": 42.9,
+          "asr_finalization_ms": 221.07,
+          "specflow_ingest_ms": 0.36,
+          "tts_first_chunk_ms": 512.26,
+          "tts_ms": 512.26,
+          "speech_end_to_first_audio_ms": 1996.35,
+          "complete_task_ms": 2075.69,
+          "prompt_tokens": 3185,
+          "completion_tokens": 64,
+          "total_tokens": 3249,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_04_hn_top",
+          "category": "single_read",
+          "asr_text": "Show me the top three hacker news story ID",
+          "answer": "The top three Hacker News story IDs are 50800677, 50798828, and 50802529.",
+          "tool_calls": [
+            {
+              "tool": "hn.top_stories",
+              "args": {
+                "limit": 3
+              },
+              "wait_ms": 207.16,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 207.16,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 349.16,
+          "llm_ms": 2543.63,
+          "prompt_tok_per_s": 4387.7,
+          "gen_tok_per_s": 41.3,
+          "asr_finalization_ms": 221.02,
+          "specflow_ingest_ms": 0.77,
+          "tts_first_chunk_ms": 447.11,
+          "tts_ms": 447.11,
+          "speech_end_to_first_audio_ms": 2544.42,
+          "complete_task_ms": 2544.43,
+          "prompt_tokens": 3152,
+          "completion_tokens": 69,
+          "total_tokens": 3221,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 1,
+            "completed_pre_eos": 1,
+            "bridged_count": 1,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 9,
+              "discarded_obsolete": false,
+              "bridged_to_specflow": true,
+              "ok": true,
+              "model": "@cf/cloudflare/clef-omni",
+              "selection": "p1",
+              "confidence": 0.9416,
+              "probabilities": {
+                "no_tool": 0.0085,
+                "abstain": 0.005,
+                "clarify": 0.0106,
+                "ordinary_fallback": 0.0077,
+                "multiple": 0.0266,
+                "p1": 0.9416
+              },
+              "needs_tool": 0.9861,
+              "is_ambiguous": 0.0304,
+              "is_correction": 0.0157,
+              "intent_stable": 0.9826,
+              "evidence_sufficient": 0.0125,
+              "neurons": 0.0,
+              "usage": {
+                "input_tokens": 767,
+                "output_tokens": 0
+              },
+              "payload_bytes": 1439,
+              "timings_ms": {
+                "serialize_ms": 0.051,
+                "network_ms": 167.017,
+                "parse_ms": 0.038,
+                "total_ms": 167.106
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_05_fs_standup",
+          "category": "single_read",
+          "asr_text": "Read the file notes slash stand up and d in the workspace",
+          "answer": "The file doesn't exist. Could you check the exact filename or path? Spaces in filenames can be tricky.",
+          "tool_calls": [
+            {
+              "tool": "fs.read_file",
+              "args": {
+                "path": "notes/stand up and d"
+              },
+              "wait_ms": 5.68,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 5.68,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 326.09,
+          "llm_ms": 1775.76,
+          "prompt_tok_per_s": 4707.3,
+          "gen_tok_per_s": 41.3,
+          "asr_finalization_ms": 220.73,
+          "specflow_ingest_ms": 0.4,
+          "tts_first_chunk_ms": 557.17,
+          "tts_ms": 557.17,
+          "speech_end_to_first_audio_ms": 1610.94,
+          "complete_task_ms": 1776.2,
+          "prompt_tokens": 3200,
+          "completion_tokens": 55,
+          "total_tokens": 3255,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_06_git_log",
+          "category": "single_read",
+          "asr_text": "Showed the recent Git log for the sandbox repository",
+          "answer": "The recent Git log shows two commits: an initial Atlas Voice Gateway commit and a subsequent latency budget config addition, both from Lab Bot on December 8, 2026.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 287.59,
+          "llm_ms": 1572.8,
+          "prompt_tok_per_s": 6074.6,
+          "gen_tok_per_s": 41.3,
+          "asr_finalization_ms": 221.25,
+          "specflow_ingest_ms": 0.69,
+          "tts_first_chunk_ms": 365.83,
+          "tts_ms": 365.83,
+          "speech_end_to_first_audio_ms": 1573.53,
+          "complete_task_ms": 1573.54,
+          "prompt_tokens": 1747,
+          "completion_tokens": 38,
+          "total_tokens": 1785,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "git.log"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 2,
+            "completed_pre_eos": 2,
+            "bridged_count": 2,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 10,
+              "discarded_obsolete": false,
+              "bridged_to_specflow": true,
+              "ok": true,
+              "model": "@cf/cloudflare/clef-omni",
+              "selection": "p1",
+              "confidence": 0.8759,
+              "probabilities": {
+                "no_tool": 0.0185,
+                "abstain": 0.0282,
+                "clarify": 0.0442,
+                "ordinary_fallback": 0.0163,
+                "multiple": 0.0169,
+                "p1": 0.8759
+              },
+              "needs_tool": 0.9816,
+              "is_ambiguous": 0.5842,
+              "is_correction": 0.0169,
+              "intent_stable": 0.8352,
+              "evidence_sufficient": 0.0144,
+              "neurons": 0.0,
+              "usage": {
+                "input_tokens": 767,
+                "output_tokens": 0
+              },
+              "payload_bytes": 1438,
+              "timings_ms": {
+                "serialize_ms": 0.036,
+                "network_ms": 130.036,
+                "parse_ms": 0.032,
+                "total_ms": 130.104
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_08_calendar_today",
+          "category": "single_read",
+          "asr_text": "List my calendar events for today",
+          "answer": "You have two events today: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {
+                "date": "today"
+              },
+              "wait_ms": 2.45,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 2.45,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 290.1,
+          "llm_ms": 2509.4,
+          "prompt_tok_per_s": 5270.6,
+          "gen_tok_per_s": 41.0,
+          "asr_finalization_ms": 220.8,
+          "specflow_ingest_ms": 0.33,
+          "tts_first_chunk_ms": 402.97,
+          "tts_ms": 402.97,
+          "speech_end_to_first_audio_ms": 2509.75,
+          "complete_task_ms": 2509.75,
+          "prompt_tokens": 3245,
+          "completion_tokens": 76,
+          "total_tokens": 3321,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 2,
+            "completed_pre_eos": 2,
+            "bridged_count": 2,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 8,
+              "discarded_obsolete": false,
+              "bridged_to_specflow": true,
+              "ok": true,
+              "model": "@cf/cloudflare/clef-omni",
+              "selection": "p1",
+              "confidence": 0.9413,
+              "probabilities": {
+                "no_tool": 0.0166,
+                "abstain": 0.009,
+                "clarify": 0.0127,
+                "ordinary_fallback": 0.0099,
+                "multiple": 0.0105,
+                "p1": 0.9413
+              },
+              "needs_tool": 0.9881,
+              "is_ambiguous": 0.0155,
+              "is_correction": 0.0123,
+              "intent_stable": 0.9925,
+              "evidence_sufficient": 0.0139,
+              "neurons": 0.0,
+              "usage": {
+                "input_tokens": 765,
+                "output_tokens": 0
+              },
+              "payload_bytes": 1465,
+              "timings_ms": {
+                "serialize_ms": 0.041,
+                "network_ms": 138.793,
+                "parse_ms": 0.056,
+                "total_ms": 138.89
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_10_parallel_weather_cal",
+          "category": "parallel_read",
+          "asr_text": "What is the weather in Berlin today and what is on my calendar today",
+          "answer": "Berlin is currently 2.4\u00b0C with a high of 6.6\u00b0C and low of 0.5\u00b0C, with a 100% chance of precipitation. Your calendar today has two events: Voice Latency Review from 10:00-10:30 in Room 4B, and MCP Security Sync from 15:00-15:45 online.",
+          "tool_calls": [
+            {
+              "tool": "calendar.list_events",
+              "args": {},
+              "wait_ms": 2.38,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 2.38,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 435.99,
+          "llm_ms": 3440.74,
+          "prompt_tok_per_s": 3823.5,
+          "gen_tok_per_s": 40.9,
+          "asr_finalization_ms": 221.47,
+          "specflow_ingest_ms": 0.63,
+          "tts_first_chunk_ms": 2128.81,
+          "tts_ms": 2128.81,
+          "speech_end_to_first_audio_ms": 3049.82,
+          "complete_task_ms": 3441.47,
+          "prompt_tokens": 3638,
+          "completion_tokens": 103,
+          "total_tokens": 3741,
+          "evidence_injected": true,
+          "evidence_complete": false,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": true,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 2,
+            "completed_pre_eos": 2,
+            "bridged_count": 2,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 10,
+              "discarded_obsolete": false,
+              "bridged_to_specflow": true,
+              "ok": true,
+              "model": "@cf/cloudflare/clef-omni",
+              "selection": "p1",
+              "confidence": 0.8854,
+              "probabilities": {
+                "no_tool": 0.0224,
+                "abstain": 0.0195,
+                "clarify": 0.035,
+                "ordinary_fallback": 0.0183,
+                "multiple": 0.0194,
+                "p1": 0.8854
+              },
+              "needs_tool": 0.9826,
+              "is_ambiguous": 0.2008,
+              "is_correction": 0.0154,
+              "intent_stable": 0.7092,
+              "evidence_sufficient": 0.0249,
+              "neurons": 0.0,
+              "usage": {
+                "input_tokens": 779,
+                "output_tokens": 0
+              },
+              "payload_bytes": 1521,
+              "timings_ms": {
+                "serialize_ms": 0.031,
+                "network_ms": 139.483,
+                "parse_ms": 0.03,
+                "total_ms": 139.544
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_12_multihop_contact",
+          "category": "multi_hop",
+          "asr_text": "Fine David Kim in contacts and get his full contact details, including phone number",
+          "answer": "David Kim is a Systems Lead in Seattle with email david.kim@example.invalid and phone +1-206-555-0101.",
+          "tool_calls": [
+            {
+              "tool": "db.search_contacts",
+              "args": {
+                "query": "David Kim"
+              },
+              "wait_ms": 5.41,
+              "cached": false
+            },
+            {
+              "tool": "db.get_contact",
+              "args": {
+                "contact_id": "c_001"
+              },
+              "wait_ms": 1.64,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 7.05,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 301.5,
+          "llm_ms": 2963.38,
+          "prompt_tok_per_s": 5101.2,
+          "gen_tok_per_s": 41.6,
+          "asr_finalization_ms": 221.59,
+          "specflow_ingest_ms": 0.38,
+          "tts_first_chunk_ms": 359.33,
+          "tts_ms": 359.33,
+          "speech_end_to_first_audio_ms": 2963.78,
+          "complete_task_ms": 2963.79,
+          "prompt_tokens": 4914,
+          "completion_tokens": 93,
+          "total_tokens": 5007,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_13_multihop_wiki",
+          "category": "multi_hop",
+          "asr_text": "Search Wikipedia for Pipe Wire and fetch the summary of the top result",
+          "answer": "The top result for \"Pipe Wire\" is the Wikipedia article on PipeWire, a low-level media processing server for Linux that handles audio and video streams. It was created by Wim Taymans at Red Hat to unify multimedia processing with low-latency capture and playback.",
+          "tool_calls": [
+            {
+              "tool": "wiki.search",
+              "args": {
+                "query": "Pipe Wire"
+              },
+              "wait_ms": 283.8,
+              "cached": false
+            },
+            {
+              "tool": "wiki.summary",
+              "args": {
+                "title": "PipeWire"
+              },
+              "wait_ms": 32.46,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 316.26,
+          "llm_rounds": 3,
+          "llm_ttft_ms": 314.21,
+          "llm_ms": 3753.72,
+          "prompt_tok_per_s": 4888.5,
+          "gen_tok_per_s": 38.7,
+          "asr_finalization_ms": 220.79,
+          "specflow_ingest_ms": 0.49,
+          "tts_first_chunk_ms": 1395.34,
+          "tts_ms": 1395.34,
+          "speech_end_to_first_audio_ms": 3523.83,
+          "complete_task_ms": 3754.24,
+          "prompt_tokens": 5070,
+          "completion_tokens": 108,
+          "total_tokens": 5178,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 2,
+            "completed_pre_eos": 2,
+            "bridged_count": 0,
+            "discarded_obsolete": 2,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 12,
+              "current_revision": 13,
+              "discarded_obsolete": true,
+              "selection": "p1",
+              "neurons": 0.0,
+              "timings_ms": {
+                "serialize_ms": 0.041,
+                "network_ms": 185.874,
+                "parse_ms": 0.029,
+                "total_ms": 185.944
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_15_ambiguity",
+          "category": "ambiguity",
+          "asr_text": "Check the weather there tomorrow",
+          "answer": "Tomorrow in Pipe, Portugal will be between 3\u00b0C and 14.2\u00b0C with no chance of precipitation.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 242.9,
+          "llm_ms": 1108.19,
+          "prompt_tok_per_s": 6817.6,
+          "gen_tok_per_s": 40.7,
+          "asr_finalization_ms": 220.93,
+          "specflow_ingest_ms": 0.42,
+          "tts_first_chunk_ms": 251.37,
+          "tts_ms": 251.37,
+          "speech_end_to_first_audio_ms": 1108.62,
+          "complete_task_ms": 1108.63,
+          "prompt_tokens": 1656,
+          "completion_tokens": 25,
+          "total_tokens": 1681,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_16_correction",
+          "category": "correction",
+          "asr_text": "Actually, check the weather in Seattle today instead",
+          "answer": "It's currently 8.9\u00b0C in Seattle today with a high of 12.2\u00b0C and low of 8.7\u00b0C, and there's an 83% chance of precipitation.",
+          "tool_calls": [
+            {
+              "tool": "weather.forecast",
+              "args": {
+                "location": "Seattle",
+                "date": "today"
+              },
+              "wait_ms": 111.64,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 111.64,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 294.48,
+          "llm_ms": 2649.49,
+          "prompt_tok_per_s": 5202.4,
+          "gen_tok_per_s": 43.0,
+          "asr_finalization_ms": 220.67,
+          "specflow_ingest_ms": 0.37,
+          "tts_first_chunk_ms": 337.48,
+          "tts_ms": 337.48,
+          "speech_end_to_first_audio_ms": 2649.88,
+          "complete_task_ms": 2649.88,
+          "prompt_tokens": 3217,
+          "completion_tokens": 82,
+          "total_tokens": 3299,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 1,
+            "completed_pre_eos": 1,
+            "bridged_count": 1,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0.0,
+            "latest_decision": {
+              "revision": 11,
+              "discarded_obsolete": false,
+              "bridged_to_specflow": true,
+              "ok": true,
+              "model": "@cf/cloudflare/clef-omni",
+              "selection": "p1",
+              "confidence": 0.9333,
+              "probabilities": {
+                "no_tool": 0.0146,
+                "abstain": 0.0114,
+                "clarify": 0.014,
+                "ordinary_fallback": 0.0128,
+                "multiple": 0.0139,
+                "p1": 0.9333
+              },
+              "needs_tool": 0.9855,
+              "is_ambiguous": 0.0118,
+              "is_correction": 0.0296,
+              "intent_stable": 0.9899,
+              "evidence_sufficient": 0.0212,
+              "neurons": 0.0,
+              "usage": {
+                "input_tokens": 777,
+                "output_tokens": 0
+              },
+              "payload_bytes": 1520,
+              "timings_ms": {
+                "serialize_ms": 0.032,
+                "network_ms": 173.929,
+                "parse_ms": 0.041,
+                "total_ms": 174.001
+              }
+            }
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_17_no_tool",
+          "category": "no_tool",
+          "asr_text": "In one sentence, what does HTTP status code four hundred twenty nine mean",
+          "answer": "HTTP 429 means the server is rate limiting requests because too many have been made in a short time.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 179.71,
+          "llm_ms": 1006.13,
+          "prompt_tok_per_s": 8886.5,
+          "gen_tok_per_s": 41.8,
+          "asr_finalization_ms": 220.72,
+          "specflow_ingest_ms": 0.56,
+          "tts_first_chunk_ms": 251.77,
+          "tts_ms": 251.77,
+          "speech_end_to_first_audio_ms": 1006.73,
+          "complete_task_ms": 1006.74,
+          "prompt_tokens": 1597,
+          "completion_tokens": 24,
+          "total_tokens": 1621,
+          "evidence_injected": true,
+          "evidence_complete": false,
+          "evidence_tools": [
+            "git.status"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": true,
+            "tool_ok": true,
+            "arg_ok": true,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_2_01_weather_braga",
+          "category": "single_read",
+          "asr_text": "What is the weather forecast in Braba today",
+          "answer": "Today in Brava, the weather is expected to be warm with a high of 33.9\u00b0C and a low of 22.9\u00b0C, with only a 2% chance of precipitation.",
+          "tool_calls": [],
+          "tool_wait_ms": 0,
+          "llm_rounds": 1,
+          "llm_ttft_ms": 229.07,
+          "llm_ms": 1611.08,
+          "prompt_tok_per_s": 7264.2,
+          "gen_tok_per_s": 42.4,
+          "asr_finalization_ms": 221.5,
+          "specflow_ingest_ms": 0.55,
+          "tts_first_chunk_ms": 344.1,
+          "tts_ms": 344.1,
+          "speech_end_to_first_audio_ms": 1611.65,
+          "complete_task_ms": 1611.66,
+          "prompt_tokens": 1664,
+          "completion_tokens": 44,
+          "total_tokens": 1708,
+          "evidence_injected": true,
+          "evidence_complete": true,
+          "evidence_tools": [
+            "weather.forecast"
+          ],
+          "tool_round_eliminated": true,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 1,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 1,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        },
+        {
+          "arm": "specflow_clef_omni",
+          "scenario_id": "m14_2_02_github_pipecat",
+          "category": "single_read",
+          "asr_text": "Check the GitHub repository info for Pykete I slash Pipe",
+          "answer": "The repository Pykete/I-Slash-Pipe was not found on GitHub. Please verify the exact repository name and owner.",
+          "tool_calls": [
+            {
+              "tool": "github.repo_info",
+              "args": {
+                "owner": "Pykete",
+                "repo": "I-Slash-Pipe"
+              },
+              "wait_ms": 336.51,
+              "cached": false
+            }
+          ],
+          "tool_wait_ms": 336.51,
+          "llm_rounds": 2,
+          "llm_ttft_ms": 325.87,
+          "llm_ms": 2402.35,
+          "prompt_tok_per_s": 4710.5,
+          "gen_tok_per_s": 40.7,
+          "asr_finalization_ms": 220.64,
+          "specflow_ingest_ms": 0.43,
+          "tts_first_chunk_ms": 638.27,
+          "tts_ms": 638.27,
+          "speech_end_to_first_audio_ms": 2293.14,
+          "complete_task_ms": 2402.8,
+          "prompt_tokens": 3189,
+          "completion_tokens": 72,
+          "total_tokens": 3261,
+          "evidence_injected": false,
+          "evidence_complete": false,
+          "evidence_tools": [],
+          "tool_round_eliminated": false,
+          "evidence_fallback_used": false,
+          "clef_summary": {
+            "model_key": "clef-omni",
+            "calls_launched": 0,
+            "completed_pre_eos": 0,
+            "bridged_count": 0,
+            "discarded_obsolete": 0,
+            "late_cancelled": 0,
+            "neurons_total": 0,
+            "latest_decision": null
+          },
+          "error": null,
+          "eval": {
+            "passed": false,
+            "tool_ok": true,
+            "arg_ok": false,
+            "answer_ok": true
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "contacts.search": {
+    "singleton": "matches",
+    "required_fields": ["contact_id", "name", "email", "phone", "role", "organization", "timezone"]
+  }
+}

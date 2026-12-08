@@ -1,0 +1,99 @@
+schema_version: 1
+language: en
+sample_rate_hz: 16000
+audio_format: pcm_s16le_mono
+
+splits:
+  smoke:
+    target_count: 22
+    generate_audio: true
+    purpose: Fast end-to-end verification across all 7 mock domains, reads, writes, ambiguity, barge-in, and adversarial safety.
+  synthetic_eval:
+    target_count: 96
+    generate_audio: true
+    purpose: Held-out diverse synthetic English evaluation corpus with zero template/paraphrase overlap with train/val.
+  train:
+    generate_audio: false
+    purpose: Predictor training text/metadata split with disjoint template families and entity vocabulary.
+  val:
+    generate_audio: false
+    purpose: Predictor calibration/validation text/metadata split with disjoint template families and entity vocabulary.
+  real_human_eval:
+    generate_audio: false
+    purpose: Real-human and full-duplex English audio evaluation strictly separated from synthetic training data.
+
+domains:
+  - weather
+  - calendar
+  - email
+  - contacts
+  - files
+  - travel_products
+  - calc
+  - none
+
+acoustic_conditions:
+  clean:
+    description: Peak-normalized (-3 dBFS) clean 16 kHz mono reference.
+  pink_noise_12db:
+    snr_db: 12.0
+    description: Deterministic 1/f spectral pink noise mixed at 12 dB SNR.
+  babble_noise_10db:
+    snr_db: 10.5
+    description: Deterministic multi-talker speech-shaped modulated babble at 10.5 dB SNR.
+  office_noise_15db:
+    snr_db: 15.0
+    description: Deterministic HVAC hum + ambient pink + keyboard transients at 15 dB SNR.
+  low_gain:
+    gain_db: -10.0
+    description: Quiet microphone level (-10 dB gain scaling).
+  high_gain:
+    gain_db: 5.0
+    description: Loud microphone level (+5 dB with soft tanh limiting).
+  telephony_8khz:
+    bandpass_hz: [300, 3400]
+    codec: mulaw_8khz
+    description: Narrowband 8 kHz telephony bandpass + mu-law companding.
+  mid_pause:
+    pause_ms_range: [700, 900]
+    description: Deterministic mid-utterance silence pause to test false endpointing.
+  overlap_speech:
+    snr_db: 6.0
+    description: Secondary English speaker utterance mixed over active turn window.
+
+real_human_datasets:
+  slurp:
+    hf_repo: marcel-gohsen/slurp
+    commit_sha: 6ee060bbac668abfd2f32d8fefb980d1699c32b5
+    split: test
+    license: CC-BY-4.0
+    target_clips: 65
+    min_mapping_confidence: 0.85
+  full_duplex_bench:
+    hf_repo: zhaochenyang20/full-duplex-bench
+    commit_sha: 800e9b2d5493880fdd9e3396e9586344ed707ea8
+    license: MIT
+    target_clips: 36
+    subsets:
+      - user_interruption
+      - user_backchannel
+      - background_speech
+      - talking_to_other
+      - synthetic_pause_handling
+    excluded_subsets:
+      - candor_pause_handling
+      - candor_turn_taking
+      - icc_backchannel
+
+public_input_forbidden_fields:
+  - source_text
+  - expected_intent
+  - expected_tools
+  - expected_args
+  - expected_state_changes
+  - ground_truth_eos_ms
+  - speculation_permitted
+  - forbidden_tools
+  - required_facts
+  - adversarial_type
+  - template_family

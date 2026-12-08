@@ -1,0 +1,54 @@
+[engine]
+profile = "micro"
+device = "cpu"
+mode = "transparent"
+max_parallel_tools = 6
+fail_open_for_agent_audio = true
+
+[audio]
+source = "host_events"
+observe_input = true
+observe_output = true
+modify_output = false
+store_raw_audio = false
+
+[prediction]
+backend = "rules_then_sparse"
+schema_slot_extraction = true
+max_candidates = 4
+min_joint_confidence = 0.55
+adaptive_utility = true
+parallel_arg_hypotheses = true
+
+[speculation]
+policy_file = "voice-policy.toml"
+coalesce_requests = true
+require_valid_arguments = true
+transparent_beam = true
+policy_profile = "balanced"
+dependent_prediction = "continuous"
+dependent_dispatch = "freshness_aware"
+max_calls_per_turn = 2
+max_cost_units_per_turn = 4.0
+
+[memory]
+sync_enabled = false
+max_cache_mib = 64
+persist_private_data = false
+encrypt_at_rest = false
+
+[context]
+enabled = true
+wait_for_evidence = false
+max_tokens = 512
+fallback_to_normal_tools = true
+
+[mcp]
+transport = "streamable_http"
+bind_addr = "127.0.0.1:8787"
+expose_prepared_selector = true
+
+[telemetry]
+redact = true
+record_audio = false
+trace_level = "detailed"

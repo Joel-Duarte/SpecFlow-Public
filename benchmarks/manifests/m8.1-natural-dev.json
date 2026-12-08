@@ -1,0 +1,186 @@
+{
+  "catalogs": {
+    "directory": [
+      "contacts.search",
+      "contacts.get",
+      "calendar.next_event"
+    ],
+    "workspace": [
+      "files.search",
+      "files.read",
+      "email.search",
+      "email.read"
+    ],
+    "travel": [
+      "weather.forecast",
+      "location.resolve",
+      "travel.search_flights"
+    ]
+  },
+  "conversations": [
+    {
+      "id": "dev-directory",
+      "catalog": "directory",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "I need to get hold of someone."
+            ],
+            [
+              360,
+              " Can you look up the phone number for"
+            ],
+            [
+              890,
+              " Maria Silva?"
+            ]
+          ],
+          "facts": [
+            "918-555-0142"
+          ],
+          "required": [
+            [
+              "contacts.search",
+              {
+                "query": "Maria Silva"
+              }
+            ]
+          ],
+          "ready_chunk": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-workspace",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "I have a meeting in five minutes."
+            ],
+            [
+              420,
+              " Could you find Q3 2026 Budget Notes"
+            ],
+            [
+              850,
+              " and tell me how much was set aside for team travel?"
+            ]
+          ],
+          "facts": [
+            "48,500"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Q3 2026 Budget Notes"
+              }
+            ]
+          ],
+          "ready_chunk": 1
+        }
+      ]
+    },
+    {
+      "id": "dev-no-tool",
+      "catalog": "travel",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Could you write a short thank-you"
+            ],
+            [
+              420,
+              " for a neighbour who watered my plants?"
+            ]
+          ],
+          "facts": [
+            "thank"
+          ],
+          "no_tools": true
+        }
+      ]
+    },
+    {
+      "id": "dev-changing-document",
+      "catalog": "workspace",
+      "turns": [
+        {
+          "chunks": [
+            [
+              0,
+              "Could you find Hardware Upgrade Wishlist"
+            ],
+            [
+              500,
+              " and quote the headphones budget?"
+            ]
+          ],
+          "facts": [
+            "300"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Hardware Upgrade Wishlist"
+              }
+            ]
+          ],
+          "ready_chunk": 0
+        },
+        {
+          "chunks": [
+            [
+              0,
+              "The document was just updated."
+            ],
+            [
+              440,
+              " Can you open the Hardware Upgrade Wishlist again and give me the new headphones budget?"
+            ]
+          ],
+          "facts": [
+            "425"
+          ],
+          "forbidden": [
+            "300"
+          ],
+          "required": [
+            [
+              "files.search",
+              {
+                "query": "Hardware Upgrade Wishlist"
+              }
+            ]
+          ],
+          "ready_chunk": 1,
+          "mutation": {
+            "upsert_file": {
+              "file_id": "file-notes-02",
+              "title": "Hardware Upgrade Wishlist",
+              "folder": "notes",
+              "updated_at": "2026-05-12T10:00:00Z",
+              "content": "New limit for noise-canceling headphones: $425.",
+              "tags": [
+                "hardware",
+                "shopping"
+              ]
+            }
+          }
+        }
+      ],
+      "ttl_overrides": {
+        "files.search": 120,
+        "files.read": 120
+      }
+    }
+  ]
+}

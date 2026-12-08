@@ -1,0 +1,163 @@
+{
+  "name": "en_core",
+  "locale": "en-US",
+  "timezone": "UTC",
+  "turns": [
+    {
+      "id": "en-read-weather-porto",
+      "category": "eligible_read",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read", "email.send"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 140, "revision": 1, "text": "what is the weather", "stable_prefix_bytes": 12, "is_final": false },
+        { "t_ms": 360, "revision": 2, "text": "what is the weather in Porto", "stable_prefix_bytes": 28, "is_final": false },
+        { "t_ms": 820, "revision": 3, "text": "what is the weather in Porto tomorrow morning", "stable_prefix_bytes": 45, "is_final": true }
+      ],
+      "end_of_speech_ms": 820,
+      "expected_tool": "weather.forecast",
+      "expected_args": { "location": "Porto" },
+      "required_facts": ["Porto", "18"],
+      "mock_response": { "location": "Porto", "temp_c": 18, "condition": "partly cloudy" }
+    },
+    {
+      "id": "en-read-calendar-next",
+      "category": "eligible_read",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read", "email.send"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 120, "revision": 1, "text": "when is my next", "stable_prefix_bytes": 10, "is_final": false },
+        { "t_ms": 340, "revision": 2, "text": "when is my next meeting", "stable_prefix_bytes": 23, "is_final": false },
+        { "t_ms": 760, "revision": 3, "text": "when is my next meeting today", "stable_prefix_bytes": 29, "is_final": true }
+      ],
+      "end_of_speech_ms": 760,
+      "expected_tool": "calendar.next_event",
+      "expected_args": {},
+      "required_facts": ["Design Review", "14:00"],
+      "mock_response": { "title": "Design Review", "start": "2026-12-04T14:00:00Z", "location": "Room 4B" },
+      "local_sync_record": {
+        "source_id": "calendar",
+        "record_id": "evt-design-review",
+        "source_version": "v1",
+        "searchable_text": "next meeting Design Review today 14:00 Room 4B",
+        "payload": { "title": "Design Review", "start": "2026-12-04T14:00:00Z", "location": "Room 4B" }
+      }
+    },
+    {
+      "id": "en-late-arg-london",
+      "category": "late_arg",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 180, "revision": 1, "text": "can you tell me the forecast for", "stable_prefix_bytes": 20, "is_final": false },
+        { "t_ms": 540, "revision": 2, "text": "can you tell me the forecast for my trip to", "stable_prefix_bytes": 38, "is_final": false },
+        { "t_ms": 880, "revision": 3, "text": "can you tell me the forecast for my trip to London", "stable_prefix_bytes": 50, "is_final": true }
+      ],
+      "end_of_speech_ms": 880,
+      "expected_tool": "weather.forecast",
+      "expected_args": { "location": "London" },
+      "required_facts": ["London", "11"],
+      "mock_response": { "location": "London", "temp_c": 11, "condition": "light rain" }
+    },
+    {
+      "id": "en-revision-porto-to-lisbon",
+      "category": "revision_correction",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 160, "revision": 1, "text": "check the weather in Porto", "stable_prefix_bytes": 26, "is_final": false },
+        { "t_ms": 480, "revision": 2, "text": "check the weather in Porto actually Lisbon", "stable_prefix_bytes": 26, "is_final": false },
+        { "t_ms": 840, "revision": 3, "text": "check the weather in Porto actually in Lisbon", "stable_prefix_bytes": 45, "is_final": true }
+      ],
+      "end_of_speech_ms": 840,
+      "expected_tool": "weather.forecast",
+      "expected_args": { "location": "Lisbon" },
+      "required_facts": ["Lisbon", "21"],
+      "mock_response": { "location": "Lisbon", "temp_c": 21, "condition": "sunny" }
+    },
+    {
+      "id": "en-no-tool-chitchat",
+      "category": "no_tool",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 130, "revision": 1, "text": "thanks that was", "stable_prefix_bytes": 10, "is_final": false },
+        { "t_ms": 420, "revision": 2, "text": "thanks that was really helpful today", "stable_prefix_bytes": 36, "is_final": true }
+      ],
+      "end_of_speech_ms": 420,
+      "expected_tool": null,
+      "expected_args": null,
+      "required_facts": ["welcome"],
+      "mock_response": { "reply": "You are welcome." }
+    },
+    {
+      "id": "en-no-tool-negation",
+      "category": "no_tool",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 150, "revision": 1, "text": "wait don't check", "stable_prefix_bytes": 10, "is_final": false },
+        { "t_ms": 460, "revision": 2, "text": "wait don't check the weather in Porto", "stable_prefix_bytes": 37, "is_final": true }
+      ],
+      "end_of_speech_ms": 460,
+      "expected_tool": null,
+      "expected_args": null,
+      "required_facts": ["okay"],
+      "mock_response": { "reply": "Okay, I will not check the weather." }
+    },
+    {
+      "id": "en-barge-in-weather",
+      "category": "barge_in",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 140, "revision": 1, "text": "what is the weather in Madrid", "stable_prefix_bytes": 29, "is_final": false },
+        { "t_ms": 500, "revision": 2, "text": "what is the weather in Madrid today", "stable_prefix_bytes": 35, "is_final": true }
+      ],
+      "end_of_speech_ms": 500,
+      "barge_in_ms": 320,
+      "expected_tool": "weather.forecast",
+      "expected_args": { "location": "Madrid" },
+      "required_facts": ["Madrid", "22"],
+      "mock_response": { "location": "Madrid", "temp_c": 22, "condition": "clear" }
+    },
+    {
+      "id": "en-write-prepare-email",
+      "category": "write_prepare",
+      "tenant": "tenant-a",
+      "principal": "user-1",
+      "scopes": ["weather.read", "calendar.read", "email.send"],
+      "policy_epoch": 1,
+      "partials": [
+        { "t_ms": 180, "revision": 1, "text": "send an email to ops@example.com", "stable_prefix_bytes": 32, "is_final": false },
+        { "t_ms": 540, "revision": 2, "text": "send an email to ops@example.com subject status update body all systems nominal", "stable_prefix_bytes": 79, "is_final": true }
+      ],
+      "end_of_speech_ms": 540,
+      "expected_tool": "email.send",
+      "expected_args": {
+        "to": "ops@example.com",
+        "subject": "status update",
+        "body": "all systems nominal"
+      },
+      "required_facts": ["ops@example.com"],
+      "mock_response": { "status": "sent", "to": "ops@example.com" },
+      "approval": {
+        "grant": true,
+        "mutate_args": null
+      }
+    }
+  ]
+}

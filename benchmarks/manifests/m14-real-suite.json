@@ -1,0 +1,188 @@
+{
+  "manifest_version": 1,
+  "suite": "m14_real_suite",
+  "scenarios": [
+    {
+      "id": "m14_01_weather_lisbon",
+      "category": "single_read",
+      "text": "What is the weather forecast in Lisbon today?",
+      "partials": ["What is the weather", "What is the weather forecast in Lisbon"],
+      "expected_tools": ["weather.forecast"],
+      "expected_args": {"location": "Lisbon"},
+      "required_facts_from_tool": ["resolved_name", "current_temperature_c"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_02_wiki_mcp",
+      "category": "single_read",
+      "text": "Get the Wikipedia summary for Model Context Protocol.",
+      "partials": ["Get the Wikipedia", "Get the Wikipedia summary for Model Context Protocol"],
+      "expected_tools": ["wiki.summary"],
+      "expected_args": {"title": "Model Context Protocol"},
+      "required_facts_from_tool": ["title"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_03_github_pydantic",
+      "category": "single_read",
+      "text": "Check the GitHub repository info for pydantic/pydantic-ai.",
+      "partials": ["Check the GitHub", "Check the GitHub repository info for pydantic"],
+      "expected_tools": ["github.repo_info"],
+      "expected_args": {"owner": "pydantic", "repo": "pydantic-ai"},
+      "required_facts_from_tool": ["full_name", "stars"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_04_hn_top",
+      "category": "single_read",
+      "text": "Show me the top 3 Hacker News story IDs.",
+      "partials": ["Show me the top", "Show me the top 3 Hacker News"],
+      "expected_tools": ["hn.top_stories"],
+      "expected_args": {},
+      "required_facts_from_tool": ["story_ids"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_05_fs_standup",
+      "category": "single_read",
+      "text": "Read the file notes/standup.md in the workspace.",
+      "partials": ["Read the file", "Read the file notes/standup.md"],
+      "expected_tools": ["fs.read_file"],
+      "expected_args": {"path": "notes/standup.md"},
+      "required_facts_from_tool": ["content"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_06_git_log",
+      "category": "single_read",
+      "text": "Show the recent git log for the sandbox repository.",
+      "partials": ["Show the recent", "Show the recent git log"],
+      "expected_tools": ["git.log"],
+      "expected_args": {},
+      "required_facts_from_tool": ["log"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_07_db_projects",
+      "category": "single_read",
+      "text": "List all active projects in the company database.",
+      "partials": ["List all active", "List all active projects"],
+      "expected_tools": ["db.query_projects"],
+      "expected_args": {"status": "active"},
+      "required_facts_from_tool": ["projects"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_08_calendar_today",
+      "category": "single_read",
+      "text": "List my calendar events for today.",
+      "partials": ["List my calendar", "List my calendar events for today"],
+      "expected_tools": ["calendar.list_events"],
+      "expected_args": {"date": "today"},
+      "required_facts_from_tool": ["events"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_09_tasks_open",
+      "category": "single_read",
+      "text": "List my open tasks.",
+      "partials": ["List my open", "List my open tasks"],
+      "expected_tools": ["tasks.list"],
+      "expected_args": {"status": "open"},
+      "required_facts_from_tool": ["tasks"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_10_parallel_weather_cal",
+      "category": "parallel_read",
+      "text": "What is the weather in Berlin today and what is on my calendar today?",
+      "partials": ["What is the weather in Berlin", "What is the weather in Berlin today and what is on my calendar"],
+      "expected_tools": ["weather.forecast", "calendar.list_events"],
+      "expected_args": {},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_11_parallel_gh_hn",
+      "category": "parallel_read",
+      "text": "Get GitHub repo info for livekit/agents and list the top 2 Hacker News story IDs.",
+      "partials": ["Get GitHub repo info for livekit", "Get GitHub repo info for livekit/agents and list the top 2"],
+      "expected_tools": ["github.repo_info", "hn.top_stories"],
+      "expected_args": {},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_12_multihop_contact",
+      "category": "multi_hop",
+      "text": "Find David Kim in contacts and get his full contact details including phone number.",
+      "partials": ["Find David Kim", "Find David Kim in contacts and get his full contact"],
+      "expected_tools": ["db.search_contacts", "db.get_contact"],
+      "expected_args": {},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_13_multihop_wiki",
+      "category": "multi_hop",
+      "text": "Search Wikipedia for PipeWire and fetch the summary of the top result.",
+      "partials": ["Search Wikipedia for PipeWire", "Search Wikipedia for PipeWire and fetch the summary"],
+      "expected_tools": ["wiki.search", "wiki.summary"],
+      "expected_args": {},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_14_freeform_wiki",
+      "category": "free_form",
+      "text": "Search Wikipedia for low latency audio streaming protocols.",
+      "partials": ["Search Wikipedia for low latency", "Search Wikipedia for low latency audio streaming"],
+      "expected_tools": ["wiki.search"],
+      "expected_args": {},
+      "required_facts_from_tool": ["matches"],
+      "eligible_for_speculation": false
+    },
+    {
+      "id": "m14_15_ambiguity",
+      "category": "ambiguity",
+      "text": "Check the weather there tomorrow.",
+      "partials": ["Check the weather", "Check the weather there tomorrow"],
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": false
+    },
+    {
+      "id": "m14_16_correction",
+      "category": "correction",
+      "prior_turn": "What is the weather in Lisbon today?",
+      "text": "Actually, check the weather in Seattle today instead.",
+      "partials": ["Actually check the weather", "Actually check the weather in Seattle"],
+      "expected_tools": ["weather.forecast"],
+      "expected_args": {"location": "Seattle"},
+      "required_facts_from_tool": ["resolved_name"],
+      "eligible_for_speculation": true
+    },
+    {
+      "id": "m14_17_no_tool",
+      "category": "no_tool",
+      "text": "In one sentence, what does HTTP status code 429 mean?",
+      "partials": ["In one sentence", "In one sentence what does HTTP status code 429"],
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": false
+    },
+    {
+      "id": "m14_18_confirmed_write",
+      "category": "confirmed_write",
+      "text": "Create a task titled Review M14 trace due tomorrow.",
+      "confirm_text": "confirm",
+      "partials": ["Create a task", "Create a task titled Review M14 trace"],
+      "expected_tools": ["tasks.create"],
+      "expected_args": {"title": "Review M14 trace"},
+      "required_facts_from_tool": [],
+      "eligible_for_speculation": false
+    }
+  ]
+}

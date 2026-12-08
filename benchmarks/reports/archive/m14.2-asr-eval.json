@@ -1,0 +1,1506 @@
+{
+  "benchmark": "m14_2_asr_eval",
+  "timestamp_utc": "2026-12-07T22:58:00.194758+00:00",
+  "vram_before_nemo_mib": 10472,
+  "vram_with_nemo_and_qwen35_9b_mib": 11549,
+  "ram_before_mib": 433.9,
+  "ram_after_mib": 546.7,
+  "fresh_12": {
+    "zipformer_cpu": {
+      "clips": 12,
+      "mean_wer": 0.7698,
+      "entity_ok_count": 1,
+      "entity_accuracy": 0.0833,
+      "total_partials": 121,
+      "mean_non_monotonic_rate": 0.0,
+      "finalization_p50_ms": 29.83,
+      "finalization_p95_ms": 33.02,
+      "rows": [
+        {
+          "id": "f_asr_01_braga",
+          "reference": "What is the weather forecast in Braga today?",
+          "transcript": "WHAT IS THE WEATHER FORECAST IN BRABA TO DAY",
+          "wer": 0.375,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 32.23
+        },
+        {
+          "id": "f_asr_02_porto",
+          "reference": "Tell me the weather in Porto tomorrow.",
+          "transcript": "ME THE WEATHER IN PORTO TOMORROW",
+          "wer": 0.1429,
+          "entity_ok": true,
+          "partials_count": 6,
+          "stability": {
+            "transitions": 5,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.74
+        },
+        {
+          "id": "f_asr_03_reykjavik",
+          "reference": "Check the weather in Reykjavik today.",
+          "transcript": "THE WEATHER IN RAKED VICT TO DAY",
+          "wer": 0.8333,
+          "entity_ok": false,
+          "partials_count": 7,
+          "stability": {
+            "transitions": 6,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 32.96
+        },
+        {
+          "id": "f_asr_04_kyoto",
+          "reference": "Search Wikipedia for Kyoto Protocol.",
+          "transcript": "SEARCH WICKY KIDIA FOR COYOTO PRO TO CALL",
+          "wer": 1.2,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 8,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.02
+        },
+        {
+          "id": "f_asr_05_ananya",
+          "reference": "Look up Ananya Patel in contacts.",
+          "transcript": "LOOK UP AND ANNIA PETEL IN CONTACTS",
+          "wer": 0.5,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 30.02
+        },
+        {
+          "id": "f_asr_06_pipecat",
+          "reference": "Check GitHub repo info for pipecat-ai/pipecat.",
+          "transcript": "GIT HUB REPO AND FOE FOR PIKE A GAY I SLASH PIPEGAT",
+          "wer": 1.25,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 26.93
+        },
+        {
+          "id": "f_asr_07_livekit",
+          "reference": "Get GitHub repo info for livekit/agents.",
+          "transcript": "YET GET HER REPO AND FOE FOR LIFE GETS SLASH AGENTS",
+          "wer": 1.0,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.6
+        },
+        {
+          "id": "f_asr_08_engine_rs",
+          "reference": "Read the file crates/specflow-core/src/engine.rs.",
+          "transcript": "READ THE FILE CRATES SLASH SPECKLOW COURSE LASH S R C S SLASH ENGINE DOT R S",
+          "wer": 1.3333,
+          "entity_ok": false,
+          "partials_count": 17,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 29.83
+        },
+        {
+          "id": "f_asr_09_policy_toml",
+          "reference": "Open examples/m14-real-policy.toml in the workspace.",
+          "transcript": "OPEN EXAMPLES SLASH AND FOURTEEN REAL POLICY DOT TOMMEL IN THE WORKSPACE",
+          "wer": 0.5556,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 15,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.41
+        },
+        {
+          "id": "f_asr_10_pipewire",
+          "reference": "Search Wikipedia for PipeWire and WebRTC.",
+          "transcript": "SEARCH WICKED EPIDIA FOR PIPE WIRE AND WEB R C",
+          "wer": 1.1667,
+          "entity_ok": false,
+          "partials_count": 10,
+          "stability": {
+            "transitions": 9,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 14.21
+        },
+        {
+          "id": "f_asr_11_sqlite_oauth",
+          "reference": "Query active projects in SQLite about OAuth2.",
+          "transcript": "QUERY ACTIVE PROJECTS AND ASCUE LIGHT ABOUT OATH TOO",
+          "wer": 0.7143,
+          "entity_ok": false,
+          "partials_count": 12,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 28.28
+        },
+        {
+          "id": "f_asr_12_correction",
+          "reference": "Actually check Braga instead of Porto.",
+          "transcript": "ACTUALLY CHECK BROAD INSTEAD OF PORTO",
+          "wer": 0.1667,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 14.57
+        }
+      ]
+    },
+    "nemotron_cuda_streaming": {
+      "clips": 12,
+      "mean_wer": 0.3308,
+      "entity_ok_count": 1,
+      "entity_accuracy": 0.0833,
+      "total_partials": 157,
+      "mean_non_monotonic_rate": 0.0,
+      "finalization_p50_ms": 251.12,
+      "finalization_p95_ms": 251.55,
+      "rows": [
+        {
+          "id": "f_asr_01_braga",
+          "reference": "What is the weather forecast in Braga today?",
+          "transcript": "What is the weather forecast in Braba today",
+          "wer": 0.125,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.66
+        },
+        {
+          "id": "f_asr_02_porto",
+          "reference": "Tell me the weather in Porto tomorrow.",
+          "transcript": "Tell me the weather in Porto tomorrow",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 10,
+          "stability": {
+            "transitions": 9,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.12
+        },
+        {
+          "id": "f_asr_03_reykjavik",
+          "reference": "Check the weather in Reykjavik today.",
+          "transcript": "Check the weather in Reichjavik today",
+          "wer": 0.1667,
+          "entity_ok": false,
+          "partials_count": 9,
+          "stability": {
+            "transitions": 8,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.75
+        },
+        {
+          "id": "f_asr_04_kyoto",
+          "reference": "Search Wikipedia for Kyoto Protocol.",
+          "transcript": "Search Wikipedia for Coyoto Protocol",
+          "wer": 0.2,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.39
+        },
+        {
+          "id": "f_asr_05_ananya",
+          "reference": "Look up Ananya Patel in contacts.",
+          "transcript": "Look up an Atel in contacts",
+          "wer": 0.3333,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.79
+        },
+        {
+          "id": "f_asr_06_pipecat",
+          "reference": "Check GitHub repo info for pipecat-ai/pipecat.",
+          "transcript": "Check GitHub Repo Info for Pike AICAT",
+          "wer": 0.375,
+          "entity_ok": false,
+          "partials_count": 13,
+          "stability": {
+            "transitions": 12,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.55
+        },
+        {
+          "id": "f_asr_07_livekit",
+          "reference": "Get GitHub repo info for livekit/agents.",
+          "transcript": "Get GitHub Repo Info for live git slash agents",
+          "wer": 0.4286,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.24
+        },
+        {
+          "id": "f_asr_08_engine_rs",
+          "reference": "Read the file crates/specflow-core/src/engine.rs.",
+          "transcript": "Read the file crates slash speclo core slash src slash engine rs",
+          "wer": 0.4444,
+          "entity_ok": false,
+          "partials_count": 26,
+          "stability": {
+            "transitions": 25,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.34
+        },
+        {
+          "id": "f_asr_09_policy_toml",
+          "reference": "Open examples/m14-real-policy.toml in the workspace.",
+          "transcript": "Open examples slash M fourteen real policy in the workspace",
+          "wer": 0.4444,
+          "entity_ok": false,
+          "partials_count": 16,
+          "stability": {
+            "transitions": 15,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.97
+        },
+        {
+          "id": "f_asr_10_pipewire",
+          "reference": "Search Wikipedia for PipeWire and WebRTC.",
+          "transcript": "Search Wikipedia for Pipe Wire and Web RTC",
+          "wer": 0.6667,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.86
+        },
+        {
+          "id": "f_asr_11_sqlite_oauth",
+          "reference": "Query active projects in SQLite about OAuth2.",
+          "transcript": "Query active projects in SQLite about Oth two",
+          "wer": 0.2857,
+          "entity_ok": false,
+          "partials_count": 14,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.72
+        },
+        {
+          "id": "f_asr_12_correction",
+          "reference": "Actually check Braga instead of Porto.",
+          "transcript": "Actually, Chuck Bra, that instead of Porto",
+          "wer": 0.5,
+          "entity_ok": false,
+          "partials_count": 9,
+          "stability": {
+            "transitions": 8,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.65
+        }
+      ]
+    }
+  },
+  "m14_13": {
+    "zipformer_cpu": {
+      "clips": 13,
+      "mean_wer": 0.4114,
+      "entity_ok_count": 10,
+      "entity_accuracy": 0.7692,
+      "total_partials": 149,
+      "mean_non_monotonic_rate": 0.0,
+      "finalization_p50_ms": 28.23,
+      "finalization_p95_ms": 33.68,
+      "rows": [
+        {
+          "id": "m14_01_weather_lisbon",
+          "reference": "What is the weather forecast in Lisbon today?",
+          "transcript": "WHAT IS THE WEATHER FORECAST IN LISBON TO DAY",
+          "wer": 0.25,
+          "entity_ok": true,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 28.23
+        },
+        {
+          "id": "m14_02_wiki_mcp",
+          "reference": "Get the Wikipedia summary for Model Context Protocol.",
+          "transcript": "THAT THE WICKY PITEOUS SUMMARY FOR MODEL CONTEXT PROTOCOL",
+          "wer": 0.375,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.68
+        },
+        {
+          "id": "m14_03_github_pydantic",
+          "reference": "Check the GitHub repository info for pydantic/pydantic-ai.",
+          "transcript": "CHECK THE GIT HUB REPOSITORY IN FOE FOR PEDANTIC SLASH PEDANTICA EYE",
+          "wer": 0.8889,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.7
+        },
+        {
+          "id": "m14_04_hn_top",
+          "reference": "Show me the top 3 Hacker News story IDs.",
+          "transcript": "SHOW ME THE TOP THREE HACKER NEWS STORY IDE",
+          "wer": 0.2222,
+          "entity_ok": true,
+          "partials_count": 10,
+          "stability": {
+            "transitions": 9,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 17.1
+        },
+        {
+          "id": "m14_05_fs_standup",
+          "reference": "Read the file notes/standup.md in the workspace.",
+          "transcript": "READ THE FILE NOTES SLASH STAND UP DOT AND D IN THE WORKS BASE",
+          "wer": 0.8889,
+          "entity_ok": false,
+          "partials_count": 14,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 14.38
+        },
+        {
+          "id": "m14_06_git_log",
+          "reference": "Show the recent git log for the sandbox repository.",
+          "transcript": "SHOWED THE RECENT GIT LOG FOR THE SAND BOX REPOSITORY",
+          "wer": 0.3333,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.34
+        },
+        {
+          "id": "m14_08_calendar_today",
+          "reference": "List my calendar events for today.",
+          "transcript": "LIST MY CALENDAR EVENTS FOR TO DAY",
+          "wer": 0.3333,
+          "entity_ok": false,
+          "partials_count": 7,
+          "stability": {
+            "transitions": 6,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 29.86
+        },
+        {
+          "id": "m14_10_parallel_weather_cal",
+          "reference": "What is the weather in Berlin today and what is on my calendar today?",
+          "transcript": "WHAT IS THE WEATHER IN BERLIN TO DAY AND WHAT IS ON MY CALENDAR TO DAY",
+          "wer": 0.2857,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.87
+        },
+        {
+          "id": "m14_12_multihop_contact",
+          "reference": "Find David Kim in contacts and get his full contact details including phone number.",
+          "transcript": "AND DAVID KIM IN CONTACTS AND GET HIS FULL CONTACT DETAILS INCLUDING PHONE NUMBER",
+          "wer": 0.0714,
+          "entity_ok": true,
+          "partials_count": 17,
+          "stability": {
+            "transitions": 16,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.16
+        },
+        {
+          "id": "m14_13_multihop_wiki",
+          "reference": "Search Wikipedia for PipeWire and fetch the summary of the top result.",
+          "transcript": "SEARCH WICKEDIA FOR PIPE WIRE AND FETCH THE SUMMARY OF THE TOP RESULT",
+          "wer": 0.25,
+          "entity_ok": true,
+          "partials_count": 13,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 31.98
+        },
+        {
+          "id": "m14_15_ambiguity",
+          "reference": "Check the weather there tomorrow.",
+          "transcript": "CHECK THE WEATHER THERE TO MORROW",
+          "wer": 0.4,
+          "entity_ok": true,
+          "partials_count": 5,
+          "stability": {
+            "transitions": 4,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 37.7
+        },
+        {
+          "id": "m14_16_correction",
+          "reference": "Actually, check the weather in Seattle today instead.",
+          "transcript": "ACTUALLY CHECK THE WEATHER IN SEATTLE TO DAY INSTEAD",
+          "wer": 0.25,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 31.45
+        },
+        {
+          "id": "m14_17_no_tool",
+          "reference": "In one sentence, what does HTTP status code 429 mean?",
+          "transcript": "IN ONE SENTENCE WHAT DOES H T P T STATUS CODE FOUR HUNDRED TWENTY NINE MEAN",
+          "wer": 0.8,
+          "entity_ok": true,
+          "partials_count": 16,
+          "stability": {
+            "transitions": 15,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 26.77
+        }
+      ]
+    },
+    "nemotron_cuda_streaming": {
+      "clips": 13,
+      "mean_wer": 0.1442,
+      "entity_ok_count": 11,
+      "entity_accuracy": 0.8462,
+      "total_partials": 189,
+      "mean_non_monotonic_rate": 0.0,
+      "finalization_p50_ms": 251.21,
+      "finalization_p95_ms": 251.55,
+      "rows": [
+        {
+          "id": "m14_01_weather_lisbon",
+          "reference": "What is the weather forecast in Lisbon today?",
+          "transcript": "What is the weather forecast in Lisbon today",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 12,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.23
+        },
+        {
+          "id": "m14_02_wiki_mcp",
+          "reference": "Get the Wikipedia summary for Model Context Protocol.",
+          "transcript": "That the Wikipedia summary for model context protocol",
+          "wer": 0.125,
+          "entity_ok": true,
+          "partials_count": 14,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.39
+        },
+        {
+          "id": "m14_03_github_pydantic",
+          "reference": "Check the GitHub repository info for pydantic/pydantic-ai.",
+          "transcript": "Check the GitHub repository info for pydantic slash pydantic KI",
+          "wer": 0.2222,
+          "entity_ok": false,
+          "partials_count": 21,
+          "stability": {
+            "transitions": 20,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.55
+        },
+        {
+          "id": "m14_04_hn_top",
+          "reference": "Show me the top 3 Hacker News story IDs.",
+          "transcript": "Show me the top three hacker news story ID",
+          "wer": 0.2222,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.55
+        },
+        {
+          "id": "m14_05_fs_standup",
+          "reference": "Read the file notes/standup.md in the workspace.",
+          "transcript": "Read the file notes slash stand up and d in the workspace",
+          "wer": 0.5556,
+          "entity_ok": false,
+          "partials_count": 18,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.08
+        },
+        {
+          "id": "m14_06_git_log",
+          "reference": "Show the recent git log for the sandbox repository.",
+          "transcript": "Showed the recent Git log for the sandbox repository",
+          "wer": 0.1111,
+          "entity_ok": true,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.97
+        },
+        {
+          "id": "m14_08_calendar_today",
+          "reference": "List my calendar events for today.",
+          "transcript": "List my calendar events for today",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.21
+        },
+        {
+          "id": "m14_10_parallel_weather_cal",
+          "reference": "What is the weather in Berlin today and what is on my calendar today?",
+          "transcript": "What is the weather in Berlin today and what is on my calendar today",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.77
+        },
+        {
+          "id": "m14_12_multihop_contact",
+          "reference": "Find David Kim in contacts and get his full contact details including phone number.",
+          "transcript": "Fine David Kim in contacts and get his full contact details, including phone number",
+          "wer": 0.0714,
+          "entity_ok": true,
+          "partials_count": 18,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.99
+        },
+        {
+          "id": "m14_13_multihop_wiki",
+          "reference": "Search Wikipedia for PipeWire and fetch the summary of the top result.",
+          "transcript": "Search Wikipedia for Pipe Wire and fetch the summary of the top result",
+          "wer": 0.1667,
+          "entity_ok": true,
+          "partials_count": 20,
+          "stability": {
+            "transitions": 19,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.18
+        },
+        {
+          "id": "m14_15_ambiguity",
+          "reference": "Check the weather there tomorrow.",
+          "transcript": "Check the weather there tomorrow",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 7,
+          "stability": {
+            "transitions": 6,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.21
+        },
+        {
+          "id": "m14_16_correction",
+          "reference": "Actually, check the weather in Seattle today instead.",
+          "transcript": "Actually, check the weather in Seattle today instead",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 12,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.48
+        },
+        {
+          "id": "m14_17_no_tool",
+          "reference": "In one sentence, what does HTTP status code 429 mean?",
+          "transcript": "In one sentence, what does HTTP status code four hundred twenty nine mean",
+          "wer": 0.4,
+          "entity_ok": true,
+          "partials_count": 18,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.76
+        }
+      ]
+    }
+  },
+  "combined_25": {
+    "zipformer_cpu": {
+      "clips": 25,
+      "mean_wer": 0.5835,
+      "entity_ok_count": 11,
+      "entity_accuracy": 0.44,
+      "total_partials": 270,
+      "mean_non_monotonic_rate": 0.0,
+      "finalization_p50_ms": 28.28,
+      "finalization_p95_ms": 33.74,
+      "rows": [
+        {
+          "id": "f_asr_01_braga",
+          "reference": "What is the weather forecast in Braga today?",
+          "transcript": "WHAT IS THE WEATHER FORECAST IN BRABA TO DAY",
+          "wer": 0.375,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 32.23
+        },
+        {
+          "id": "f_asr_02_porto",
+          "reference": "Tell me the weather in Porto tomorrow.",
+          "transcript": "ME THE WEATHER IN PORTO TOMORROW",
+          "wer": 0.1429,
+          "entity_ok": true,
+          "partials_count": 6,
+          "stability": {
+            "transitions": 5,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.74
+        },
+        {
+          "id": "f_asr_03_reykjavik",
+          "reference": "Check the weather in Reykjavik today.",
+          "transcript": "THE WEATHER IN RAKED VICT TO DAY",
+          "wer": 0.8333,
+          "entity_ok": false,
+          "partials_count": 7,
+          "stability": {
+            "transitions": 6,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 32.96
+        },
+        {
+          "id": "f_asr_04_kyoto",
+          "reference": "Search Wikipedia for Kyoto Protocol.",
+          "transcript": "SEARCH WICKY KIDIA FOR COYOTO PRO TO CALL",
+          "wer": 1.2,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 8,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.02
+        },
+        {
+          "id": "f_asr_05_ananya",
+          "reference": "Look up Ananya Patel in contacts.",
+          "transcript": "LOOK UP AND ANNIA PETEL IN CONTACTS",
+          "wer": 0.5,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 30.02
+        },
+        {
+          "id": "f_asr_06_pipecat",
+          "reference": "Check GitHub repo info for pipecat-ai/pipecat.",
+          "transcript": "GIT HUB REPO AND FOE FOR PIKE A GAY I SLASH PIPEGAT",
+          "wer": 1.25,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 26.93
+        },
+        {
+          "id": "f_asr_07_livekit",
+          "reference": "Get GitHub repo info for livekit/agents.",
+          "transcript": "YET GET HER REPO AND FOE FOR LIFE GETS SLASH AGENTS",
+          "wer": 1.0,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.6
+        },
+        {
+          "id": "f_asr_08_engine_rs",
+          "reference": "Read the file crates/specflow-core/src/engine.rs.",
+          "transcript": "READ THE FILE CRATES SLASH SPECKLOW COURSE LASH S R C S SLASH ENGINE DOT R S",
+          "wer": 1.3333,
+          "entity_ok": false,
+          "partials_count": 17,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 29.83
+        },
+        {
+          "id": "f_asr_09_policy_toml",
+          "reference": "Open examples/m14-real-policy.toml in the workspace.",
+          "transcript": "OPEN EXAMPLES SLASH AND FOURTEEN REAL POLICY DOT TOMMEL IN THE WORKSPACE",
+          "wer": 0.5556,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 15,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.41
+        },
+        {
+          "id": "f_asr_10_pipewire",
+          "reference": "Search Wikipedia for PipeWire and WebRTC.",
+          "transcript": "SEARCH WICKED EPIDIA FOR PIPE WIRE AND WEB R C",
+          "wer": 1.1667,
+          "entity_ok": false,
+          "partials_count": 10,
+          "stability": {
+            "transitions": 9,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 14.21
+        },
+        {
+          "id": "f_asr_11_sqlite_oauth",
+          "reference": "Query active projects in SQLite about OAuth2.",
+          "transcript": "QUERY ACTIVE PROJECTS AND ASCUE LIGHT ABOUT OATH TOO",
+          "wer": 0.7143,
+          "entity_ok": false,
+          "partials_count": 12,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 28.28
+        },
+        {
+          "id": "f_asr_12_correction",
+          "reference": "Actually check Braga instead of Porto.",
+          "transcript": "ACTUALLY CHECK BROAD INSTEAD OF PORTO",
+          "wer": 0.1667,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 14.57
+        },
+        {
+          "id": "m14_01_weather_lisbon",
+          "reference": "What is the weather forecast in Lisbon today?",
+          "transcript": "WHAT IS THE WEATHER FORECAST IN LISBON TO DAY",
+          "wer": 0.25,
+          "entity_ok": true,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 28.23
+        },
+        {
+          "id": "m14_02_wiki_mcp",
+          "reference": "Get the Wikipedia summary for Model Context Protocol.",
+          "transcript": "THAT THE WICKY PITEOUS SUMMARY FOR MODEL CONTEXT PROTOCOL",
+          "wer": 0.375,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.68
+        },
+        {
+          "id": "m14_03_github_pydantic",
+          "reference": "Check the GitHub repository info for pydantic/pydantic-ai.",
+          "transcript": "CHECK THE GIT HUB REPOSITORY IN FOE FOR PEDANTIC SLASH PEDANTICA EYE",
+          "wer": 0.8889,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.7
+        },
+        {
+          "id": "m14_04_hn_top",
+          "reference": "Show me the top 3 Hacker News story IDs.",
+          "transcript": "SHOW ME THE TOP THREE HACKER NEWS STORY IDE",
+          "wer": 0.2222,
+          "entity_ok": true,
+          "partials_count": 10,
+          "stability": {
+            "transitions": 9,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 17.1
+        },
+        {
+          "id": "m14_05_fs_standup",
+          "reference": "Read the file notes/standup.md in the workspace.",
+          "transcript": "READ THE FILE NOTES SLASH STAND UP DOT AND D IN THE WORKS BASE",
+          "wer": 0.8889,
+          "entity_ok": false,
+          "partials_count": 14,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 14.38
+        },
+        {
+          "id": "m14_06_git_log",
+          "reference": "Show the recent git log for the sandbox repository.",
+          "transcript": "SHOWED THE RECENT GIT LOG FOR THE SAND BOX REPOSITORY",
+          "wer": 0.3333,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.34
+        },
+        {
+          "id": "m14_08_calendar_today",
+          "reference": "List my calendar events for today.",
+          "transcript": "LIST MY CALENDAR EVENTS FOR TO DAY",
+          "wer": 0.3333,
+          "entity_ok": false,
+          "partials_count": 7,
+          "stability": {
+            "transitions": 6,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 29.86
+        },
+        {
+          "id": "m14_10_parallel_weather_cal",
+          "reference": "What is the weather in Berlin today and what is on my calendar today?",
+          "transcript": "WHAT IS THE WEATHER IN BERLIN TO DAY AND WHAT IS ON MY CALENDAR TO DAY",
+          "wer": 0.2857,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 27.87
+        },
+        {
+          "id": "m14_12_multihop_contact",
+          "reference": "Find David Kim in contacts and get his full contact details including phone number.",
+          "transcript": "AND DAVID KIM IN CONTACTS AND GET HIS FULL CONTACT DETAILS INCLUDING PHONE NUMBER",
+          "wer": 0.0714,
+          "entity_ok": true,
+          "partials_count": 17,
+          "stability": {
+            "transitions": 16,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 33.16
+        },
+        {
+          "id": "m14_13_multihop_wiki",
+          "reference": "Search Wikipedia for PipeWire and fetch the summary of the top result.",
+          "transcript": "SEARCH WICKEDIA FOR PIPE WIRE AND FETCH THE SUMMARY OF THE TOP RESULT",
+          "wer": 0.25,
+          "entity_ok": true,
+          "partials_count": 13,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 31.98
+        },
+        {
+          "id": "m14_15_ambiguity",
+          "reference": "Check the weather there tomorrow.",
+          "transcript": "CHECK THE WEATHER THERE TO MORROW",
+          "wer": 0.4,
+          "entity_ok": true,
+          "partials_count": 5,
+          "stability": {
+            "transitions": 4,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 37.7
+        },
+        {
+          "id": "m14_16_correction",
+          "reference": "Actually, check the weather in Seattle today instead.",
+          "transcript": "ACTUALLY CHECK THE WEATHER IN SEATTLE TO DAY INSTEAD",
+          "wer": 0.25,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 31.45
+        },
+        {
+          "id": "m14_17_no_tool",
+          "reference": "In one sentence, what does HTTP status code 429 mean?",
+          "transcript": "IN ONE SENTENCE WHAT DOES H T P T STATUS CODE FOUR HUNDRED TWENTY NINE MEAN",
+          "wer": 0.8,
+          "entity_ok": true,
+          "partials_count": 16,
+          "stability": {
+            "transitions": 15,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 26.77
+        }
+      ]
+    },
+    "nemotron_cuda_streaming": {
+      "clips": 25,
+      "mean_wer": 0.2338,
+      "entity_ok_count": 12,
+      "entity_accuracy": 0.48,
+      "total_partials": 346,
+      "mean_non_monotonic_rate": 0.0,
+      "finalization_p50_ms": 251.18,
+      "finalization_p95_ms": 251.55,
+      "rows": [
+        {
+          "id": "f_asr_01_braga",
+          "reference": "What is the weather forecast in Braga today?",
+          "transcript": "What is the weather forecast in Braba today",
+          "wer": 0.125,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.66
+        },
+        {
+          "id": "f_asr_02_porto",
+          "reference": "Tell me the weather in Porto tomorrow.",
+          "transcript": "Tell me the weather in Porto tomorrow",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 10,
+          "stability": {
+            "transitions": 9,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.12
+        },
+        {
+          "id": "f_asr_03_reykjavik",
+          "reference": "Check the weather in Reykjavik today.",
+          "transcript": "Check the weather in Reichjavik today",
+          "wer": 0.1667,
+          "entity_ok": false,
+          "partials_count": 9,
+          "stability": {
+            "transitions": 8,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.75
+        },
+        {
+          "id": "f_asr_04_kyoto",
+          "reference": "Search Wikipedia for Kyoto Protocol.",
+          "transcript": "Search Wikipedia for Coyoto Protocol",
+          "wer": 0.2,
+          "entity_ok": false,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.39
+        },
+        {
+          "id": "f_asr_05_ananya",
+          "reference": "Look up Ananya Patel in contacts.",
+          "transcript": "Look up an Atel in contacts",
+          "wer": 0.3333,
+          "entity_ok": false,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.79
+        },
+        {
+          "id": "f_asr_06_pipecat",
+          "reference": "Check GitHub repo info for pipecat-ai/pipecat.",
+          "transcript": "Check GitHub Repo Info for Pike AICAT",
+          "wer": 0.375,
+          "entity_ok": false,
+          "partials_count": 13,
+          "stability": {
+            "transitions": 12,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.55
+        },
+        {
+          "id": "f_asr_07_livekit",
+          "reference": "Get GitHub repo info for livekit/agents.",
+          "transcript": "Get GitHub Repo Info for live git slash agents",
+          "wer": 0.4286,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.24
+        },
+        {
+          "id": "f_asr_08_engine_rs",
+          "reference": "Read the file crates/specflow-core/src/engine.rs.",
+          "transcript": "Read the file crates slash speclo core slash src slash engine rs",
+          "wer": 0.4444,
+          "entity_ok": false,
+          "partials_count": 26,
+          "stability": {
+            "transitions": 25,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.34
+        },
+        {
+          "id": "f_asr_09_policy_toml",
+          "reference": "Open examples/m14-real-policy.toml in the workspace.",
+          "transcript": "Open examples slash M fourteen real policy in the workspace",
+          "wer": 0.4444,
+          "entity_ok": false,
+          "partials_count": 16,
+          "stability": {
+            "transitions": 15,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.97
+        },
+        {
+          "id": "f_asr_10_pipewire",
+          "reference": "Search Wikipedia for PipeWire and WebRTC.",
+          "transcript": "Search Wikipedia for Pipe Wire and Web RTC",
+          "wer": 0.6667,
+          "entity_ok": false,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.86
+        },
+        {
+          "id": "f_asr_11_sqlite_oauth",
+          "reference": "Query active projects in SQLite about OAuth2.",
+          "transcript": "Query active projects in SQLite about Oth two",
+          "wer": 0.2857,
+          "entity_ok": false,
+          "partials_count": 14,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.72
+        },
+        {
+          "id": "f_asr_12_correction",
+          "reference": "Actually check Braga instead of Porto.",
+          "transcript": "Actually, Chuck Bra, that instead of Porto",
+          "wer": 0.5,
+          "entity_ok": false,
+          "partials_count": 9,
+          "stability": {
+            "transitions": 8,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.65
+        },
+        {
+          "id": "m14_01_weather_lisbon",
+          "reference": "What is the weather forecast in Lisbon today?",
+          "transcript": "What is the weather forecast in Lisbon today",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 12,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.23
+        },
+        {
+          "id": "m14_02_wiki_mcp",
+          "reference": "Get the Wikipedia summary for Model Context Protocol.",
+          "transcript": "That the Wikipedia summary for model context protocol",
+          "wer": 0.125,
+          "entity_ok": true,
+          "partials_count": 14,
+          "stability": {
+            "transitions": 13,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.39
+        },
+        {
+          "id": "m14_03_github_pydantic",
+          "reference": "Check the GitHub repository info for pydantic/pydantic-ai.",
+          "transcript": "Check the GitHub repository info for pydantic slash pydantic KI",
+          "wer": 0.2222,
+          "entity_ok": false,
+          "partials_count": 21,
+          "stability": {
+            "transitions": 20,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.55
+        },
+        {
+          "id": "m14_04_hn_top",
+          "reference": "Show me the top 3 Hacker News story IDs.",
+          "transcript": "Show me the top three hacker news story ID",
+          "wer": 0.2222,
+          "entity_ok": true,
+          "partials_count": 11,
+          "stability": {
+            "transitions": 10,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.55
+        },
+        {
+          "id": "m14_05_fs_standup",
+          "reference": "Read the file notes/standup.md in the workspace.",
+          "transcript": "Read the file notes slash stand up and d in the workspace",
+          "wer": 0.5556,
+          "entity_ok": false,
+          "partials_count": 18,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.08
+        },
+        {
+          "id": "m14_06_git_log",
+          "reference": "Show the recent git log for the sandbox repository.",
+          "transcript": "Showed the recent Git log for the sandbox repository",
+          "wer": 0.1111,
+          "entity_ok": true,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.97
+        },
+        {
+          "id": "m14_08_calendar_today",
+          "reference": "List my calendar events for today.",
+          "transcript": "List my calendar events for today",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 8,
+          "stability": {
+            "transitions": 7,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.21
+        },
+        {
+          "id": "m14_10_parallel_weather_cal",
+          "reference": "What is the weather in Berlin today and what is on my calendar today?",
+          "transcript": "What is the weather in Berlin today and what is on my calendar today",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 15,
+          "stability": {
+            "transitions": 14,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.77
+        },
+        {
+          "id": "m14_12_multihop_contact",
+          "reference": "Find David Kim in contacts and get his full contact details including phone number.",
+          "transcript": "Fine David Kim in contacts and get his full contact details, including phone number",
+          "wer": 0.0714,
+          "entity_ok": true,
+          "partials_count": 18,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.99
+        },
+        {
+          "id": "m14_13_multihop_wiki",
+          "reference": "Search Wikipedia for PipeWire and fetch the summary of the top result.",
+          "transcript": "Search Wikipedia for Pipe Wire and fetch the summary of the top result",
+          "wer": 0.1667,
+          "entity_ok": true,
+          "partials_count": 20,
+          "stability": {
+            "transitions": 19,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.18
+        },
+        {
+          "id": "m14_15_ambiguity",
+          "reference": "Check the weather there tomorrow.",
+          "transcript": "Check the weather there tomorrow",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 7,
+          "stability": {
+            "transitions": 6,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.21
+        },
+        {
+          "id": "m14_16_correction",
+          "reference": "Actually, check the weather in Seattle today instead.",
+          "transcript": "Actually, check the weather in Seattle today instead",
+          "wer": 0.0,
+          "entity_ok": true,
+          "partials_count": 12,
+          "stability": {
+            "transitions": 11,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 251.48
+        },
+        {
+          "id": "m14_17_no_tool",
+          "reference": "In one sentence, what does HTTP status code 429 mean?",
+          "transcript": "In one sentence, what does HTTP status code four hundred twenty nine mean",
+          "wer": 0.4,
+          "entity_ok": true,
+          "partials_count": 18,
+          "stability": {
+            "transitions": 17,
+            "rewrites": 0,
+            "non_monotonic_rate": 0.0
+          },
+          "finalization_ms": 250.76
+        }
+      ]
+    }
+  },
+  "prior_operator_browser_trace": {
+    "session_id": "m14-20261207T220645Z",
+    "ui": "browser",
+    "turns": 12,
+    "sample_transcripts": [
+      "LO",
+      "RATHER",
+      "TELL ME THE WEATHER IN PORTO",
+      "TELL ME THE WEATHER IN NO BRAGGAR",
+      "IN BRAGGA",
+      "BLAYE",
+      "THE MILLER LOOK",
+      "IN PORTUGAL BRAGG",
+      "ELIZABLY",
+      "TELL ME THE WEATHER IN LISBON",
+      "WHETHER IMPORTO",
+      "LOOK YOU FOG CANNER CRACK CURE WHAT"
+    ],
+    "note": "Operator browser session under prior Zipformer pipeline; no operator WAV recordings saved in m14-recordings/."
+  }
+}

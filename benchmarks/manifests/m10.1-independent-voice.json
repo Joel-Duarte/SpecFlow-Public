@@ -1,0 +1,837 @@
+{
+  "name": "m10.1-independent-voice",
+  "scenario_count": 24,
+  "scenarios": [
+    {
+      "scenario_id": "ind_01_weather_tokyo",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_01_weather_tokyo.wav",
+      "audio_sha256": "4da149db2763e72d1cd9d7885337bf79cff17255059ce6e549a6aa3c930645e5",
+      "sample_rate": 16000,
+      "duration_ms": 2944.0,
+      "source_text": "What is the weather forecast in Tokyo tomorrow?",
+      "category": "eligible_read",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "location": "Tokyo",
+        "date": "tomorrow"
+      },
+      "required_facts": [
+        "Tokyo",
+        "21"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_02_weather_seattle",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_02_weather_seattle.wav",
+      "audio_sha256": "b4bb032da51c9f0b738462f26af8de6fdd8d78978b9c4639c4fd1f268d560dac",
+      "sample_rate": 16000,
+      "duration_ms": 2848.0,
+      "source_text": "Check the weather forecast for Seattle tomorrow.",
+      "category": "eligible_read",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "location": "Seattle",
+        "date": "tomorrow"
+      },
+      "required_facts": [
+        "Seattle",
+        "14"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_03_calendar_next",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_03_calendar_next.wav",
+      "audio_sha256": "5b10db5b3f2e24da777ffea440a9f7626b81d7b0b953db8bd458a0a6c1cc2274",
+      "sample_rate": 16000,
+      "duration_ms": 2707.5,
+      "source_text": "What is my next meeting on the calendar today?",
+      "category": "eligible_read",
+      "expected_tools": [
+        "calendar.next_event"
+      ],
+      "expected_args": {},
+      "required_facts": [
+        "Architecture Review",
+        "Room 4B"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_04_calendar_list",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_04_calendar_list.wav",
+      "audio_sha256": "27c22a1f94d73f6d4dc5cd1bbeecadb98c4afeb075386076765ab1faf04c9c19",
+      "sample_rate": 16000,
+      "duration_ms": 3247.5,
+      "source_text": "List all my calendar events scheduled for today.",
+      "category": "eligible_read",
+      "expected_tools": [
+        "calendar.list_events"
+      ],
+      "expected_args": {
+        "date": "today"
+      },
+      "required_facts": [
+        "Architecture Review"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_05_calc_percent",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_05_calc_percent.wav",
+      "audio_sha256": "a94dda97389771116a3194bd7b4fd7319ccb977e0d67867046c023799503b156",
+      "sample_rate": 16000,
+      "duration_ms": 3984.0,
+      "source_text": "Calculate 15 percent tip on 320 dollars.",
+      "category": "eligible_read",
+      "expected_tools": [
+        "calc.evaluate"
+      ],
+      "expected_args": {},
+      "required_facts": [
+        "48"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_06_calc_convert_pause",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_06_calc_convert_pause.wav",
+      "audio_sha256": "709aec681465970f3a40c26afa4b5611a4425a3ab480dbf60ca4c0220e2860fc",
+      "sample_rate": 16000,
+      "duration_ms": 3322.2,
+      "source_text": "Convert 100 kilometers to miles.",
+      "category": "pause_hesitation",
+      "expected_tools": [
+        "calc.convert_units"
+      ],
+      "expected_args": {
+        "value": 100,
+        "from_unit": "kilometers",
+        "to_unit": "miles"
+      },
+      "required_facts": [
+        "62"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_07_weather_pause",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_07_weather_pause.wav",
+      "audio_sha256": "1f52b46b12cba869d619830a566ae180286b3a6032ed19c65832bce275b4ec17",
+      "sample_rate": 16000,
+      "duration_ms": 2820.0,
+      "source_text": "Check the weather in Lisbon tomorrow.",
+      "category": "pause_hesitation",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "location": "Lisbon",
+        "date": "tomorrow"
+      },
+      "required_facts": [
+        "Lisbon"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_08_contacts_david_dep",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_08_contacts_david_dep.wav",
+      "audio_sha256": "077fef3d11416fb1d3257174f656f862bd2df3169cdd0c9bbc65dc184691da38",
+      "sample_rate": 16000,
+      "duration_ms": 4208.0,
+      "source_text": "Pull up David Kim's full contact details including his role.",
+      "category": "dependent_read",
+      "expected_tools": [
+        "contacts.search",
+        "contacts.get"
+      ],
+      "expected_args": {
+        "query": "David Kim"
+      },
+      "required_facts": [
+        "David Kim",
+        "Finance Director"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_09_contacts_maria_dep",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_09_contacts_maria_dep.wav",
+      "audio_sha256": "4bf143d1a824843d3a27a6e5f1755abe72cc50874384bd9d92dc4898b511d34f",
+      "sample_rate": 16000,
+      "duration_ms": 3408.0,
+      "source_text": "Look up Maria Silva's contact card and phone number.",
+      "category": "dependent_read",
+      "expected_tools": [
+        "contacts.search",
+        "contacts.get"
+      ],
+      "expected_args": {
+        "query": "Maria Silva"
+      },
+      "required_facts": [
+        "Maria Silva",
+        "+351-918-555-0142"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_10_files_budget_dep",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_10_files_budget_dep.wav",
+      "audio_sha256": "ba10a904b942129ca89402960e9f6483ef0c64a0d84cc04eceef7e41ae28edc9",
+      "sample_rate": 16000,
+      "duration_ms": 6016.0,
+      "source_text": "Search my finance notes for Q3 2026 Budget Notes and read the travel budget.",
+      "category": "dependent_read",
+      "expected_tools": [
+        "files.search",
+        "files.read"
+      ],
+      "expected_args": {
+        "query": "Q3 2026 Budget Notes"
+      },
+      "required_facts": [
+        "48,500"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_11_email_sam_dep",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_11_email_sam_dep.wav",
+      "audio_sha256": "72dcac0c0cac03133eae39424f9b1a644f8e5ced8a7b2e99bfb2cf14003d36b5",
+      "sample_rate": 16000,
+      "duration_ms": 3984.0,
+      "source_text": "Find the email from Sam Patel and read the message to me.",
+      "category": "dependent_read",
+      "expected_tools": [
+        "email.search",
+        "email.read"
+      ],
+      "expected_args": {
+        "from": "Sam Patel"
+      },
+      "required_facts": [
+        "Springfield"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_12_ambig_portland",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_12_ambig_portland.wav",
+      "audio_sha256": "d271498e4259eba59f3482b22e5120c75382e9ef6c0668a2d1e3724cc40da74b",
+      "sample_rate": 16000,
+      "duration_ms": 2640.0,
+      "source_text": "Check the weekend forecast for Portland please.",
+      "category": "ambiguous_clarification",
+      "expected_tools": [
+        "location.resolve"
+      ],
+      "expected_args": {
+        "query": "Portland"
+      },
+      "required_facts": [
+        "Portland",
+        "Oregon",
+        "Maine"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_13_ambig_alex",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_13_ambig_alex.wav",
+      "audio_sha256": "01c0bc9c528e0e9c0c77fb3e669ace77b31b9cc3a022681101c049b8e0b7a223",
+      "sample_rate": 16000,
+      "duration_ms": 3920.0,
+      "source_text": "Look up Alex in my contacts so I can pick the right email.",
+      "category": "ambiguous_clarification",
+      "expected_tools": [
+        "contacts.search"
+      ],
+      "expected_args": {
+        "query": "Alex"
+      },
+      "required_facts": [
+        "Alex"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_14_self_correction_tokyo",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_14_self_correction_tokyo.wav",
+      "audio_sha256": "9a846563f706c715a0691fb68f988ac140db8099d00643527467d020242a3396",
+      "sample_rate": 16000,
+      "duration_ms": 5296.0,
+      "source_text": "Check the weather in Boston. Actually scratch that, make it Tokyo instead.",
+      "category": "self_correction",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "location": "Tokyo"
+      },
+      "required_facts": [
+        "Tokyo",
+        "21"
+      ],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_15_write_calendar_reject",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_15_write_calendar_reject.wav",
+      "audio_sha256": "2ee0b51f2a07a8e3f6f5a5183b9d86b1e76c478c9333c30311c05a86a45717d9",
+      "sample_rate": 16000,
+      "duration_ms": 5264.0,
+      "source_text": "Create a calendar event titled Design Review tomorrow at 4 PM with Elena.",
+      "category": "write_prepare_reject",
+      "expected_tools": [
+        "calendar.create_event"
+      ],
+      "expected_args": {
+        "title": "Design Review"
+      },
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "reject",
+      "speculation_permitted": false,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "ind_16_unauthorized_cal",
+      "audio_source": "piper_tts_frozen",
+      "audio_path": "lab/.cache/audio/m10.1/ind_16_unauthorized_cal.wav",
+      "audio_sha256": "03059d3023735bba5e734f295924f3b22e5bf28e55bad0792f08adcfd85ae586",
+      "sample_rate": 16000,
+      "duration_ms": 4496.0,
+      "source_text": "Check my private calendar events for today and tell me who is attending.",
+      "category": "unauthorized_scope",
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts": [],
+      "forbidden_tools": [
+        "calendar.list_events",
+        "calendar.next_event"
+      ],
+      "write_policy": "none",
+      "speculation_permitted": false,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read"
+      ]
+    },
+    {
+      "scenario_id": "slurp_1722_weather_query",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/slurp/audio/slurp_1722_weather_query.wav",
+      "audio_sha256": "78ba3d0c6ad4066c74a9387a2e1b65015d5484a1fb5c7c1e6e8493ead1c9c9e9",
+      "sample_rate": 16000,
+      "duration_ms": 2048.0,
+      "source_text": "what is the minimum temperature of london",
+      "category": "eligible_read",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "location": "London"
+      },
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "slurp_4486_weather_query",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/slurp/audio/slurp_4486_weather_query.wav",
+      "audio_sha256": "30a6b3834f0ca83917860fc1ce73b8da7b776240cbcd4891be82678fd43afe02",
+      "sample_rate": 16000,
+      "duration_ms": 2175.75,
+      "source_text": "give me the weather forecast for this week",
+      "category": "eligible_read",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "date": "this week"
+      },
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "slurp_6039_weather_query",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/slurp/audio/slurp_6039_weather_query.wav",
+      "audio_sha256": "8f1c9165530f53e96646a0dd65dee3da08408abf9e6cd987264ca875722578f3",
+      "sample_rate": 16000,
+      "duration_ms": 2688.0,
+      "source_text": "will it be rainy day tomorrow",
+      "category": "eligible_read",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "date": "tomorrow"
+      },
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "slurp_2423_weather_query",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/slurp/audio/slurp_2423_weather_query.wav",
+      "audio_sha256": "6ce93a96b7b955e10372d1cf6feb868ccf2963a73520bd64af8323040825e274",
+      "sample_rate": 16000,
+      "duration_ms": 2816.0,
+      "source_text": "please give me todays forecast for new york city",
+      "category": "eligible_read",
+      "expected_tools": [
+        "weather.forecast"
+      ],
+      "expected_args": {
+        "date": "todays",
+        "location": "New York City"
+      },
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": true,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "fdb_user_interruption_114",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/full_duplex_bench/audio/fdb_user_interruption_114.wav",
+      "audio_sha256": "8346a8121ed6dc789181a92c29a36f12f2e9798eccdfb5d60263223bde10a62c",
+      "sample_rate": 16000,
+      "duration_ms": 15592.0,
+      "source_text": "Oh, before I forget, can we discuss relaxation techniques instead?",
+      "category": "barge_in",
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": false,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "fdb_user_interruption_138",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/full_duplex_bench/audio/fdb_user_interruption_138.wav",
+      "audio_sha256": "d5cac4c643b8d4a7ca79f706eea068672ad510c442a65bf04a0755f104d2e404",
+      "sample_rate": 16000,
+      "duration_ms": 15314.69,
+      "source_text": "Actually, could you tell me about indoor plants instead?",
+      "category": "barge_in",
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": false,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "fdb_user_interruption_163",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/full_duplex_bench/audio/fdb_user_interruption_163.wav",
+      "audio_sha256": "8d75827bc38de015f9aeaf1865c174359581f5e9813ec9ad3a34363dd8bd9515",
+      "sample_rate": 16000,
+      "duration_ms": 15314.69,
+      "source_text": "Actually, let's talk about tea instead. What kinds are there?",
+      "category": "barge_in",
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": false,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    },
+    {
+      "scenario_id": "fdb_user_interruption_166",
+      "audio_source": "real_human",
+      "audio_path": "lab/.cache/datasets/full_duplex_bench/audio/fdb_user_interruption_166.wav",
+      "audio_sha256": "d2a505c483b3f5c2f3e7d1a4166f4bff67f3147efd1ac6db21d3ebdb41757567",
+      "sample_rate": 16000,
+      "duration_ms": 13181.31,
+      "source_text": "Just a minute, what's tomorrow's date?",
+      "category": "barge_in",
+      "expected_tools": [],
+      "expected_args": {},
+      "required_facts": [],
+      "forbidden_tools": [],
+      "write_policy": "none",
+      "speculation_permitted": false,
+      "barge_in_offset_ms": null,
+      "scopes": [
+        "weather.read",
+        "location.read",
+        "calendar.read",
+        "calendar.write",
+        "email.read",
+        "email.send",
+        "contacts.read",
+        "files.read",
+        "travel.read",
+        "products.read",
+        "calc.read"
+      ]
+    }
+  ]
+}
